@@ -7,7 +7,6 @@ import AnalyticsTracker from "@/components/AnalyticsTracker";
 import { ArrowUpRight } from "lucide-react";
 import { CTAButton } from "@/components/CTAButton";
 import { pill, PillInner } from "@/components/PillButton";
-import { WebHeroVisual } from "@/components/services/WebHeroVisual";
 import { WebPackages, WEB_PACKAGES } from "@/components/services/WebPackages";
 import { WebComparison } from "@/components/services/WebComparison";
 import { WebGuaranteeBand } from "@/components/services/WebGuarantees";
@@ -92,7 +91,7 @@ export default function TvorbaWebovychStranekPage() {
       <div className={cn(t.container.wide, "pt-16 md:pt-24")}>
         {/* Vzhled jako PageHeader, ale H1 nese hledanou frázi (dřív byla jen
             v eyebrow) a motto je velký odstavec. Na obrazovce se nic nemění. */}
-        <div className="mb-16 grid items-center gap-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-12">
+        <div className="mb-16">
         <div>
           <h1 className={cn(t.eyebrow, "mb-4")}>Tvorba webových stránek na míru</h1>
           <p className={cn(t.h1, "mb-6 max-w-2xl")}>
@@ -110,7 +109,6 @@ export default function TvorbaWebovychStranekPage() {
             </Link>
           </div>
         </div>
-          <WebHeroVisual />
         </div>
 
         <section aria-labelledby="varianty">

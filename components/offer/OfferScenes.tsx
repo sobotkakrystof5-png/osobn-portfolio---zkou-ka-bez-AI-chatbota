@@ -2,15 +2,16 @@
 
 import { useEffect, useState } from "react";
 import type { CSSProperties, PointerEvent, ReactNode } from "react";
+import Image from "next/image";
+import Link from "next/link";
 import { AnimatePresence, motion, useSpring } from "framer-motion";
 import {
+  ArrowUpRight,
   Check,
   CreditCard,
-  Mail,
   Monitor,
   PackageCheck,
   ReceiptText,
-  Search,
   ShoppingBag,
   Smartphone,
   Truck,
@@ -19,11 +20,11 @@ import { cn } from "@/lib/utils";
 
 // Interaktivní 3D scény sekce Nabídka na homepage (components/OfferDashboard.tsx).
 // Každá scéna je z vrstev v různé hloubce (translateZ) a dá se ovládat:
-// web přepne na mobil a odešle poptávku, e-shop vloží zboží do košíku
+// web (skutečný projekt Zámečnictví MB) přepne na mobil, e-shop vloží zboží do košíku
 // a objednávka projde až k dopravci. Řešení na míru je v AccountingScene.tsx.
 // Hloubka platí jen od md (proměnná --u), na mobilu jsou scény ploché,
-// aby se vrstvy nerozjížděly mimo úzkou obrazovku. Vše je ukázka, žádná
-// čísla ani jména skutečných klientů.
+// aby se vrstvy nerozjížděly mimo úzkou obrazovku. Kromě webu jsou scény
+// vymyšlené ukázky, žádná čísla ani jména skutečných klientů.
 
 export const EASE: [number, number, number, number] = [0.22, 1, 0.36, 1];
 
@@ -111,25 +112,18 @@ function Segmented<T extends string>({
 
 export function WebScene({ reduced }: { reduced: boolean }) {
   const [device, setDevice] = useState<"desktop" | "mobile">("desktop");
-  const [sent, setSent] = useState(false);
   const mobile = device === "mobile";
-
-  useEffect(() => {
-    if (!sent) return;
-    const timer = window.setTimeout(() => setSent(false), 4000);
-    return () => window.clearTimeout(timer);
-  }, [sent]);
 
   return (
     <>
       <BackPlate />
 
-      {/* Okno prohlížeče, na mobilu se zúží na telefon. Obsah se při tom
-          přelévá jako skutečný responzivní web. */}
+      {/* Skutečný web, který jsme postavili (Zámečnictví MB). Okno prohlížeče
+          se na mobilu zúží na telefon a obrázek se prolne na mobilní verzi. */}
       <Layer z={0} className="inset-0 flex items-center justify-center px-1 sm:px-6">
         <motion.div
           initial={false}
-          animate={{ width: mobile ? 220 : 580, height: mobile ? 392 : 340, borderRadius: mobile ? 28 : 2 }}
+          animate={{ width: mobile ? 220 : 580, height: mobile ? 420 : 360, borderRadius: mobile ? 28 : 2 }}
           transition={{ duration: reduced ? 0 : 0.7, ease: EASE }}
           style={{ maxWidth: "100%" }}
           className="relative flex flex-col overflow-hidden border border-white/[0.12] bg-[#0e0e0e]"
@@ -144,57 +138,26 @@ export function WebScene({ reduced }: { reduced: boolean }) {
                     <span key={dot} className="h-2 w-2 rounded-full bg-white/[0.12]" />
                   ))}
                 </span>
-                <span className="flex-1 truncate bg-white/[0.04] px-3 py-1 font-mono text-[10px] text-text-muted">vasefirma.cz</span>
+                <span className="flex-1 truncate bg-white/[0.04] px-3 py-1 font-mono text-[10px] text-text-muted">zamecnictvimb.cz</span>
               </>
             )}
           </div>
 
-          <div className="flex items-center justify-between px-5 pt-4">
-            <span className="font-display text-[13px] text-[#f0ece6]">Truhlárna Dub</span>
-            <span aria-hidden="true" className={cn("gap-3", mobile ? "hidden" : "hidden sm:flex")}>
-              {["Kuchyně", "Realizace", "Kontakt"].map((item) => (
-                <span key={item} className="font-body text-[10px] text-text-muted">
-                  {item}
-                </span>
-              ))}
-            </span>
-            <span aria-hidden="true" className={cn("flex-col gap-1", mobile ? "flex" : "flex sm:hidden")}>
-              <span className="h-px w-4 bg-text-muted" />
-              <span className="h-px w-4 bg-text-muted" />
-            </span>
-          </div>
-
-          <div className="px-5 pt-5">
-            <p className="font-mono text-[9px] uppercase tracking-[0.14em] text-[#c9a84c]">Brno a okolí</p>
-            <p className={cn("mt-2 font-display font-light leading-[1.1] text-[#f0ece6]", mobile ? "text-[20px]" : "text-[20px] sm:text-[26px]")}>
-              Kuchyně na míru z masivu
-            </p>
-            <button
-              type="button"
-              onClick={() => setSent(true)}
-              className={cn(
-                "mt-4 inline-flex items-center gap-2 px-4 py-2 font-body text-[11px] font-medium transition-colors duration-300",
-                sent ? "bg-[#1a1710] text-[#c9a84c]" : "bg-[#c9a84c] text-[#080808] hover:bg-[#d4b968]"
-              )}
-            >
-              {sent ? (
-                <>
-                  <Check size={12} strokeWidth={2.25} aria-hidden="true" /> Odesláno
-                </>
-              ) : (
-                "Nezávazná poptávka"
-              )}
-            </button>
-          </div>
-
-          <div aria-hidden="true" className={cn("mt-5 grid flex-1 gap-2 px-5 pb-5", mobile ? "grid-cols-1" : "grid-cols-2 sm:grid-cols-3")}>
-            {["#3a2c1f", "#2b241b", "#45341f"].map((tone, index) => (
-              <span
-                key={tone}
-                className={cn("min-h-[60px]", index === 2 && !mobile && "hidden sm:block", mobile && index > 0 && "hidden")}
-                style={{ background: `linear-gradient(160deg, ${tone}, #141210)` }}
-              />
-            ))}
+          <div className="relative flex-1">
+            <Image
+              src="/portfolio/screens/zamecnictvi-mb-desktop.jpg"
+              alt="Úvodní stránka webu Zámečnictví MB na počítači"
+              fill
+              sizes="(min-width: 1024px) 580px, 100vw"
+              className={cn("object-cover object-top transition-opacity duration-500", mobile ? "opacity-0" : "opacity-100")}
+            />
+            <Image
+              src="/portfolio/screens/zamecnictvi-mb-mobile-1.jpg"
+              alt="Úvodní stránka webu Zámečnictví MB na mobilu"
+              fill
+              sizes="220px"
+              className={cn("object-cover object-top transition-opacity duration-500", mobile ? "opacity-100" : "opacity-0")}
+            />
           </div>
         </motion.div>
       </Layer>
@@ -212,41 +175,20 @@ export function WebScene({ reduced }: { reduced: boolean }) {
         />
       </Layer>
 
-      {/* Výsledek ve vyhledávání: web má přivádět lidi, ne jen vypadat. */}
+      {/* Odkaz na celou ukázku projektu. */}
       <Layer z={50} className="bottom-[2%] left-0 w-[230px] sm:left-[2%] sm:w-[250px]">
-        <div aria-hidden="true" className="border border-white/[0.1] bg-[#0b0b0b] p-4">
-          <div className="flex items-center gap-2 border-b border-white/[0.06] pb-3">
-            <Search size={12} strokeWidth={1.75} className="text-text-muted" />
-            <span className="truncate font-body text-[11px] text-text-secondary">kuchyně na míru brno</span>
-          </div>
-          <p className="mt-3 font-mono text-[9px] uppercase tracking-[0.12em] text-[#c9a84c]">1. výsledek</p>
-          <p className="mt-1 font-mono text-[10px] text-text-muted">vasefirma.cz › kuchyne</p>
-          <p className="mt-1 font-body text-[12px] leading-snug text-[#f0ece6]">Kuchyně na míru z masivu | Truhlárna Dub</p>
-        </div>
-      </Layer>
-
-      {/* Poptávka dorazí: vyskočí po kliknutí na tlačítko v ukázce. */}
-      <Layer z={110} className="right-0 top-[16%] sm:right-[2%]">
-        <AnimatePresence>
-          {sent && (
-            <motion.div
-              role="status"
-              initial={reduced ? false : { opacity: 0, y: 16, scale: 0.96 }}
-              animate={{ opacity: 1, y: 0, scale: 1 }}
-              exit={{ opacity: 0, y: -10 }}
-              transition={{ duration: 0.45, ease: EASE }}
-              className="flex items-center gap-3 border border-[#c9a84c]/40 bg-[#100e09] px-4 py-3"
-            >
-              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#c9a84c]">
-                <Mail size={13} strokeWidth={2} className="text-[#080808]" aria-hidden="true" />
-              </span>
-              <span>
-                <span className="block font-body text-[12px] text-[#f0ece6]">Nová poptávka z webu</span>
-                <span className="block font-mono text-[10px] text-text-muted">Kuchyň na míru · přímo do mobilu</span>
-              </span>
-            </motion.div>
-          )}
-        </AnimatePresence>
+        <Link
+          href="/ukazky-webu/zamecnictvi-mb"
+          className="group block border border-white/[0.1] bg-[#0b0b0b] p-4 transition-colors duration-300 hover:border-[#c9a84c]/40"
+        >
+          <p className="font-mono text-[9px] uppercase tracking-[0.12em] text-[#c9a84c]">Náš web</p>
+          <p className="mt-1.5 font-body text-[13px] leading-snug text-[#f0ece6]">Zámečnictví MB</p>
+          <p className="mt-0.5 font-body text-[11px] text-text-muted">Kovovýroba na míru od roku 1999</p>
+          <p className="mt-3 flex items-center gap-1 font-mono text-[10px] uppercase tracking-[0.1em] text-text-secondary transition-colors duration-300 group-hover:text-[#f0ece6]">
+            Prohlédnout ukázku
+            <ArrowUpRight size={12} strokeWidth={1.75} aria-hidden="true" />
+          </p>
+        </Link>
       </Layer>
     </>
   );
