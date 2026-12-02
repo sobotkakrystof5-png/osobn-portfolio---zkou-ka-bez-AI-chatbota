@@ -18,7 +18,7 @@ import remarkGfm from "remark-gfm";
 const ROOT = process.cwd();
 const DIR = path.join(ROOT, "content", "blog");
 const QUEUE = path.join(DIR, "_fronta.json");
-const COMPONENTS = new Set(["Vizeon", "Alteno", "PricingHighlight"]);
+const COMPONENTS = new Set(["Vizeon", "PricingHighlight"]);
 /** Interní odkazy, které komponenta v článku vykreslí sama. */
 const COMPONENT_LINKS = { PricingHighlight: ["/cena-tvorby-webu"] };
 const QUEUE_STATUSES = new Set(["navrh", "schvaleno", "napsano", "zamitnuto"]);
@@ -161,8 +161,10 @@ async function checkPost(p) {
   for (const m of body.matchAll(/<([A-Za-z][A-Za-z0-9]*)/g)) {
     if (/^[a-z]/.test(m[1])) E(`HTML značka <${m[1]}>, piš Markdown`);
     else if (!COMPONENTS.has(m[1])) E(`neznámá komponenta <${m[1]}>, povolené: ${[...COMPONENTS].join(", ")}`);
-    else if (m[1] === "Vizeon" || m[1] === "Alteno") W(`<${m[1]} /> v textu není potřeba, piš prosté ${m[1].toUpperCase()}`);
+    else if (m[1] === "Vizeon") W("<Vizeon /> v textu není potřeba, piš prosté VIZEON");
   }
+  // 12/2026: sesterská značka z webu zmizela, články ji nesmí zmiňovat.
+  if (/\balteno\b/i.test(body)) E("zmínka ALTENO, značka už na webu není (řešení na míru dělá VIZEON)");
   if (/\{[^}\n]*\}/.test(body)) E("výraz {…} v textu, MDX ho na webu zahodí");
   if (/^# /m.test(body)) E("nadpis # v těle, H1 je title");
   if (/^#{4,} /m.test(body)) W("nadpis #### a nižší, drž se ## a ###");

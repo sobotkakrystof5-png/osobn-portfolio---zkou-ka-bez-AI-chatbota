@@ -28,7 +28,7 @@ Omezení:
 - Jedno hlavní slovo na článek. Nesmí ho mít jiný článek, jiná položka fronty
   ani prodejní stránka (kanibalizace).
 - Stejná `targetPage` nejvýš jednou za 7 dní. Střídej obory a služby
-  (weby, e-shopy, SEO, automatizace ALTENO, ZakazIQ).
+  (weby, e-shopy, SEO, řešení na míru: CRM, aplikace a automatizace procesů, ZakazIQ).
 - Interní odkazy jen na stránky a články, které už existují nebo vyjdou dřív.
 
 ## Zápis do content/blog/_fronta.json

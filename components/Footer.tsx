@@ -1,10 +1,8 @@
 import Link from "next/link";
 import { Mail } from "lucide-react";
 import { Reveal } from "@/components/Reveal";
-import { FOOTER_LINKS, FOOTER_AUTOMATION_LINKS } from "@/lib/nav";
-import { BrandLockup } from "@/components/brand/BrandLockup";
-import { altenoUrl } from "@/lib/alteno";
-import { Alteno, Vizeon } from "@/components/brand/BrandName";
+import { FOOTER_LINKS } from "@/lib/nav";
+import { Vizeon } from "@/components/brand/BrandName";
 import PhoneReveal from "@/components/PhoneReveal";
 
 function InstagramIcon({ size = 16 }: { size?: number }) {
@@ -44,21 +42,6 @@ export default function Footer() {
               <Vizeon /> je české studio, které tvoří weby, e-shopy, rezervační systémy a webové aplikace na míru pro živnostníky a malé firmy. Komunikujete přímo s tím, kdo web staví.
             </p>
 
-            {/* Rodina značek sedí pod Brand sloupcem, ne v navigaci: lišta má
-                nejvýš 7 prvků (viz lib/nav.ts). */}
-            <div className="mt-8 pt-6 border-t border-white/[0.05] max-w-xs">
-              <p className="font-mono font-normal text-[10px] uppercase tracking-[0.14em] text-[#c9a84c] mb-3">
-                Rodina značek
-              </p>
-              <BrandLockup size="sm" altenoHref={altenoUrl("/", "footer")} className="mb-3" />
-              <p className="font-body font-normal text-[12px] text-text-secondary leading-[1.7]">
-                Weby děláme pod značkou <Vizeon />,{" "}
-                <Link href="/automatizace" className="text-[#c9a84c] hover:underline">
-                  automatizaci firemních procesů
-                </Link>{" "}
-                dodává sesterská značka <Alteno />.
-              </p>
-            </div>
           </Reveal>
 
           {/* Navigation */}
@@ -76,26 +59,6 @@ export default function Footer() {
               ))}
             </nav>
 
-            {/* Automatizace zvlášť: v liště je rozbalovací nabídka, kterou
-                patička nemá, proto ji FOOTER_LINKS vynechává. */}
-            <p className="font-mono font-normal text-[10px] uppercase tracking-[0.14em] text-[#c9a84c] mt-10 mb-5">Automatizace</p>
-            <ul className="flex flex-col gap-3">
-              {FOOTER_AUTOMATION_LINKS.map((item) => (
-                <li key={item.href} className="flex">
-                  <Link
-                    href={item.href}
-                    className="font-body font-normal text-[13px] text-text-secondary hover:text-[#f0ece6] transition-colors duration-300 w-fit flex items-center gap-2"
-                  >
-                    {item.label}
-                    {item.comingSoon ? (
-                      <span className="border border-accent/40 text-accent text-[9px] uppercase tracking-[0.08em] px-1.5 py-0.5 leading-none">
-                        Připravujeme
-                      </span>
-                    ) : null}
-                  </Link>
-                </li>
-              ))}
-            </ul>
           </Reveal>
 
           {/* Contact */}

@@ -10,7 +10,7 @@ Nic jiného si nevymýšlí: žádná čísla, klienty, citace ani výsledky.
 - Reference a projekty: `lib/data/portfolio.ts`
 - ZakazIQ (cena, funkce, obory): `lib/data/zakaziq.ts`
 - Obory a jejich texty: `lib/data/industry-pages/`
-- Automatizace (ALTENO): `lib/data/automation-pages.ts`
+- Řešení na míru (CRM, aplikace, dashboardy, automatizace; analýza firmy zdarma, cena v nabídce): `app/reseni-na-miru/page.tsx`, `lib/data/custom-solutions.ts`; starší podstránky automatizace: `lib/data/automation-pages.ts`
 - O zakladateli: `app/o-mne/page.tsx`
 
 ## Výsledky klientů

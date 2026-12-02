@@ -23,7 +23,7 @@ import { cn } from "@/lib/utils";
 const META: Record<HomeFaqGroup["id"], { icon: LucideIcon; more: string }> = {
   weby: { icon: Globe, more: "Vše o webech" },
   eshopy: { icon: ShoppingBag, more: "Vše o e-shopech" },
-  automatizace: { icon: Workflow, more: "Vše o automatizacích" },
+  automatizace: { icon: Workflow, more: "Vše o řešeních na míru" },
 };
 
 const EASE = [0.22, 1, 0.36, 1] as const;

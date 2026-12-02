@@ -51,6 +51,19 @@ const nextConfig = {
         destination: "/sluzby/systemy-na-miru",
         permanent: true,
       },
+      // 12/2026: hub Automatizace nahradila stránka Řešení na míru.
+      // Podstránky /automatizace/<slug> zůstávají (jen mimo menu).
+      {
+        source: "/automatizace",
+        destination: "/reseni-na-miru",
+        permanent: true,
+      },
+      // 12/2026: sesterská značka ALTENO z webu zmizela i s referencí.
+      {
+        source: "/ukazky-webu/alteno",
+        destination: "/ukazky-webu",
+        permanent: true,
+      },
     ];
   },
 

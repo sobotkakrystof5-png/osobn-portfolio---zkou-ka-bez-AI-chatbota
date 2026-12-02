@@ -26,9 +26,6 @@ export const PRICING_UPDATED = "2026-11-02";
 /** Název jediného balíčku e-shopu (stránka /sluzby/tvorba-e-shopu bere cenu podle něj). */
 export const ESHOP_PACKAGE = "E-shop na míru";
 
-/** Položka s pevnou cenou „od“ v kategorii automatizací (hub /automatizace bere cenu podle ní). */
-export const AUTOMATION_PACKAGE = "Automatizace";
-
 export const PRICING_CATEGORIES: PricingCategory[] = [
   {
     category: "Weby",
@@ -205,42 +202,37 @@ export const PRICING_CATEGORIES: PricingCategory[] = [
     ],
   },
   {
-    // Realizace běží pod sesterskou značkou ALTENO, poptávka i fakturace jdou
-    // přes stejný subjekt — kategorie proto patří do stejného ceníku.
-    category: "Automatizace a AI (ALTENO)",
+    // Řešení na míru (12/2026): cenu klient dostane v nabídce po analýze firmy,
+    // proto tu žádná „od“ není. Analýza sama je zdarma.
+    category: "Řešení na míru",
     icon: Workflow,
     items: [
       {
+        id: "analyza-firmy",
+        name: "Analýza firmy",
+        subtitle: "Projdeme, kde firma ztrácí čas, a navrhneme řešení. Osobně nebo online.",
+        price: "Zdarma",
+        includeInQuickInquiry: true,
+      },
+      {
+        id: "crm-aplikace",
+        name: "CRM a interní aplikace",
+        subtitle: "Zakázky, zákazníci a úkoly v jednom systému přesně podle vašeho provozu.",
+        price: "Individuální",
+        includeInQuickInquiry: true,
+      },
+      {
+        id: "dashboardy",
+        name: "Dashboardy a reporty",
+        subtitle: "Čísla pro rozhodování, která se plní sama.",
+        price: "Individuální",
+      },
+      {
         id: "automatizace",
-        name: AUTOMATION_PACKAGE,
-        subtitle: "Pevná cena předem, 14 dní podpory po spuštění zdarma.",
-        price: "od 4 999 Kč",
-        includeInQuickInquiry: true,
-      },
-      {
-        id: "ai-agenti",
-        name: "AI agenti na míru",
-        subtitle: "Agent, který zvládne celou agendu, ne jen jeden krok. Cena dle rozsahu projektu.",
+        name: "Automatizace a propojení systémů",
+        subtitle: "Opakovaná práce na pozadí v n8n nebo Pythonu, napojení fakturace, e-mailu a skladu.",
         price: "Individuální",
         includeInQuickInquiry: true,
-      },
-      {
-        id: "chatboti-rag",
-        name: "Chatboti a RAG",
-        // TODO(CENA-RAG): ověřit s Kryštofem, jestli má RAG vlastní vstupní
-        // cenu, nebo zůstává individuální podle počtu podkladů.
-        subtitle: "Vyhledávání ve vašich podkladech. Jednoduchý chatbot na web je v kategorii AI Chatbot výše.",
-        price: "Individuální",
-        includeInQuickInquiry: true,
-      },
-      {
-        id: "voice-agenti",
-        name: "Voice agenti",
-        subtitle: "Hlasový agent, který zvedne telefon. Zatím ho stavíme, u klientů ho nenasazujeme.",
-        // Místo ceny nese pole stav služby — PriceLabel řetězec bez prefixu
-        // "od " vypíše beze změny. Badge se záměrně nepřidává, jinak by na
-        // kartě stálo slovo "Připravujeme" dvakrát.
-        price: "Připravujeme",
       },
     ],
   },

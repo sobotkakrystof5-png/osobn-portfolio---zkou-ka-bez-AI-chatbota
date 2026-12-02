@@ -1,5 +1,5 @@
-// Remark plugin pro články v MDX: slova VIZEON a ALTENO v textu vysází jako
-// logo (<Vizeon /> / <Alteno />), viz pravidlo značek v CLAUDE.md. Autor tak
+// Remark plugin pro články v MDX: slovo VIZEON v textu vysází jako
+// logo (<Vizeon />), viz pravidlo značek v CLAUDE.md. Autor tak
 // píše prosté VIZEON a na logo nemusí myslet. V nadpisech (Cormorant) dostane
 // logo font="display". Výskyt následovaný ".tld" (vizeon.cz) zůstane textem,
 // stejně jako v brandText().
@@ -11,8 +11,7 @@ type MdNode = {
   [key: string]: unknown;
 };
 
-const SPLIT = /\b(VIZEON|ALTENO)\b(?!\.[a-z])/;
-const COMPONENT = { VIZEON: "Vizeon", ALTENO: "Alteno" } as const;
+const SPLIT = /\b(VIZEON)\b(?!\.[a-z])/;
 const SKIP = new Set(["code", "inlineCode", "mdxJsxFlowElement", "mdxJsxTextElement"]);
 
 function brandNodes(value: string, inHeading: boolean): MdNode[] {
@@ -20,10 +19,10 @@ function brandNodes(value: string, inHeading: boolean): MdNode[] {
     .split(SPLIT)
     .filter((part) => part !== "")
     .map((part) =>
-      part === "VIZEON" || part === "ALTENO"
+      part === "VIZEON"
         ? {
             type: "mdxJsxTextElement",
-            name: COMPONENT[part],
+            name: "Vizeon",
             attributes: inHeading ? [{ type: "mdxJsxAttribute", name: "font", value: "display" }] : [],
             children: [],
           }

@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { CTAButton } from "@/components/CTAButton";
-import { BrandLockup } from "@/components/brand/BrandLockup";
 import { projects } from "@/lib/data/portfolio";
 import { cn } from "@/lib/utils";
 
@@ -66,15 +65,14 @@ export function HeroCtas({ className, secondary = true }: { className?: string; 
   );
 }
 
-// Spolubranding ALTENO × VIZEON zůstává v hero ve všech variantách.
+// Třetí pilíř nabídky pod hlavními CTA ve všech variantách hero.
 export function LockupLine({ className }: { className?: string }) {
   return (
     <div className={cn("flex flex-wrap items-center gap-x-4 gap-y-2", className)}>
-      <BrandLockup size="sm" />
       <p className="font-body text-[13px] text-text-secondary">
-        Weby a automatizace pod jednou střechou ·{" "}
-        <Link href="/automatizace" className="whitespace-nowrap text-[#c9a84c] hover:underline">
-          Automatizace →
+        Weby, e-shopy i systémy pro vaši firmu ·{" "}
+        <Link href="/reseni-na-miru" className="whitespace-nowrap text-[#c9a84c] hover:underline">
+          Řešení na míru →
         </Link>
       </p>
     </div>

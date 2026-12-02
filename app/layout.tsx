@@ -224,7 +224,7 @@ const jsonLd = {
       "@type": "Person",
       "@id": FOUNDER_ID,
       name: "Kryštof",
-      jobTitle: "Zakladatel VIZEON a ALTENO",
+      jobTitle: "Zakladatel VIZEON",
       worksFor: ORG_REF,
       url: "https://vizeon.cz/kontakt#s-kym-mluvite",
       image: "https://vizeon.cz/avatar.jpg",

@@ -1,6 +1,5 @@
 import { readFile } from "node:fs/promises";
 import { ImageResponse } from "next/og";
-import AltenoLogo from "@/components/brand/AltenoLogo";
 
 // Náhledový obrázek pro sdílení (WhatsApp, Messenger, LinkedIn, X, Slack).
 // Kreslí se stejnou výtvarnou řečí jako hero na webu (components/Hero.tsx):
@@ -26,9 +25,6 @@ const TEXT_SECONDARY = "#8a8070";
 /** Výška verzálek v em. Archivo podle BrandName.tsx, Cormorant podle VizeonLogo.tsx. */
 const CAP_INTER = 0.686;
 const CAP_CORMORANT = 0.625;
-/** Podíl výšky viewBoxu ALTENO loga, který zabírají verzálky (AltenoLogo.tsx). */
-const ALTENO_CAP_RATIO = 104.54 / 126;
-const ALTENO_ASPECT = 939 / 126;
 
 type FontData = { name: string; data: Buffer; weight: 300 | 400; style: "normal" };
 
@@ -126,14 +122,8 @@ function VizeonWord({ fontSize, spacingAfter = 0 }: { fontSize: number; spacingA
   );
 }
 
-/** Vektorový wordmark ALTENO ve výšce verzálek okolního textu. */
-function AltenoWord({ fontSize }: { fontSize: number }) {
-  const height = (fontSize * CAP_INTER) / ALTENO_CAP_RATIO;
-  return <AltenoLogo style={{ height, width: height * ALTENO_ASPECT }} />;
-}
-
 /**
- * Rozseká text na tokeny a VIZEON / ALTENO vysází logem. Adresy (vizeon.cz,
+ * Rozseká text na tokeny a VIZEON vysází logem. Adresy (vizeon.cz,
  * info@vizeon.cz) nechává textem — stejné pravidlo i stejná regulárka jako
  * `brandText()` v components/brand/BrandName.tsx.
  *
@@ -141,18 +131,12 @@ function AltenoWord({ fontSize }: { fontSize: number }) {
  * dělá `gap`, ne mezerník. Na krátké chipy podtitulku to stačí.
  */
 function brandTokens(text: string, fontSize: number, spacingAfter = 0) {
-  const parts = text.split(/\b(vizeon|alteno)\b(?!\.[a-z])/i);
+  const parts = text.split(/\b(vizeon)\b(?!\.[a-z])/i);
   const words: React.ReactNode[] = [];
 
   parts.forEach((part, i) => {
     if (i % 2 === 1) {
-      words.push(
-        part.toUpperCase() === "VIZEON" ? (
-          <VizeonWord key={`b${i}`} fontSize={fontSize} spacingAfter={spacingAfter} />
-        ) : (
-          <AltenoWord key={`b${i}`} fontSize={fontSize} />
-        )
-      );
+      words.push(<VizeonWord key={`b${i}`} fontSize={fontSize} spacingAfter={spacingAfter} />);
       return;
     }
     part

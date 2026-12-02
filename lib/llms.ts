@@ -21,7 +21,7 @@ const CATEGORY_URL: Record<string, string> = {
   "Systémy na míru": "/sluzby/systemy-na-miru",
   "Technické služby": "/sluzby/technicke-sluzby",
   "SEO optimalizace": "/sluzby/seo-optimalizace",
-  "Automatizace a AI (ALTENO)": "/automatizace",
+  "Řešení na míru": "/reseni-na-miru",
 };
 
 function item(name: string, p: string) {
@@ -46,7 +46,7 @@ export function buildLlmsTxt(): string {
   const body = [
     "# VIZEON",
     "",
-    "> VIZEON dělá weby a e-shopy na míru pro firmy a živnostníky v Česku: moderní design, SEO, automatizace procesů a AI chatboti (pod sesterskou značkou ALTENO). Ceny jsou veřejné a komunikace probíhá přímo, bez prostředníků.",
+    "> VIZEON dělá weby, e-shopy a řešení na míru pro firmy a živnostníky v Česku: po analýze firmy postaví CRM, interní aplikaci, dashboard, rezervační systém nebo automatizaci procesů. K tomu moderní design a SEO. Ceny jsou veřejné a komunikace probíhá přímo, bez prostředníků.",
     "",
     "IČO 29977231. Kontakt: info@vizeon.cz. Jazyk webu: čeština. Působíme online po celé ČR.",
     "",
@@ -68,8 +68,8 @@ export function buildLlmsTxt(): string {
     link("Správa webu", "/sluzby/sprava-webu"),
     link("Jak probíhá spolupráce", "/spoluprace"),
     "",
-    "## Automatizace a AI (ALTENO)",
-    link("Automatizace a AI", "/automatizace"),
+    "## Řešení na míru",
+    link("Řešení na míru", "/reseni-na-miru", "analýza firmy zdarma, potom CRM, aplikace, dashboardy, rezervace nebo automatizace procesů (n8n, Python)"),
     ...automationPages.map((p) => link(p.title, `/automatizace/${p.slug}`, p.lead)),
     "",
     "## ZakazIQ",

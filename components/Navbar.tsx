@@ -1,15 +1,13 @@
 "use client";
 
-import { useState, useEffect, useId, useRef } from "react";
-import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
+import { useState, useEffect, useRef } from "react";
+import { motion, AnimatePresence } from "framer-motion";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { ChevronDown } from "lucide-react";
 import { stagger, fadeIn } from "@/lib/animations";
 import { CTAButton } from "@/components/CTAButton";
-import NavDropdown from "@/components/NavDropdown";
 import { useScrollLock } from "@/hooks/useScrollLock";
-import { NAV_STRUCTURE, isNavGroup, type NavGroup } from "@/lib/nav";
+import { NAV_STRUCTURE } from "@/lib/nav";
 import { interestFromPath, type InterestId } from "@/lib/lead";
 
 // Tlačítko v liště podle stránky. Text říká, co návštěvník po kliknutí dostane
@@ -25,7 +23,7 @@ const NAV_CTA_AUDIT: NavCta = { label: "Prověřit web zdarma", interest: "prove
 const NAV_CTA_BY_INTEREST: Partial<Record<InterestId, NavCta>> = {
   web: { label: "Nacenit web", interest: "web" },
   eshop: { label: "Nacenit e-shop", interest: "eshop" },
-  automatizace: { label: "Navrhnout automatizaci", interest: "automatizace" },
+  automatizace: { label: "Domluvit analýzu zdarma", interest: "automatizace" },
   marketing: NAV_CTA_AUDIT,
   proverka: NAV_CTA_AUDIT,
 };
@@ -46,69 +44,6 @@ function NavCtaContent({ label }: { label: string }) {
 }
 
 const MotionLink = motion(Link);
-
-// Skupina v mobilním overlayi: řádek s odkazem na hub skupiny a vedle něj
-// chevron, který pod ním rozbalí podstránky. Chevron stojí absolutně za
-// textem, aby text zůstal na ose vystředěného menu jako ostatní položky.
-// Stav je lokální: overlay se při zavření odpojí, takže se příště otevře
-// zase sbalená.
-function MobileNavGroup({ group, onNavigate }: { group: NavGroup; onNavigate: () => void }) {
-  const [expanded, setExpanded] = useState(false);
-  const listId = useId();
-  const reduced = useReducedMotion() ?? false;
-
-  return (
-    <motion.div variants={fadeIn} className="flex flex-col items-center">
-      <div className="relative">
-        <Link href={group.href} onClick={onNavigate}
-          className="font-display font-light text-4xl xs:text-5xl text-[#f0ece6] hover:text-[#c9a84c] transition-colors duration-300">
-          {group.label}
-        </Link>
-        {/* 44×44 px dotykový terč, ikona uprostřed. */}
-        <button
-          type="button"
-          aria-expanded={expanded}
-          aria-controls={listId}
-          aria-label={`Podnabídka ${group.label}`}
-          onClick={() => setExpanded((value) => !value)}
-          className="absolute left-full top-1/2 -translate-y-1/2 ml-1 flex h-11 w-11 items-center justify-center text-text-secondary hover:text-[#c9a84c] transition-colors duration-300"
-        >
-          <ChevronDown aria-hidden strokeWidth={1.25}
-            className={`h-6 w-6 transition-transform duration-300 ${expanded ? "rotate-180" : ""}`} />
-        </button>
-      </div>
-      <AnimatePresence initial={false}>
-        {expanded && (
-          <motion.div
-            id={listId}
-            key="items"
-            initial={{ height: 0, opacity: 0 }}
-            animate={{ height: "auto", opacity: 1 }}
-            exit={{ height: 0, opacity: 0 }}
-            transition={reduced ? { duration: 0 } : { duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-            className="overflow-hidden"
-          >
-            <ul className="flex flex-col items-center gap-1 pt-4">
-              {group.items.map((item) => (
-                <li key={`${item.href}-${item.label}`}>
-                  <Link href={item.href} onClick={onNavigate}
-                    className="flex min-h-11 items-center gap-2 font-body font-normal text-[13px] uppercase tracking-[0.1em] text-text-secondary hover:text-[#f0ece6] transition-colors duration-300">
-                    {item.label}
-                    {item.comingSoon ? (
-                      <span className="border border-accent/40 text-accent text-[10px] uppercase px-1.5 py-0.5 leading-none tracking-[0.08em]">
-                        Připravujeme
-                      </span>
-                    ) : null}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </motion.div>
-        )}
-      </AnimatePresence>
-    </motion.div>
-  );
-}
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -164,21 +99,17 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop nav od xl (1280 px), pod tím hamburger. Lišta má od
-              11/2026 7 položek a CTA (lib/nav.ts: Weby, E-shopy,
-              Automatizace…); s logem a CTA se do 1024 px nevejdou.
+              12/2026 7 položek a CTA (lib/nav.ts: Weby, E-shopy,
+              Řešení na míru…); s logem a CTA se do 1024 px nevejdou.
               whitespace-nowrap: položky se v tísni nesmí zalomit na dva
               řádky („O nás"). */}
           <nav className="hidden xl:flex items-center gap-6" aria-label="Hlavní navigace">
-            {NAV_STRUCTURE.map((entry) =>
-              isNavGroup(entry) ? (
-                <NavDropdown key={entry.href} {...entry} />
-              ) : (
-                <Link key={entry.href} href={entry.href}
-                  className="font-body font-normal text-[12px] tracking-[0.08em] text-text-secondary hover:text-[#f0ece6] transition-colors duration-300 uppercase whitespace-nowrap">
-                  {entry.label}
-                </Link>
-              )
-            )}
+            {NAV_STRUCTURE.map((entry) => (
+              <Link key={entry.href} href={entry.href}
+                className="font-body font-normal text-[12px] tracking-[0.08em] text-text-secondary hover:text-[#f0ece6] transition-colors duration-300 uppercase whitespace-nowrap">
+                {entry.label}
+              </Link>
+            ))}
           </nav>
 
           {/* CTA je od xl v liště, pod ním v hamburger menu. Plná zlatá výplň, ať je to jasně hlavní CTA lišty;
@@ -201,24 +132,20 @@ export default function Navbar() {
           <motion.div
             initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
             transition={{ duration: 0.3 }}
-            // Bez `justify-center`: svisle centruje `my-auto` na <nav>. Po
-            // rozbalení skupiny je menu vyšší než displej a `justify-center`
-            // by ho přetekl na obě strany, takže by horní položky nešly
+            // Bez `justify-center`: svisle centruje `my-auto` na <nav>. Na
+            // nízkém displeji je menu vyšší než okno a `justify-center` by ho
+            // přetekl na obě strany, takže by horní položky nešly
             // doscrollovat. Auto okraje při přetečení spadnou na 0.
             className="fixed inset-0 z-[var(--z-mobile-menu)] bg-[#080808] flex flex-col items-center overflow-y-auto pt-16 pb-10 xl:hidden"
           >
             <motion.nav variants={stagger} initial="hidden" animate="visible" className="flex flex-col items-center gap-5 xs:gap-8 my-auto py-6">
-              {NAV_STRUCTURE.map((entry) =>
-                isNavGroup(entry) ? (
-                  <MobileNavGroup key={entry.href} group={entry} onNavigate={() => setMenuOpen(false)} />
-                ) : (
-                  <MotionLink key={entry.href} href={entry.href} variants={fadeIn}
-                    onClick={() => setMenuOpen(false)}
-                    className="font-display font-light text-4xl xs:text-5xl text-[#f0ece6] hover:text-[#c9a84c] transition-colors duration-300">
-                    {entry.label}
-                  </MotionLink>
-                )
-              )}
+              {NAV_STRUCTURE.map((entry) => (
+                <MotionLink key={entry.href} href={entry.href} variants={fadeIn}
+                  onClick={() => setMenuOpen(false)}
+                  className="font-display font-light text-4xl xs:text-5xl text-[#f0ece6] hover:text-[#c9a84c] transition-colors duration-300">
+                  {entry.label}
+                </MotionLink>
+              ))}
               <motion.div variants={fadeIn} className="mt-4 xs:mt-6">
                 <CTAButton location="mobilni-menu" interest={cta.interest} className="inline-flex flex-col items-center gap-0.5 whitespace-nowrap font-body text-[#080808] bg-[#c9a84c] px-8 py-2.5 hover:bg-[#d4b968] transition-all duration-300">
                   <NavCtaContent label={cta.label} />

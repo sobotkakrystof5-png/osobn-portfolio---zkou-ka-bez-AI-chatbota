@@ -82,7 +82,7 @@ const GOALS: Goal[] = [
       { icon: Sheet, title: "Data jsou v tabulce", sub: "Bez kopírování" },
       { icon: BellRing, title: "Hlášení jen, když jste potřeba", sub: "Zbytek vyřeší systém" },
     ],
-    build: ["Automatizace s ALTENO", "AI agenti", "Napojení vašich nástrojů"],
+    build: ["Automatizace procesů", "AI agenti", "Napojení vašich nástrojů"],
     cta: "Chci ušetřit čas",
   },
 ];

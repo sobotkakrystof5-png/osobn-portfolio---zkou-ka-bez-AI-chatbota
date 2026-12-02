@@ -6,43 +6,43 @@ import { Check, Clock } from "lucide-react";
 import { usePrefersReducedMotion } from "@/components/automation/usePrefersReducedMotion";
 import { cn } from "@/lib/utils";
 
-// Jedna poptávka ve dvou verzích: ručně, nebo s automatizací. Po najetí se
-// sama přepne na „S automatizací“, pak přepíná klient (stejně jako graf
-// v EshopAdsBand). Žádná úspora v hodinách ani procentech, jen co se
-// v každém kroku stane.
+// Jedna zakázka ve dvou verzích: jak to ve firmě běží dnes, a s řešením na
+// míru. Po najetí se sama přepne na „S řešením“, pak přepíná klient (stejně
+// jako graf v EshopAdsBand). Žádná úspora v hodinách ani procentech, jen co
+// se v každém kroku stane.
 type Row = { moment: string; manual: string; auto: string };
 
 const ROWS: Row[] = [
   {
-    moment: "Poptávka v pátek večer",
-    manual: "Uvidíte ji v pondělí. Pokud ji nepřehlédnete.",
-    auto: "Zákazník hned dostane potvrzení.",
+    moment: "Přijde poptávka",
+    manual: "Leží v e-mailu, dokud si jí někdo nevšimne.",
+    auto: "Sama se založí v CRM a někdo ji dostane na starost.",
   },
   {
-    moment: "Zápis poptávky",
-    manual: "Přepisujete ji do tabulky.",
-    auto: "Do tabulky se zapíše sama.",
+    moment: "Kdo na čem dělá",
+    manual: "Zjišťujete telefonem a na poradě.",
+    auto: "Vidíte to v systému, kdykoli i z mobilu.",
   },
   {
-    moment: "Dotaz na cenu a termín",
-    manual: "Píšete pořád stejnou odpověď.",
-    auto: "Chatbot odpoví z vašich podkladů.",
+    moment: "Termín u zákazníka",
+    manual: "Domlouvá se po telefonu a píše na papír.",
+    auto: "Zákazník si ho vybere sám, připomínka odejde sama.",
   },
   {
-    moment: "Den před termínem",
-    manual: "Obvoláváte zákazníky.",
-    auto: "Připomínka odejde sama.",
+    moment: "Hotová zakázka",
+    manual: "Data přepisujete do fakturace.",
+    auto: "Faktura vznikne z údajů, které už v systému jsou.",
   },
   {
-    moment: "Po zakázce",
-    manual: "Večer doháníte faktury.",
-    auto: "Faktura vznikne a odejde sama.",
+    moment: "Konec měsíce",
+    manual: "Čísla skládáte z pěti tabulek.",
+    auto: "Přehled je hotový v dashboardu.",
   },
 ];
 
 const EASE: [number, number, number, number] = [0.22, 1, 0.36, 1];
 
-export function ManualVsAuto() {
+export function BeforeAfter() {
   const reduced = usePrefersReducedMotion();
   const rootRef = useRef<HTMLDivElement>(null);
   const inView = useInView(rootRef, { once: true, margin: "-25% 0px" });
@@ -86,14 +86,14 @@ export function ManualVsAuto() {
               transition={{ duration: 0.3 }}
               className="font-body text-[15px] font-medium text-[#f0ece6]"
             >
-              {auto ? "Všechno běží samo" : "5 věcí čeká na vás"}
+              {auto ? "Všechno je v jednom systému" : "5 věcí čeká na vás"}
             </motion.p>
           </AnimatePresence>
         </div>
         <div className="flex border border-white/[0.08] p-1" role="group" aria-label="Přepnout ukázku">
           {[
-            { value: false, label: "Ručně" },
-            { value: true, label: "S automatizací" },
+            { value: false, label: "Dnes" },
+            { value: true, label: "S řešením na míru" },
           ].map((option) => (
             <button
               key={option.label}

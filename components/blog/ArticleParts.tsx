@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight, Check } from "lucide-react";
-import { Alteno, Vizeon, brandText } from "@/components/brand/BrandName";
+import { Vizeon, brandText } from "@/components/brand/BrandName";
 import type { BlogPost, FaqItem } from "@/lib/blog";
 import { t } from "@/lib/ui";
 import { cn } from "@/lib/utils";
@@ -68,7 +68,7 @@ export function AuthorNote() {
       </span>
       <div>
         <p className="font-body text-[14px] font-medium text-[#f0ece6]">
-          Kryštof, zakladatel <Vizeon /> a <Alteno />
+          Kryštof, zakladatel <Vizeon />
         </p>
         <p className="mt-1.5 font-body text-[14px] leading-[1.7] text-text-secondary">
           Programuje od 14 let a od května 2026 dokončil přes 15 projektů.{" "}

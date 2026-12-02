@@ -1,7 +1,7 @@
 import { buildOgImage, ogImageSize } from "@/lib/ogImage";
 import { automationPages, getAutomationPage } from "@/lib/data/automation-pages";
 
-export const alt = "Automatizace by ALTENO | VIZEON";
+export const alt = "Řešení na míru | VIZEON";
 export const size = ogImageSize;
 export const contentType = "image/png";
 
@@ -12,5 +12,5 @@ export function generateStaticParams() {
 export default async function Image({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const page = getAutomationPage(slug);
-  return buildOgImage(page?.title ?? "Automatizace", "ALTENO × VIZEON");
+  return buildOgImage(page?.title ?? "Řešení na míru", "Řešení na míru · VIZEON");
 }

@@ -1,26 +1,36 @@
-# Pravidlo značek: VIZEON a ALTENO vždy ve stylu svého loga
+# Pravidlo značky: VIZEON vždy ve stylu loga
 
-**Platí vždy a všude na webu.** Kdekoli se ve viditelném textu objeví slovo VIZEON nebo ALTENO
-(věta, nadpis, eyebrow, štítek, badge, patička, data ve `lib/data/*`), sází se ve stylu svého loga,
-nikdy jako obyčejné slovo v písmu okolního textu.
+**Platí vždy a všude na webu.** Kdekoli se ve viditelném textu objeví slovo VIZEON (věta, nadpis,
+eyebrow, štítek, badge, patička, data ve `lib/data/*`), sází se ve stylu loga, nikdy jako obyčejné
+slovo v písmu okolního textu.
 
-- **V JSX** použij `<Vizeon />` / `<Alteno />` z `components/brand/BrandName.tsx`. Velikost se dědí
-  z okolního `font-size`. V nadpisech (`.font-display`) přidej `font="display"` (default je `body`),
-  jinak verzálky značky nesedí na verzálky okolního textu.
+- **V JSX** použij `<Vizeon />` z `components/brand/BrandName.tsx`. Velikost se dědí z okolního
+  `font-size`. V nadpisech v Cormorantu přidej `font="cormorant"` (default je Inter), jinak verzálky
+  značky nesedí na verzálky okolního textu.
 - **Ve stringu z dat nebo props** obal render místo do `brandText(text)` (stejný soubor). Data
   zůstávají stringy, aby šla dál do metadat a JSON-LD.
 - **VIZEON** = `VizeonLogo` (Cormorant light, verzálky, prostrk 0,2 em, krémová `#f0ece6`).
-  **ALTENO** = vektorový wordmark `AltenoLogo` (světlá písmena + tyrkysový akcent). Nikdy ho
-  nepřepisuj textem ani nepřebarvuj.
 - **Neskloňuj.** Místo „pod VIZEONEM“ nebo „od VIZEONU“ piš „pod značkou VIZEON“ a podobně.
   Logo nemá koncovky.
-- **Spolubranding** obou značek vedle sebe = `BrandLockup` (`components/brand/BrandLockup.tsx`).
+- **ALTENO na webu není.** Sesterská značka z webu zmizela 12/2026 (logo, lockup, odkazy na
+  alteno.cz, reference). Řešení na míru i automatizaci dělá a prodává VIZEON. Nepřidávat zpět.
 - **Výjimky** (tam, kde styl technicky nejde, zůstává prostý text): `<title>` a metadata, OG `alt`,
   JSON-LD, `aria-label`, `alt` obrázků, e-maily (`lib/email.ts`, `app/api/*`),
   zprávy chat widgetu (n8n), komentáře v kódu a **URL adresy**: jakákoli viditelná adresa webu
-  nebo e-mailu (`vizeon.cz`, `www.alteno.cz`, `https://…`, `vizeon.cz/gdpr`, `info@vizeon.cz`)
-  zůstává obyčejný text, nikdy logo. `brandText()` je přeskakuje sám (výskyt následovaný `.tld`). Admin (světlé
+  nebo e-mailu (`vizeon.cz`, `https://…`, `vizeon.cz/gdpr`, `info@vizeon.cz`) zůstává obyčejný
+  text, nikdy logo. `brandText()` je přeskakuje sám (výskyt následovaný `.tld`). Admin (světlé
   pozadí) používá jen písmo loga, ne barvu.
+
+# Nabídka: Řešení na míru
+
+Lišta: Weby · E-shopy · **Řešení na míru** (`/reseni-na-miru`, bez rozbalovacího menu) · ZakazIQ ·
+Projekty · O nás · Kontakt (`lib/nav.ts`). Řešení na míru prodává postup, ne technologie: přijdeme
+do firmy, zdarma analyzujeme, kde ztrácí čas, a postavíme CRM, interní aplikaci, dashboard,
+rezervační systém nebo automatizaci (n8n, Python). Cena až v nabídce po analýze, žádné „od“.
+`/automatizace` přesměrovává na `/reseni-na-miru`; podstránky `/automatizace/<slug>` a
+`/sluzby/ai-chatbot` zůstávají jen pro vyhledávače (mimo lištu, patičku i `/sluzby`). Zájem ve
+formuláři má dál id `automatizace` (kompatibilita se ZakazIQ a `?zajem=automatizace`), popisek
+„Řešení na míru“.
 
 # Poptávky → ZakazIQ
 
@@ -131,7 +141,8 @@ Atribuce: `.claude/NOTICES-n8n-skills`, `.claude/NOTICES-APACHE-2.0.txt`, `.clau
 
 Články jsou v `content/blog/<slug>.mdx` (frontmatter + Markdown), načítá je `lib/blog.ts`. Sitemapa,
 RSS (`/blog/rss.xml`), `/llms.txt`, `/llms-full.txt` a Markdown verze pro AI (`/blog/<slug>.md`) se
-skládají samy. VIZEON/ALTENO se v článcích píše prostě verzálkami, logo z nich udělá `lib/remark-brand.ts`.
+skládají samy. VIZEON se v článcích píše prostě verzálkami, logo z něj udělá `lib/remark-brand.ts`.
+ALTENO články nezmiňují (hlídá `npm run blog:check`).
 
 - **Autopilot:** `blog-research.yml` (každou neděli 15:00 Praha, pojistka v pondělí ráno) pustí agenty z `.claude/agents/`: `seo-trend-scout`
   (co se hledá a roste: DataForSEO MCP, bez něj našeptávač Googlu), `seo-competitor-analyst` (první

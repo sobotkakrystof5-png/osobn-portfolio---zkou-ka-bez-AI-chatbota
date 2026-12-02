@@ -19,10 +19,8 @@ import { ProcessSteps } from "@/components/automation/ProcessSteps";
 import AutomationFAQ from "@/components/AutomationFAQ";
 import { CTAButton } from "@/components/CTAButton";
 import { SectionHead } from "@/components/services/SectionHead";
-import { BrandLockup } from "@/components/brand/BrandLockup";
 import { automationPages, getAutomationPage } from "@/lib/data/automation-pages";
 import { getServiceDemo, type ServiceDemo } from "@/lib/data/automation-demos";
-import { altenoUrl, type AltenoCampaign } from "@/lib/alteno";
 import { t } from "@/lib/ui";
 import { cn, firstSentence } from "@/lib/utils";
 
@@ -104,14 +102,6 @@ function ToolChip({ children }: { children: ReactNode }) {
   );
 }
 
-// Kampaň odkazu ALTENO v lockupu nad H1 (kampaně jsou v lib/alteno.ts).
-const ALTENO_CAMPAIGN: Record<string, AltenoCampaign> = {
-  "ai-agenti": "automatizace-ai-agenti",
-  "automatizace-procesu": "automatizace-automatizace-procesu",
-  "chatboti-rag": "automatizace-chatboti-rag",
-  "voice-agenti": "automatizace-voice-agenti",
-};
-
 export function generateStaticParams() {
   return automationPages.map((page) => ({ slug: page.slug }));
 }
@@ -158,7 +148,7 @@ export default async function AutomationServicePage({ params }: Props) {
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Domů", item: "https://vizeon.cz" },
-          { "@type": "ListItem", position: 2, name: "Automatizace", item: "https://vizeon.cz/automatizace" },
+          { "@type": "ListItem", position: 2, name: "Řešení na míru", item: "https://vizeon.cz/reseni-na-miru" },
           { "@type": "ListItem", position: 3, name: page.title, item: url },
         ],
       },
@@ -192,8 +182,8 @@ export default async function AutomationServicePage({ params }: Props) {
       <AnalyticsTracker page={`/automatizace/${page.slug}`} />
 
       <div className={cn(t.container.wide, "pt-16 md:pt-24 pb-16 md:pb-24")}>
-        <Link href="/automatizace" className={t.backLink}>
-          ← Zpět na přehled automatizací
+        <Link href="/reseni-na-miru" className={t.backLink}>
+          ← Řešení na míru
         </Link>
 
         {/* Hero: vlevo název a slib, vpravo 3D scéna služby. */}
@@ -201,18 +191,13 @@ export default async function AutomationServicePage({ params }: Props) {
           <div>
             <div className="mb-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-6">
               <div className="flex flex-wrap items-center gap-3">
-                <p className={t.eyebrow}>Automatizace a AI</p>
+                <p className={t.eyebrow}>Řešení na míru</p>
                 {page.comingSoon ? (
                   <span className="font-body font-medium text-[10px] tracking-[0.1em] uppercase px-2.5 py-[3px] text-[#c9a84c] border border-[rgba(201,168,76,0.4)]">
                     Připravujeme
                   </span>
                 ) : null}
               </div>
-              <BrandLockup
-                size="sm"
-                altenoHref={altenoUrl("/", ALTENO_CAMPAIGN[page.slug] ?? "automatizace-hero")}
-                className="self-start sm:self-auto"
-              />
             </div>
 
             <h1 className="max-w-2xl font-display font-light text-[44px] leading-[1.04] text-[#f0ece6] md:text-[68px]">
@@ -460,14 +445,14 @@ export default async function AutomationServicePage({ params }: Props) {
 
           <div className="mt-10 flex flex-col items-center gap-3 text-center">
             <p className={t.body}>
-              Kolik to bude stát? Orientační ceny automatizací najdete{" "}
-              <Link href="/sluzby#automatizace" className={t.link}>
-                v ceníku
+              Kolik to bude stát? Cenu dostanete v nabídce po{" "}
+              <Link href="/reseni-na-miru" className={t.link}>
+                analýze firmy
               </Link>
-              .
+              , která je zdarma.
             </p>
-            <Link href="/automatizace" className={t.backLink}>
-              ← Zpět na přehled automatizací
+            <Link href="/reseni-na-miru" className={t.backLink}>
+              ← Řešení na míru
             </Link>
           </div>
         </Reveal>
