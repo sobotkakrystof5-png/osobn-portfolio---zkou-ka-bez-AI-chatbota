@@ -118,14 +118,14 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
       <div className={cn(t.container.page, "pt-16 md:pt-24 pb-16 md:pb-24")}>
         {!isLive(post) && (
-          <p className="mb-6 inline-block border border-[#c9a84c]/40 px-3 py-1.5 font-inter text-[11px] uppercase tracking-[0.15em] text-[#c9a84c]">
+          <p className="mb-6 inline-block border border-[#c9a84c]/40 px-3 py-1.5 font-body text-[11px] uppercase tracking-[0.15em] text-[#c9a84c]">
             Náhled, vyjde {new Date(post.publishAt!).toLocaleString("cs-CZ", { timeZone: "Europe/Prague" })}
           </p>
         )}
 
         <PageHeader
           eyebrow={post.category}
-          h1={brandText(post.title, "cormorant")}
+          h1={brandText(post.title, "display")}
           lead={brandText(post.excerpt)}
         />
 

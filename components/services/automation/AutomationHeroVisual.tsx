@@ -79,7 +79,7 @@ export function AutomationHeroVisual({ className }: { className?: string }) {
             <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#c9a84c]">
               <Inbox size={14} strokeWidth={2} className="text-[#080808]" />
             </span>
-            <span className="font-inter text-[13px] text-[#f0ece6]">
+            <span className="font-body text-[13px] text-[#f0ece6]">
               Nová poptávka <span className="tabular-nums text-[#c9a84c]">· {inquiry.time}</span>
             </span>
           </motion.div>
@@ -88,14 +88,14 @@ export function AutomationHeroVisual({ className }: { className?: string }) {
 
       <div aria-hidden="true" className="relative border border-[#c9a84c]/30 bg-[#0b0b0b]">
         <div className="flex items-center justify-between border-b border-white/[0.06] px-6 py-4">
-          <span className="font-inter text-[12px] uppercase tracking-[0.14em] text-text-muted">Poptávka</span>
+          <span className="font-body text-[12px] uppercase tracking-[0.14em] text-text-muted">Poptávka</span>
           <AnimatePresence mode="wait">
             <motion.span
               key={inquiry.id}
               initial={reduced ? false : { opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
-              className="font-inter text-[13px] text-[#f0ece6]"
+              className="font-body text-[13px] text-[#f0ece6]"
             >
               {inquiry.source}
             </motion.span>
@@ -115,8 +115,8 @@ export function AutomationHeroVisual({ className }: { className?: string }) {
               transition={{ duration: 0.4, ease: EASE }}
               className="min-w-0"
             >
-              <p className="truncate font-inter text-[15px] text-[#f0ece6]">{inquiry.topic}</p>
-              <p className="mt-1 font-cormorant text-[24px] leading-none text-[#f0ece6]">{inquiry.name}</p>
+              <p className="truncate font-body text-[15px] text-[#f0ece6]">{inquiry.topic}</p>
+              <p className="mt-1 font-display text-[24px] leading-none text-[#f0ece6]">{inquiry.name}</p>
             </motion.div>
           </AnimatePresence>
         </div>
@@ -154,7 +154,7 @@ export function AutomationHeroVisual({ className }: { className?: string }) {
                 </motion.span>
                 <span
                   className={cn(
-                    "font-inter text-[14px] transition-colors duration-500",
+                    "font-body text-[14px] transition-colors duration-500",
                     isDone ? "text-[#f0ece6]" : "text-text-muted"
                   )}
                 >
@@ -166,11 +166,11 @@ export function AutomationHeroVisual({ className }: { className?: string }) {
         </ol>
 
         <div className="flex items-center justify-between border-t border-white/[0.06] px-6 py-4">
-          <span className="font-inter text-[13px] text-text-muted">Vy u toho být nemusíte</span>
+          <span className="font-body text-[13px] text-text-muted">Vy u toho být nemusíte</span>
           <motion.span
             initial={false}
             animate={{ opacity: finished ? 1 : 0.35 }}
-            className="font-inter text-[12px] font-medium uppercase tracking-[0.12em] text-[#c9a84c]"
+            className="font-body text-[12px] font-medium uppercase tracking-[0.12em] text-[#c9a84c]"
           >
             {finished ? "Vyřízeno" : "Zpracovává se"}
           </motion.span>

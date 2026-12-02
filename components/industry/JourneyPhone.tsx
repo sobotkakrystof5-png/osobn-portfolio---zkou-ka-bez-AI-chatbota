@@ -118,12 +118,12 @@ export function JourneyPhone({ scene, className }: { scene: IndustryScene; class
                   <Bell size={15} strokeWidth={2.2} />
                 </span>
                 <div className="min-w-0">
-                  <p className="flex items-center justify-between gap-2 font-inter text-[11px] text-[#a39a8b]">
+                  <p className="flex items-center justify-between gap-2 font-body text-[11px] text-[#a39a8b]">
                     <span>Vám přišlo</span>
                     <span>teď</span>
                   </p>
-                  <p className="mt-0.5 font-inter text-[13px] font-semibold leading-snug text-[#f6f2ea]">{scene.notify.title}</p>
-                  <p className="mt-0.5 font-inter text-[12px] leading-snug text-[#d6cebf]">{scene.notify.text}</p>
+                  <p className="mt-0.5 font-body text-[13px] font-semibold leading-snug text-[#f6f2ea]">{scene.notify.title}</p>
+                  <p className="mt-0.5 font-body text-[12px] leading-snug text-[#d6cebf]">{scene.notify.text}</p>
                 </div>
               </div>
             </motion.div>
@@ -143,7 +143,7 @@ export function JourneyPhone({ scene, className }: { scene: IndustryScene; class
                 aria-pressed={active}
                 onClick={() => setStage(i)}
                 className={cn(
-                  "group relative overflow-hidden px-1 pb-2.5 pt-2 text-center font-inter text-[12px] transition-colors duration-300 sm:text-[13px]",
+                  "group relative overflow-hidden px-1 pb-2.5 pt-2 text-center font-body text-[12px] transition-colors duration-300 sm:text-[13px]",
                   active ? "text-[#f0ece6]" : "text-text-muted hover:text-text-secondary"
                 )}
               >
@@ -162,7 +162,7 @@ export function JourneyPhone({ scene, className }: { scene: IndustryScene; class
             );
           })}
         </div>
-        <figcaption className="mt-4 min-h-[48px] text-center font-inter text-[15px] leading-relaxed text-text-secondary">
+        <figcaption className="mt-4 min-h-[48px] text-center font-body text-[15px] leading-relaxed text-text-secondary">
           {caption}
         </figcaption>
       </div>
@@ -187,7 +187,7 @@ function StatusBar({ light }: { light: boolean }) {
   return (
     <div
       className={cn(
-        "absolute inset-x-0 top-0 z-20 flex h-[40px] items-center justify-between px-6 pt-1 font-inter text-[11px] font-semibold transition-colors delay-1000 duration-500",
+        "absolute inset-x-0 top-0 z-20 flex h-[40px] items-center justify-between px-6 pt-1 font-body text-[11px] font-semibold transition-colors delay-1000 duration-500",
         light ? "text-white" : "text-[#1d1b18]"
       )}
     >
@@ -217,7 +217,7 @@ function SearchScreen({ scene, typed }: { scene: IndustryScene; typed: number })
     >
       <div className="flex items-center gap-2 rounded-full border border-[#e3ddd3] bg-white px-3.5 py-2.5 shadow-[0_2px_10px_-4px_rgba(0,0,0,0.15)]">
         <Search size={13} className="shrink-0 text-[#8a8070]" />
-        <span className="min-w-0 truncate font-inter text-[12px] text-[#1d1b18]">
+        <span className="min-w-0 truncate font-body text-[12px] text-[#1d1b18]">
           {scene.query.slice(0, typed)}
           {!done && <span className="ml-px inline-block h-[13px] w-px translate-y-[2px] animate-pulse bg-[#1d1b18]" />}
         </span>
@@ -230,27 +230,27 @@ function SearchScreen({ scene, typed }: { scene: IndustryScene; typed: number })
         className="mt-5 space-y-4"
       >
         <div className="relative -mx-2 border border-[#c9a84c]/60 bg-[#fbf7ee] p-2.5">
-          <span className="absolute -top-2 right-2 bg-[#c9a84c] px-1.5 py-0.5 font-inter text-[8px] font-semibold uppercase tracking-[0.1em] text-[#1d1b18]">
+          <span className="absolute -top-2 right-2 bg-[#c9a84c] px-1.5 py-0.5 font-body text-[8px] font-semibold uppercase tracking-[0.1em] text-[#1d1b18]">
             Ukázka
           </span>
-          <p className="flex items-center gap-1.5 font-inter text-[10px] text-[#5d564b]">
+          <p className="flex items-center gap-1.5 font-body text-[10px] text-[#5d564b]">
             <span className="flex h-4 w-4 items-center justify-center rounded-full bg-[#1d1b18] text-[8px] font-semibold text-[#c9a84c]">
               {scene.brand.charAt(0)}
             </span>
             {scene.brand}
           </p>
-          <p className="mt-1.5 font-inter text-[13px] font-medium leading-snug text-[#1a4fb4]">
+          <p className="mt-1.5 font-body text-[13px] font-medium leading-snug text-[#1a4fb4]">
             {scene.brand}: {title}
           </p>
-          <p className="mt-1 font-inter text-[10px] leading-snug text-[#5d564b]">{scene.chips.join(" · ")} · poptávka online</p>
+          <p className="mt-1 font-body text-[10px] leading-snug text-[#5d564b]">{scene.chips.join(" · ")} · poptávka online</p>
         </div>
         {[
           ["Katalog firem v okolí", "Seznam kontaktů bez fotek a cen."],
           ["Profil na sociální síti", "Poslední příspěvek před dvěma lety."],
         ].map(([t, d]) => (
           <div key={t} className="opacity-45">
-            <p className="font-inter text-[12px] text-[#1a4fb4]">{t}</p>
-            <p className="mt-0.5 font-inter text-[10px] text-[#5d564b]">{d}</p>
+            <p className="font-body text-[12px] text-[#1a4fb4]">{t}</p>
+            <p className="mt-0.5 font-body text-[10px] text-[#5d564b]">{d}</p>
           </div>
         ))}
       </motion.div>
@@ -274,10 +274,10 @@ function SiteScreen({ scene, stage }: { scene: IndustryScene; stage: number }) {
     >
       <div className="flex items-center justify-between border-b border-[#1d1b18]/[0.08] px-4 py-2.5">
         <span className="flex items-center gap-2">
-          <span className="flex h-[22px] w-[22px] items-center justify-center bg-[#1d1b18] font-cormorant text-[13px] text-[#c9a84c]">
+          <span className="flex h-[22px] w-[22px] items-center justify-center bg-[#1d1b18] font-display text-[13px] text-[#c9a84c]">
             {scene.brand.charAt(0)}
           </span>
-          <span className="font-inter text-[11px] font-semibold text-[#1d1b18]">{scene.brand}</span>
+          <span className="font-body text-[11px] font-semibold text-[#1d1b18]">{scene.brand}</span>
         </span>
         <Menu size={15} className="text-[#1d1b18]" />
       </div>
@@ -285,15 +285,15 @@ function SiteScreen({ scene, stage }: { scene: IndustryScene; stage: number }) {
       {/* Úvodní obrázek ukázkového webu: tón oboru, název a obor přes něj. */}
       <div className="relative mx-4 mt-3 h-[92px] shrink-0 overflow-hidden" style={{ background: tileBackground(bannerTone(scene)) }}>
         <div className="absolute inset-0 flex flex-col justify-end p-3">
-          <p className="font-inter text-[8px] font-medium uppercase tracking-[0.14em] text-white/80">{scene.headline}</p>
-          <p className="mt-1 font-cormorant text-[21px] leading-none text-white">{scene.brand}</p>
+          <p className="font-body text-[8px] font-medium uppercase tracking-[0.14em] text-white/80">{scene.headline}</p>
+          <p className="mt-1 font-display text-[21px] leading-none text-white">{scene.brand}</p>
         </div>
       </div>
 
       <div className="px-4 pt-3">
         <div className="flex flex-wrap gap-1">
           {scene.chips.map((chip) => (
-            <span key={chip} className="border border-[#1d1b18]/15 px-2 py-1 font-inter text-[9.5px] text-[#3a352e]">
+            <span key={chip} className="border border-[#1d1b18]/15 px-2 py-1 font-body text-[9.5px] text-[#3a352e]">
               {chip}
             </span>
           ))}
@@ -308,7 +308,7 @@ function SiteScreen({ scene, stage }: { scene: IndustryScene; stage: number }) {
         <motion.div
           animate={clicked && !sent ? { scale: [1, 0.94, 1] } : { scale: 1 }}
           transition={{ duration: 0.4, delay: scene.variant === "form" ? 1.9 : scene.variant === "beforeAfter" ? 1.6 : 0.9 }}
-          className="relative flex items-center justify-center gap-2 bg-[#1d1b18] py-3 font-inter text-[11.5px] font-semibold uppercase tracking-[0.08em] text-[#e7cd7c]"
+          className="relative flex items-center justify-center gap-2 bg-[#1d1b18] py-3 font-body text-[11.5px] font-semibold uppercase tracking-[0.08em] text-[#e7cd7c]"
         >
           {scene.variant === "call" && <Phone size={13} strokeWidth={2.4} />}
           {scene.action}
@@ -334,8 +334,8 @@ function SiteScreen({ scene, stage }: { scene: IndustryScene; stage: number }) {
             transition={{ duration: 0.4, delay: sent ? 0 : 1.3 }}
             className="absolute inset-0 z-10 flex flex-col items-center bg-[#1b1a18] pt-[96px] text-center"
           >
-            <p className="font-inter text-[11px] text-[#a39a8b]">{sent ? "Spojeno · 00:12" : "Volání…"}</p>
-            <p className="mt-2 px-6 font-cormorant text-[24px] leading-tight text-[#f6f2ea]">{scene.brand}</p>
+            <p className="font-body text-[11px] text-[#a39a8b]">{sent ? "Spojeno · 00:12" : "Volání…"}</p>
+            <p className="mt-2 px-6 font-display text-[24px] leading-tight text-[#f6f2ea]">{scene.brand}</p>
             <span className="relative mt-auto mb-16 flex h-14 w-14 items-center justify-center rounded-full bg-[#3fae5a] text-white">
               {!sent && <span className="absolute inset-0 animate-ping rounded-full bg-[#3fae5a]/50" />}
               <Phone size={22} strokeWidth={2.2} className="relative" />
@@ -364,8 +364,8 @@ function SiteScreen({ scene, stage }: { scene: IndustryScene; stage: number }) {
               <span className="mx-auto flex h-11 w-11 items-center justify-center rounded-full bg-[#c9a84c] text-[#1d1b18]">
                 <Check size={22} strokeWidth={3} />
               </span>
-              <p className="mt-3 font-inter text-[13px] font-semibold text-[#1d1b18]">{CONFIRM[scene.variant]}</p>
-              <p className="mt-1 font-inter text-[10.5px] leading-snug text-[#5d564b]">Děkujeme, brzy se vám ozveme.</p>
+              <p className="mt-3 font-body text-[13px] font-semibold text-[#1d1b18]">{CONFIRM[scene.variant]}</p>
+              <p className="mt-1 font-body text-[10.5px] leading-snug text-[#5d564b]">Děkujeme, brzy se vám ozveme.</p>
             </motion.div>
           </motion.div>
         )}
@@ -392,16 +392,16 @@ function VariantBody({ scene, clicked }: { scene: IndustryScene; clicked: boolea
 function CallBody({ scene }: { scene: IndustryScene }) {
   return (
     <div>
-      <p className="font-cormorant text-[21px] leading-[1.05] text-[#1d1b18]">Pomoc, když ji potřebujete.</p>
+      <p className="font-display text-[21px] leading-[1.05] text-[#1d1b18]">Pomoc, když ji potřebujete.</p>
       <div className="mt-3 grid grid-cols-2 gap-1.5">
         {["Výjezd do 60 min", "Cena předem", "Záruka na práci", "Platba kartou"].map((item) => (
-          <p key={item} className="flex items-center gap-1.5 bg-white px-2 py-2 font-inter text-[9.5px] text-[#3a352e]">
+          <p key={item} className="flex items-center gap-1.5 bg-white px-2 py-2 font-body text-[9.5px] text-[#3a352e]">
             <Check size={10} strokeWidth={3} className="shrink-0 text-[#9a7a2c]" />
             {item}
           </p>
         ))}
       </div>
-      <p className="mt-3 flex items-center gap-2 font-inter text-[10px] text-[#5d564b]">
+      <p className="mt-3 flex items-center gap-2 font-body text-[10px] text-[#5d564b]">
         <span className="relative flex h-2 w-2">
           <span className="absolute inset-0 animate-ping rounded-full bg-[#3fae5a]/60" />
           <span className="relative h-2 w-2 rounded-full bg-[#3fae5a]" />
@@ -425,13 +425,13 @@ function BookingBody({ scene, clicked }: { scene: IndustryScene; clicked: boolea
 
   return (
     <div>
-      <p className="font-inter text-[10px] font-medium text-[#3a352e]">Vyberte termín</p>
+      <p className="font-body text-[10px] font-medium text-[#3a352e]">Vyberte termín</p>
       <div className="mt-2 grid grid-cols-5 gap-1">
         {days.map(([d, n], i) => (
           <span
             key={d}
             className={cn(
-              "flex flex-col items-center py-1.5 font-inter text-[9px]",
+              "flex flex-col items-center py-1.5 font-body text-[9px]",
               i === 4 ? "bg-[#1d1b18] text-[#e7cd7c]" : "bg-white text-[#5d564b]"
             )}
           >
@@ -449,7 +449,7 @@ function BookingBody({ scene, clicked }: { scene: IndustryScene; clicked: boolea
               animate={chosen ? { scale: [1, 1.08, 1] } : { scale: 1 }}
               transition={{ duration: 0.4, delay: 0.35 }}
               className={cn(
-                "py-2 text-center font-inter text-[10.5px] font-medium transition-colors duration-300",
+                "py-2 text-center font-body text-[10.5px] font-medium transition-colors duration-300",
                 chosen
                   ? "bg-[#c9a84c] text-[#1d1b18] delay-300"
                   : i === 0 || i === 2
@@ -481,7 +481,7 @@ function GalleryBody({ scene, clicked }: { scene: IndustryScene; clicked: boolea
             className={cn("relative block overflow-hidden", i === 0 ? "col-span-2 row-span-2 aspect-square" : "aspect-square")}
             style={{ background: tileBackground(tones[i % tones.length]) }}
           >
-            <span className="absolute bottom-1 left-1.5 font-inter text-[8px] font-medium text-white/85">{label}</span>
+            <span className="absolute bottom-1 left-1.5 font-body text-[8px] font-medium text-white/85">{label}</span>
           </span>
         ))}
       </div>
@@ -496,8 +496,8 @@ function GalleryBody({ scene, clicked }: { scene: IndustryScene; clicked: boolea
             className="absolute inset-0 z-[1] flex flex-col justify-end p-2.5"
             style={{ background: tileBackground(tones[0]) }}
           >
-            <p className="font-cormorant text-[19px] leading-none text-white">{tiles[0]}</p>
-            <p className="mt-1 font-inter text-[9px] text-white/75">Realizace na míru · detail</p>
+            <p className="font-display text-[19px] leading-none text-white">{tiles[0]}</p>
+            <p className="mt-1 font-body text-[9px] text-white/75">Realizace na míru · detail</p>
           </motion.div>
         )}
       </AnimatePresence>
@@ -548,12 +548,12 @@ function BeforeAfterBody({ scene, clicked }: { scene: IndustryScene; clicked: bo
         animate={{ left: clicked ? ["50%", "8%", "82%", "50%"] : "50%" }}
         transition={{ duration: 2.2, ease: "easeInOut", times: [0, 0.4, 0.75, 1] }}
       >
-        <span className="absolute left-1/2 top-1/2 flex h-6 w-6 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white font-inter text-[9px] font-semibold text-[#1d1b18]">
+        <span className="absolute left-1/2 top-1/2 flex h-6 w-6 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white font-body text-[9px] font-semibold text-[#1d1b18]">
           ↔
         </span>
       </motion.div>
-      <span className="absolute left-1.5 top-1.5 bg-black/55 px-1.5 py-0.5 font-inter text-[8.5px] font-medium text-white">Před</span>
-      <span className="absolute right-1.5 top-1.5 bg-white/80 px-1.5 py-0.5 font-inter text-[8.5px] font-medium text-[#1d1b18]">Po</span>
+      <span className="absolute left-1.5 top-1.5 bg-black/55 px-1.5 py-0.5 font-body text-[8.5px] font-medium text-white">Před</span>
+      <span className="absolute right-1.5 top-1.5 bg-white/80 px-1.5 py-0.5 font-body text-[8.5px] font-medium text-[#1d1b18]">Po</span>
     </div>
   );
 }
@@ -561,11 +561,11 @@ function BeforeAfterBody({ scene, clicked }: { scene: IndustryScene; clicked: bo
 function FormBody({ scene, clicked }: { scene: IndustryScene; clicked: boolean }) {
   return (
     <div className="space-y-2">
-      <p className="font-inter text-[10px] font-medium text-[#3a352e]">Nezávazná poptávka</p>
+      <p className="font-body text-[10px] font-medium text-[#3a352e]">Nezávazná poptávka</p>
       {(scene.fields ?? []).map((field, i) => (
         <div key={field.label}>
-          <p className="font-inter text-[8.5px] uppercase tracking-[0.08em] text-[#8a8070]">{field.label}</p>
-          <div className="mt-0.5 flex h-[26px] items-center overflow-hidden bg-white px-2 font-inter text-[10.5px] text-[#1d1b18]">
+          <p className="font-body text-[8.5px] uppercase tracking-[0.08em] text-[#8a8070]">{field.label}</p>
+          <div className="mt-0.5 flex h-[26px] items-center overflow-hidden bg-white px-2 font-body text-[10.5px] text-[#1d1b18]">
             {clicked ? (
               <motion.span
                 initial={{ clipPath: "inset(0 100% 0 0)" }}

@@ -78,7 +78,7 @@ export function ServiceFinder({ summaries }: { summaries: Record<string, string>
   return (
     <div ref={rootRef} className="grid gap-8 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-14">
       <div>
-        <p className="mb-5 font-inter text-[12px] uppercase tracking-[0.14em] text-text-muted">Váš problém</p>
+        <p className="mb-5 font-body text-[12px] uppercase tracking-[0.14em] text-text-muted">Váš problém</p>
         <ul className="space-y-3">
           {ITEMS.map((option, index) => {
             const Icon = option.icon;
@@ -106,7 +106,7 @@ export function ServiceFinder({ summaries }: { summaries: Record<string, string>
                   >
                     <Icon size={18} strokeWidth={1.5} />
                   </span>
-                  <span className={cn("font-inter text-[16px] leading-snug", isActive ? "text-[#f0ece6]" : "text-text-secondary group-hover:text-[#f0ece6]")}>
+                  <span className={cn("font-body text-[16px] leading-snug", isActive ? "text-[#f0ece6]" : "text-text-secondary group-hover:text-[#f0ece6]")}>
                     {option.pain}
                   </span>
                   {/* Proužek odpočítává, kdy se výběr sám posune. */}
@@ -141,16 +141,16 @@ export function ServiceFinder({ summaries }: { summaries: Record<string, string>
               <ServiceArtwork slug={item.slug} id={`finder-${item.slug}`} />
             </div>
             <div className="flex flex-1 flex-col p-7 md:p-9">
-              <p className="font-inter text-[12px] uppercase tracking-[0.14em] text-[#c9a84c]">Řešení</p>
+              <p className="font-body text-[12px] uppercase tracking-[0.14em] text-[#c9a84c]">Řešení</p>
               <div className="mt-3 flex flex-wrap items-center gap-3">
-                <h3 className="font-cormorant font-light text-[32px] leading-none text-[#f0ece6] md:text-[40px]">{item.title}</h3>
+                <h3 className="font-display font-light text-[32px] leading-none text-[#f0ece6] md:text-[40px]">{item.title}</h3>
                 {item.comingSoon ? (
-                  <span className="border border-[rgba(201,168,76,0.4)] px-2.5 py-[3px] font-inter text-[10px] font-medium uppercase tracking-[0.1em] text-[#c9a84c]">
+                  <span className="border border-[rgba(201,168,76,0.4)] px-2.5 py-[3px] font-body text-[10px] font-medium uppercase tracking-[0.1em] text-[#c9a84c]">
                     Připravujeme
                   </span>
                 ) : null}
               </div>
-              <p className="mt-4 font-inter text-[16px] leading-[1.7] text-text-secondary">{summaries[item.slug]}</p>
+              <p className="mt-4 font-body text-[16px] leading-[1.7] text-text-secondary">{summaries[item.slug]}</p>
               <ul className="mt-6 space-y-3">
                 {item.checks.map((check, index) => (
                   <motion.li
@@ -158,7 +158,7 @@ export function ServiceFinder({ summaries }: { summaries: Record<string, string>
                     initial={reduced ? false : { opacity: 0, x: 12 }}
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.4, delay: reduced ? 0 : 0.12 + index * 0.1, ease: EASE }}
-                    className="flex items-center gap-3 font-inter text-[15px] text-[#f0ece6]"
+                    className="flex items-center gap-3 font-body text-[15px] text-[#f0ece6]"
                   >
                     <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#c9a84c]" aria-hidden="true">
                       <Check size={11} strokeWidth={3} className="text-[#080808]" />
@@ -169,7 +169,7 @@ export function ServiceFinder({ summaries }: { summaries: Record<string, string>
               </ul>
               <Link
                 href={`/automatizace/${item.slug}`}
-                className="mt-auto inline-flex w-fit items-center gap-2 pt-8 font-inter text-[13px] font-medium uppercase tracking-[0.1em] text-[#c9a84c] transition-colors duration-300 hover:text-[#d4b968]"
+                className="mt-auto inline-flex w-fit items-center gap-2 pt-8 font-body text-[13px] font-medium uppercase tracking-[0.1em] text-[#c9a84c] transition-colors duration-300 hover:text-[#d4b968]"
               >
                 Jak to funguje →
               </Link>

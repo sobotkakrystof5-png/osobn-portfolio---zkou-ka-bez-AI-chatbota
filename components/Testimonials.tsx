@@ -23,7 +23,7 @@ export default function Testimonials() {
             initial="hidden"
             whileInView="visible"
             viewport={viewport}
-            className="font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c] mb-4"
+            className="font-mono font-normal text-[11px] uppercase tracking-[0.14em] text-[#c9a84c] mb-4"
           >
             Upřímně
           </motion.p>
@@ -33,7 +33,7 @@ export default function Testimonials() {
             initial="hidden"
             whileInView="visible"
             viewport={viewport}
-            className="font-cormorant font-light text-[32px] md:text-[56px] leading-[1.1] text-[#f0ece6] mb-8 max-w-2xl"
+            className="font-display font-light text-[32px] md:text-[56px] leading-[1.1] text-[#f0ece6] mb-8 max-w-2xl"
           >
             Co o nás <span className="italic">říkají klienti.</span>
           </motion.h2>
@@ -43,7 +43,7 @@ export default function Testimonials() {
             initial="hidden"
             whileInView="visible"
             viewport={viewport}
-            className="font-inter font-normal text-[16px] md:text-[18px] text-text-secondary max-w-2xl mb-12 leading-[1.9]"
+            className="font-body font-normal text-[16px] md:text-[18px] text-text-secondary max-w-2xl mb-12 leading-[1.9]"
           >
             Stavím portfolio referencí krok za krokem. Každému projektu věnuji{" "}
             <span className="text-[#f0ece6]">
@@ -72,7 +72,7 @@ export default function Testimonials() {
           >
             <button
               onClick={() => setModalOpen(true)}
-              className="inline-flex items-center font-inter font-medium text-[13px] tracking-[0.1em] uppercase text-[#080808] bg-[#c9a84c] px-8 py-4 hover:bg-[#d4b968] transition-all duration-300"
+              className="inline-flex items-center font-body font-medium text-[13px] tracking-[0.1em] uppercase text-[#080808] bg-[#c9a84c] px-8 py-4 hover:bg-[#d4b968] transition-all duration-300"
             >
               Pojďme do toho společně →
             </button>

@@ -51,7 +51,7 @@ export function RuleCard({
         <rect x={left} y={top} width={width} height={height} rx={2} fill="#0f0e0b" stroke="rgba(201,168,76,0.5)" />
         <rect x={left} y={top} width={width} height={2} fill="#c9a84c" />
         <Icon x={left + 12} y={top + 11} width={13} height={13} strokeWidth={2} color="#c9a84c" />
-        <text x={left + 32} y={top + 18} dominantBaseline="central" fontSize={11} fontWeight={500} letterSpacing="1.4" fill="#a39a8b" className="font-inter">
+        <text x={left + 32} y={top + 18} dominantBaseline="central" fontSize={11} fontWeight={500} letterSpacing="1.4" fill="#a39a8b" className="font-body">
           {title.toUpperCase()}
         </text>
         {rows.map((row, index) => {
@@ -79,7 +79,7 @@ export function RuleCard({
                 <circle cx={left + 18.5} cy={rowTop + rowH / 2 - 1} r={7} fill={color} />
                 <Check x={left + 14} y={rowTop + rowH / 2 - 5.5} width={9} height={9} strokeWidth={3.4} color="#080808" />
               </motion.g>
-              <text x={left + 32} y={rowTop + rowH / 2 - 1} dominantBaseline="central" fontSize={SIZE} fill={row.match ? "#f0ece6" : "#c3bbad"} className="font-inter">
+              <text x={left + 32} y={rowTop + rowH / 2 - 1} dominantBaseline="central" fontSize={SIZE} fill={row.match ? "#f0ece6" : "#c3bbad"} className="font-body">
                 {row.text}
               </text>
             </g>

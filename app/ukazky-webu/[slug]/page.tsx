@@ -38,8 +38,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   };
 }
 
-const sectionLabel = "font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c] mb-4";
-const sectionTitle = "font-cormorant font-light text-[32px] md:text-[44px] leading-[1.08] text-[#f0ece6]";
+const sectionLabel = "font-mono font-normal text-[11px] uppercase tracking-[0.14em] text-[#c9a84c] mb-4";
+const sectionTitle = "font-display font-light text-[32px] md:text-[44px] leading-[1.08] text-[#f0ece6]";
 
 export default async function ProjectDetailPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
@@ -94,10 +94,10 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
           <header className="mt-10 grid gap-10 lg:grid-cols-12 lg:items-end lg:gap-14">
             <div className="lg:col-span-7">
               <p className={t.eyebrow}>{project.kind}</p>
-              <h1 className="mt-4 mb-5 font-cormorant font-light text-[44px] md:text-[72px] leading-[1.02] text-[#f0ece6]">
-                {brandText(project.title, "cormorant")}
+              <h1 className="mt-4 mb-5 font-display font-light text-[44px] md:text-[72px] leading-[1.02] text-[#f0ece6]">
+                {brandText(project.title, "display")}
               </h1>
-              <p className="max-w-xl font-inter font-normal text-[17px] md:text-[19px] leading-[1.65] text-text-secondary">
+              <p className="max-w-xl font-body font-normal text-[17px] md:text-[19px] leading-[1.65] text-text-secondary">
                 {project.tagline}
               </p>
             </div>
@@ -106,8 +106,8 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
               <dl className="grid grid-cols-2 gap-px border border-white/[0.07] bg-white/[0.07]">
                 {facts.map((f) => (
                   <div key={f.label} className="bg-[#080808] p-4 md:p-5">
-                    <dt className="mb-1.5 font-inter font-medium text-[10px] uppercase tracking-[0.16em] text-text-muted">{f.label}</dt>
-                    <dd className="font-inter text-[14px] leading-[1.45] text-[#f0ece6]">{f.value}</dd>
+                    <dt className="mb-1.5 font-body font-medium text-[10px] uppercase tracking-[0.16em] text-text-muted">{f.label}</dt>
+                    <dd className="font-body text-[14px] leading-[1.45] text-[#f0ece6]">{f.value}</dd>
                   </div>
                 ))}
               </dl>
@@ -116,11 +116,11 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
                   href={project.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 bg-[#c9a84c] px-6 py-3.5 font-inter font-medium text-[12px] uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968]"
+                  className="inline-flex items-center gap-2 bg-[#c9a84c] px-6 py-3.5 font-body font-medium text-[12px] uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968]"
                 >
                   Navštívit web <ArrowUpRight size={14} aria-hidden="true" />
                 </a>
-                <span className="font-inter text-[13px] text-text-muted">{host}</span>
+                <span className="font-body text-[13px] text-text-muted">{host}</span>
               </div>
             </div>
           </header>
@@ -145,7 +145,7 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
             }
           />
           {screens.full && (
-            <p className="mt-4 font-inter text-[12px] text-text-muted">
+            <p className="mt-4 font-body text-[12px] text-text-muted">
               Najeďte myší na obrazovku (v mobilu na ni klepněte) a web se sám projede až dolů.
             </p>
           )}
@@ -156,7 +156,7 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
           <div className="lg:col-span-5">
             <p className={sectionLabel}>O projektu</p>
             <h2 className={cn(sectionTitle, "mb-6")}>Zadání a cíl</h2>
-            <p className="font-inter text-[16px] leading-[1.8] text-text-secondary">{project.description}</p>
+            <p className="font-body text-[16px] leading-[1.8] text-text-secondary">{project.description}</p>
           </div>
           <div className="lg:col-span-7">
             <p className={sectionLabel}>Co jsme vytvořili</p>
@@ -167,9 +167,9 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
                     <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[#c9a84c]/40 text-[#c9a84c]">
                       <Check size={16} aria-hidden="true" />
                     </span>
-                    <span className="font-inter text-[11px] tracking-[0.14em] text-white/25">{String(i + 1).padStart(2, "0")}</span>
+                    <span className="font-body text-[11px] tracking-[0.14em] text-white/25">{String(i + 1).padStart(2, "0")}</span>
                   </div>
-                  <p className="font-inter text-[15px] leading-[1.6] text-[#e6e0d6]">{h}</p>
+                  <p className="font-body text-[15px] leading-[1.6] text-[#e6e0d6]">{h}</p>
                 </li>
               ))}
             </ul>
@@ -208,12 +208,12 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
         {quote && (
           <section className={cn(t.container.page, "mt-24 md:mt-32 text-center")}>
             <p className={sectionLabel}>Slovo klienta</p>
-            <blockquote className="font-cormorant font-light italic text-[24px] md:text-[32px] leading-[1.4] text-[#f0ece6]">
+            <blockquote className="font-display font-light italic text-[24px] md:text-[32px] leading-[1.4] text-[#f0ece6]">
               <span className="text-[#c9a84c]">„</span>
-              {brandText(quote.quote, "cormorant")}
+              {brandText(quote.quote, "display")}
               <span className="text-[#c9a84c]">“</span>
             </blockquote>
-            <p className="mt-6 font-inter text-[12px] uppercase tracking-[0.14em] text-text-muted">
+            <p className="mt-6 font-body text-[12px] uppercase tracking-[0.14em] text-text-muted">
               {quote.name} <span className="mx-2 text-white/20">/</span> {quote.urlLabel}
             </p>
           </section>
@@ -225,7 +225,7 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
               href={project.internalLink.href}
               className="group flex items-center justify-between gap-6 border border-[#c9a84c]/25 p-6 md:p-7 transition-colors duration-300 hover:border-[#c9a84c]/60"
             >
-              <span className="font-cormorant font-light text-[22px] md:text-[26px] text-[#f0ece6]">{project.internalLink.text}</span>
+              <span className="font-display font-light text-[22px] md:text-[26px] text-[#f0ece6]">{project.internalLink.text}</span>
               <ArrowRight size={18} className="shrink-0 text-[#c9a84c] transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true" />
             </Link>
           </div>
@@ -249,14 +249,14 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
                   isNext && "md:items-end md:text-right",
                 )}
               >
-                <span className={cn("flex items-center gap-2 font-inter font-medium text-[11px] uppercase tracking-[0.16em] text-[#c9a84c]", isNext && "flex-row-reverse")}>
+                <span className={cn("flex items-center gap-2 font-body font-medium text-[11px] uppercase tracking-[0.16em] text-[#c9a84c]", isNext && "flex-row-reverse")}>
                   {isNext ? <ArrowRight size={14} aria-hidden="true" /> : <ArrowLeft size={14} aria-hidden="true" />}
                   {label}
                 </span>
-                <span className="font-cormorant font-light text-[30px] md:text-[40px] leading-[1.05] text-[#f0ece6] transition-colors duration-300 group-hover:text-[#c9a84c]">
-                  {brandText(p.title, "cormorant")}
+                <span className="font-display font-light text-[30px] md:text-[40px] leading-[1.05] text-[#f0ece6] transition-colors duration-300 group-hover:text-[#c9a84c]">
+                  {brandText(p.title, "display")}
                 </span>
-                <span className="font-inter text-[13px] text-text-muted">{p.kind} / {p.category}</span>
+                <span className="font-body text-[13px] text-text-muted">{p.kind} / {p.category}</span>
               </Link>
             ))}
           </div>

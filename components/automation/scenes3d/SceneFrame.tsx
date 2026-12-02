@@ -88,7 +88,7 @@ export function SceneFrame({
           {!reduced ? <span className="absolute inset-0 animate-ping rounded-full bg-[#c9a84c]/60" /> : null}
           <span className="relative h-2 w-2 rounded-full bg-[#c9a84c]" />
         </span>
-        <span className="flex items-center gap-2 border border-[#c9a84c]/35 bg-[#100e09] px-3 py-2 font-inter text-[13px] text-[#f0ece6]">
+        <span className="flex items-center gap-2 border border-[#c9a84c]/35 bg-[#100e09] px-3 py-2 font-body text-[13px] text-[#f0ece6]">
           <ChipIcon size={14} strokeWidth={1.75} className="text-[#c9a84c]" />
           {chip.label}
         </span>
@@ -138,13 +138,13 @@ export function SceneFrame({
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -6 }}
               transition={{ duration: 0.18, ease: EASE }}
-              className="font-inter text-[15px] font-medium leading-snug text-[#f0ece6]"
+              className="font-body text-[15px] font-medium leading-snug text-[#f0ece6]"
               aria-live="polite"
             >
               {text}
             </motion.p>
           </AnimatePresence>
-          <span className="shrink-0 pt-0.5 font-inter text-[12px] tabular-nums tracking-[0.1em] text-text-muted">
+          <span className="shrink-0 pt-0.5 font-body text-[12px] tabular-nums tracking-[0.1em] text-text-muted">
             {String(shown + 1).padStart(2, "0")} / {String(phases.length).padStart(2, "0")}
           </span>
         </div>

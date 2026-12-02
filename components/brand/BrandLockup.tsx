@@ -67,7 +67,7 @@ export function BrandLockup({
         </span>
       )}
       {/* `-top` zvedá „×" z účaří na střed výšky verzálek obou slov. */}
-      <span aria-hidden="true" className="relative -top-[0.3em] mx-[0.45em] font-inter font-normal text-[0.6em] text-text-secondary">
+      <span aria-hidden="true" className="relative -top-[0.3em] mx-[0.45em] font-body font-normal text-[0.6em] text-text-secondary">
         ×
       </span>
       <Link href="/" aria-label="VIZEON" className="group/vizeon flex">

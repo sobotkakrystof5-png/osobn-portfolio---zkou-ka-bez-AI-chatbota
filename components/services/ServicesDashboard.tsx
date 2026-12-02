@@ -71,7 +71,7 @@ export default function ServicesDashboard() {
       {/* Kategorie. U dlouhých panelů zůstává nabídka na desktopu v záběru. */}
       <div className="[grid-area:nav] min-w-0 border-b border-white/[0.07] lg:border-b-0 lg:border-r">
         <div className="lg:sticky lg:top-24">
-          <p className="hidden lg:block px-6 pt-6 pb-3 font-inter font-medium text-[11px] uppercase tracking-[0.14em] text-text-muted">
+          <p className="hidden lg:block px-6 pt-6 pb-3 font-body font-medium text-[11px] uppercase tracking-[0.14em] text-text-muted">
             Kategorie
           </p>
           <div
@@ -115,8 +115,8 @@ export default function ServicesDashboard() {
                     aria-hidden="true"
                     className={cn("shrink-0 transition-colors duration-200", selected ? "text-[#c9a84c]" : "text-text-muted group-hover:text-[#c9a84c]")}
                   />
-                  <span className="font-inter font-normal text-[14px] whitespace-nowrap">{service.label}</span>
-                  <span className="ml-auto hidden pl-3 font-inter font-normal text-[12px] text-text-muted whitespace-nowrap lg:block">
+                  <span className="font-body font-normal text-[14px] whitespace-nowrap">{service.label}</span>
+                  <span className="ml-auto hidden pl-3 font-body font-normal text-[12px] text-text-muted whitespace-nowrap lg:block">
                     {price ?? "Na míru"}
                   </span>
                 </button>
@@ -129,7 +129,7 @@ export default function ServicesDashboard() {
       {/* Podmínky: na desktopu pata postranního sloupce, na mobilu pod panelem. */}
       <ul className="[grid-area:terms] flex flex-wrap gap-x-6 gap-y-2.5 border-t border-white/[0.07] px-6 py-5 lg:flex-col lg:border-r">
         {TERMS.map((term) => (
-          <li key={term} className="flex items-center gap-2.5 font-inter font-normal text-[12px] text-text-secondary">
+          <li key={term} className="flex items-center gap-2.5 font-body font-normal text-[12px] text-text-secondary">
             <Check size={13} strokeWidth={2} className="shrink-0 text-[#c9a84c]" aria-hidden="true" />
             {term}
           </li>
@@ -154,8 +154,8 @@ export default function ServicesDashboard() {
             >
               <div className="mb-6 flex items-start justify-between gap-4">
                 <div>
-                    <h2 className="font-cormorant font-light text-[28px] md:text-[34px] leading-[1.1] text-[#f0ece6]">{service.title}</h2>
-                    <p className="mt-1 font-inter font-normal text-[13px] text-text-muted">{service.subtitle}</p>
+                    <h2 className="font-display font-light text-[28px] md:text-[34px] leading-[1.1] text-[#f0ece6]">{service.title}</h2>
+                    <p className="mt-1 font-body font-normal text-[13px] text-text-muted">{service.subtitle}</p>
                   </div>
                 {service.badge && (
                   <span className="hidden sm:inline-flex">
@@ -164,7 +164,7 @@ export default function ServicesDashboard() {
                 )}
               </div>
 
-              <p className="mb-8 max-w-2xl font-inter font-normal text-[15px] leading-[1.8] text-text-secondary">
+              <p className="mb-8 max-w-2xl font-body font-normal text-[15px] leading-[1.8] text-text-secondary">
                 {typeof service.description === "string" ? brandText(service.description) : service.description}
               </p>
 
@@ -175,17 +175,17 @@ export default function ServicesDashboard() {
                   <TableHead left="Co zahrnuje" right="Cena" />
                   <ul className="grid gap-x-6 gap-y-3 px-4 py-5 sm:grid-cols-2 sm:px-5">
                     {service.includes.map((item) => (
-                      <li key={item} className="flex items-center gap-2.5 font-inter font-normal text-[14px] text-[#f0ece6]">
+                      <li key={item} className="flex items-center gap-2.5 font-body font-normal text-[14px] text-[#f0ece6]">
                         <Check size={14} strokeWidth={1.75} className="shrink-0 text-[#c9a84c]" aria-hidden="true" />
                         {item}
                       </li>
                     ))}
                   </ul>
                   <div className="flex flex-col gap-3 border-t border-white/[0.05] px-4 py-4 sm:flex-row sm:items-start sm:justify-between sm:gap-5 sm:px-5">
-                    <p className="font-inter font-normal text-[13px] leading-[1.65] text-text-secondary">
+                    <p className="font-body font-normal text-[13px] leading-[1.65] text-text-secondary">
                       Cenu určuje rozsah. Nabídku dostanete po konzultaci zdarma.
                     </p>
-                    <p className="shrink-0 font-cormorant font-normal text-[22px] md:text-[24px] leading-none text-[#f0ece6]">
+                    <p className="shrink-0 font-display font-normal text-[22px] md:text-[24px] leading-none text-[#f0ece6]">
                       Na míru
                     </p>
                   </div>
@@ -193,7 +193,7 @@ export default function ServicesDashboard() {
               )}
 
               {service.id === "automatizace" && (
-                <p className="mt-5 max-w-2xl font-inter font-normal text-[13px] leading-[1.8] text-text-secondary">
+                <p className="mt-5 max-w-2xl font-body font-normal text-[13px] leading-[1.8] text-text-secondary">
                   Automatizace má pevnou cenu předem, u AI agentů a chatbotů záleží na rozsahu. Kolik vám
                   rutina bere času, spočítáte v{" "}
                   <a
@@ -214,7 +214,7 @@ export default function ServicesDashboard() {
                     <Link
                       key={link.href}
                       href={link.href}
-                      className="font-inter font-normal text-[12px] text-text-secondary border border-white/[0.08] px-3 py-1.5 hover:text-[#f0ece6] hover:border-[#c9a84c]/40 transition-colors duration-200"
+                      className="font-body font-normal text-[12px] text-text-secondary border border-white/[0.08] px-3 py-1.5 hover:text-[#f0ece6] hover:border-[#c9a84c]/40 transition-colors duration-200"
                     >
                       {link.label}
                     </Link>
@@ -223,13 +223,13 @@ export default function ServicesDashboard() {
               )}
 
               <div className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-4 border-t border-white/[0.07] pt-6">
-                <CTAButton className="font-inter font-medium text-[12px] tracking-[0.1em] uppercase text-[#080808] bg-[#c9a84c] px-6 py-3 hover:bg-[#d4b968] transition-colors duration-300">
+                <CTAButton className="font-body font-medium text-[12px] tracking-[0.1em] uppercase text-[#080808] bg-[#c9a84c] px-6 py-3 hover:bg-[#d4b968] transition-colors duration-300">
                   Chci plán a cenu
                 </CTAButton>
                 {service.href && (
                   <Link
                     href={service.href}
-                    className="inline-flex items-center gap-2 font-inter font-medium text-[12px] tracking-[0.1em] uppercase text-[#c9a84c] hover:text-[#d4b968] transition-colors duration-300"
+                    className="inline-flex items-center gap-2 font-body font-medium text-[12px] tracking-[0.1em] uppercase text-[#c9a84c] hover:text-[#d4b968] transition-colors duration-300"
                   >
                     Detail služby <ArrowRight size={14} aria-hidden="true" />
                   </Link>

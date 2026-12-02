@@ -75,14 +75,14 @@ export function EshopPricing() {
             <ShoppingBag size={28} strokeWidth={1.1} className="text-[#c9a84c]" />
           </span>
         </span>
-        <p className="mt-8 w-fit border border-[#c9a84c]/25 bg-[#c9a84c]/[0.07] px-3 py-1.5 font-inter font-medium text-[11px] uppercase tracking-[0.16em] text-[#c9a84c]">
+        <p className="mt-8 w-fit border border-[#c9a84c]/25 bg-[#c9a84c]/[0.07] px-3 py-1.5 font-body font-medium text-[11px] uppercase tracking-[0.16em] text-[#c9a84c]">
           Jeden balíček
         </p>
-        <h3 className="mt-5 font-cormorant font-light text-[36px] leading-none text-[#f0ece6]">{ESHOP_PACKAGE}</h3>
-        <p className="mt-5 font-cormorant font-light text-[56px] leading-none lining-nums text-[#f0ece6] md:text-[64px]">
+        <h3 className="mt-5 font-display font-light text-[36px] leading-none text-[#f0ece6]">{ESHOP_PACKAGE}</h3>
+        <p className="mt-5 font-display font-light text-[56px] leading-none lining-nums text-[#f0ece6] md:text-[64px]">
           <PriceLabel price={price} />
         </p>
-        <p className="mt-3 font-inter text-[15px] leading-[1.7] text-text-secondary">
+        <p className="mt-3 font-body text-[15px] leading-[1.7] text-text-secondary">
           Na Shopify, nebo ve vlastním kódu. Podle toho, co váš e-shop potřebuje.
         </p>
 
@@ -94,7 +94,7 @@ export function EshopPricing() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={viewport}
               transition={{ duration: reduced ? 0 : 0.4, delay: reduced ? 0 : 0.2 + index * 0.07 }}
-              className="flex items-start gap-3 font-inter text-[15px] leading-[1.5] text-[#f0ece6]"
+              className="flex items-start gap-3 font-body text-[15px] leading-[1.5] text-[#f0ece6]"
             >
               <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#c9a84c]" aria-hidden="true">
                 <Check size={11} strokeWidth={3} className="text-[#080808]" />
@@ -105,18 +105,18 @@ export function EshopPricing() {
         </ul>
 
         <div className="mt-auto pt-10">
-          <CTAButton className="flex w-full justify-center bg-[#c9a84c] text-center px-6 py-4 font-inter font-medium text-[13px] uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968]">
+          <CTAButton className="flex w-full justify-center bg-[#c9a84c] text-center px-6 py-4 font-body font-medium text-[13px] uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968]">
             Chci cenu pro svůj e-shop →
           </CTAButton>
-          <p className="mt-4 font-inter text-[13px] leading-[1.6] text-text-muted">
+          <p className="mt-4 font-body text-[13px] leading-[1.6] text-text-muted">
             Poplatky platební bráně, dopravcům a případné předplatné Shopify platíte přímo jim.
           </p>
         </div>
       </motion.div>
 
       <div>
-        <h3 className="font-cormorant font-light text-[30px] leading-[1.1] text-[#f0ece6] md:text-[36px]">Od čeho se cena odvíjí</h3>
-        <div className="mt-6 flex items-center gap-3 font-inter text-[12px] uppercase tracking-[0.12em] text-text-muted" aria-hidden="true">
+        <h3 className="font-display font-light text-[30px] leading-[1.1] text-[#f0ece6] md:text-[36px]">Od čeho se cena odvíjí</h3>
+        <div className="mt-6 flex items-center gap-3 font-body text-[12px] uppercase tracking-[0.12em] text-text-muted" aria-hidden="true">
           <span className="text-[#c9a84c]">Základní cena</span>
           <span className="h-px flex-1 bg-[#c9a84c]/30" />
           <ArrowRight size={13} />
@@ -134,12 +134,12 @@ export function EshopPricing() {
                 viewport={viewport}
                 className="grid grid-cols-[auto_minmax(0,1fr)] gap-x-5"
               >
-                <span aria-hidden="true" className="w-9 font-cormorant text-[32px] font-light leading-none lining-nums text-[#c9a84c]/70">
+                <span aria-hidden="true" className="w-9 font-display text-[32px] font-light leading-none lining-nums text-[#c9a84c]/70">
                   {String(factorIndex + 1).padStart(2, "0")}
                 </span>
                 <div>
-                  <h4 className="font-inter text-[17px] font-medium text-[#f0ece6]">{factor.title}</h4>
-                  <p className="mt-1.5 font-inter text-[15px] leading-[1.65] text-text-secondary">{factor.text}</p>
+                  <h4 className="font-body text-[17px] font-medium text-[#f0ece6]">{factor.title}</h4>
+                  <p className="mt-1.5 font-body text-[15px] leading-[1.65] text-text-secondary">{factor.text}</p>
                   <ol className="mt-4 grid grid-cols-3 gap-1.5" aria-label={`${factor.title}: od základu po náročnější řešení`}>
                     {factor.scale.map((level, levelIndex) => (
                       <li key={level}>
@@ -156,7 +156,7 @@ export function EshopPricing() {
                           }}
                         />
                         <span
-                          className={`mt-2 block font-inter text-[13px] leading-[1.35] ${
+                          className={`mt-2 block font-body text-[13px] leading-[1.35] ${
                             levelIndex === 0 ? "text-[#f0ece6]" : "text-text-muted"
                           }`}
                         >
@@ -215,14 +215,14 @@ export function PlatformChoice() {
                 <Icon size={22} strokeWidth={1.25} className="text-[#c9a84c]" />
               </span>
               <div>
-                <h3 className="font-cormorant font-light text-[30px] leading-none text-[#f0ece6]">{platform.name}</h3>
-                <p className="mt-1 font-inter text-[12px] uppercase tracking-[0.12em] text-[#c9a84c]">{platform.when}</p>
+                <h3 className="font-display font-light text-[30px] leading-none text-[#f0ece6]">{platform.name}</h3>
+                <p className="mt-1 font-body text-[12px] uppercase tracking-[0.12em] text-[#c9a84c]">{platform.when}</p>
               </div>
             </div>
-            <p className="mt-6 font-inter text-[16px] leading-[1.7] text-text-secondary">{platform.text}</p>
+            <p className="mt-6 font-body text-[16px] leading-[1.7] text-text-secondary">{platform.text}</p>
             <ul className="mt-6 flex flex-wrap gap-2">
               {platform.points.map((point) => (
-                <li key={point} className="border border-white/[0.08] bg-white/[0.02] px-3 py-1.5 font-inter text-[13px] text-text-secondary">
+                <li key={point} className="border border-white/[0.08] bg-white/[0.02] px-3 py-1.5 font-body text-[13px] text-text-secondary">
                   {point}
                 </li>
               ))}

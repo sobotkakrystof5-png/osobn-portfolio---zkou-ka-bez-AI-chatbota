@@ -7,17 +7,18 @@ import { cn } from "@/lib/utils";
 // nikdy jako obyčejné slovo. Velikost se dědí z okolního `font-size`
 // a verzálky značky se srovnají s verzálkami okolního písma.
 //
-// `font` říká, jakým písmem je okolní text: Inter (běžný text, default)
-// má verzálky 0,727 em, Cormorant (nadpisy) 0,625 em.
+// `font` říká, jakým písmem je okolní text: `body` (Archivo v textu, default)
+// má verzálky 0,686 em, `display` (nadpisy `.font-display`) 0,561 em, protože
+// font-size-adjust tam zmenšuje Archivo na 0,43/0,526 jeho velikosti.
 
-const CAP_EM = { inter: 0.727, cormorant: VIZEON_CAP_HEIGHT_EM } as const;
+const CAP_EM = { body: 0.686, display: 0.561 } as const;
 
 type Props = {
   font?: keyof typeof CAP_EM;
   className?: string;
 };
 
-export function Vizeon({ font = "inter", className }: Props) {
+export function Vizeon({ font = "body", className }: Props) {
   return (
     <span
       className={cn("whitespace-nowrap", className)}
@@ -28,7 +29,7 @@ export function Vizeon({ font = "inter", className }: Props) {
   );
 }
 
-export function Alteno({ font = "inter", className }: Props) {
+export function Alteno({ font = "body", className }: Props) {
   // Stejný výpočet jako v BrandLockup: SVG tak vysoké, aby verzálky ALTENO
   // měřily jako verzálky okolního textu, a posunuté pod účaří o patu loga.
   const height = CAP_EM[font] / (104.54 / 126);
@@ -54,7 +55,7 @@ export function Alteno({ font = "inter", className }: Props) {
  * nechává jako text: výskyt, za kterým následuje „.tld“, se nenahrazuje.
  * Metadata, JSON-LD, aria-label a alt dostávají string dál beze změny.
  */
-export function brandText(text: string, font: Props["font"] = "inter") {
+export function brandText(text: string, font: Props["font"] = "body") {
   return text.split(/\b(vizeon|alteno)\b(?!\.[a-z])/i).map((part, i) => {
     if (i % 2 === 0) return part;
     return part.toUpperCase() === "VIZEON" ? (

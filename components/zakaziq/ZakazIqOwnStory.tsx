@@ -65,22 +65,22 @@ export function ZakazIqOrigin() {
           <div className="flex shrink-0 items-start justify-between gap-3 pt-1 md:w-full md:pt-0">
             <Glyph level={i} />
             {s.now ? (
-              <span className="absolute right-4 top-4 rounded-full bg-white px-2.5 py-0.5 font-inter text-[11px] font-semibold uppercase tracking-[0.1em] text-[#0c1a36] md:static">
+              <span className="absolute right-4 top-4 rounded-full bg-white px-2.5 py-0.5 font-body text-[11px] font-semibold uppercase tracking-[0.1em] text-[#0c1a36] md:static">
                 Dnes
               </span>
             ) : (
-              <span aria-hidden="true" className="hidden font-cormorant text-[26px] font-light leading-none lining-nums text-[#8aaee3] md:inline">
+              <span aria-hidden="true" className="hidden font-display text-[26px] font-light leading-none lining-nums text-[#8aaee3] md:inline">
                 {pad(i + 1)}
               </span>
             )}
           </div>
           <div className="min-w-0">
-            <h3 className={cn("font-inter text-[17px] font-medium md:mt-6", i === 0 ? "text-text-secondary" : "text-white")}>{s.title}</h3>
-            <p className="mt-1.5 font-inter text-[14px] leading-[1.55] text-[#b8ceef]">{s.text}</p>
+            <h3 className={cn("font-body text-[17px] font-medium md:mt-6", i === 0 ? "text-text-secondary" : "text-white")}>{s.title}</h3>
+            <p className="mt-1.5 font-body text-[14px] leading-[1.55] text-[#b8ceef]">{s.text}</p>
             {s.href && (
               <a
                 href={s.href}
-                className="mt-1 inline-block min-h-11 content-center font-inter text-[13px] text-[#8aaee3] underline decoration-[#2b57a8] underline-offset-[5px] transition-colors hover:text-white md:mt-3"
+                className="mt-1 inline-block min-h-11 content-center font-body text-[13px] text-[#8aaee3] underline decoration-[#2b57a8] underline-offset-[5px] transition-colors hover:text-white md:mt-3"
               >
                 Jak to vypadá
               </a>
@@ -104,7 +104,7 @@ export function ZakazIqOrigin() {
 
 function Preview({ children }: { children: ReactNode }) {
   return (
-    <div aria-hidden="true" className={cn("mt-6 flex-1 rounded-[20px] border p-4 font-inter", zq.line, "bg-[#0c1a36] text-[#eef2fb]")}>
+    <div aria-hidden="true" className={cn("mt-6 flex-1 rounded-[20px] border p-4 font-body", zq.line, "bg-[#0c1a36] text-[#eef2fb]")}>
       <p className={cn(sampleLabel, "mb-3")}>Ukázka</p>
       {children}
     </div>
@@ -248,9 +248,9 @@ export function ZakazIqOverviews() {
             <span className="grid h-10 w-10 shrink-0 place-items-center rounded-[12px] bg-[#2b57a8] text-white">
               <o.icon size={18} strokeWidth={1.75} aria-hidden="true" />
             </span>
-            <h4 className="font-inter text-[18px] font-medium text-white">{o.title}</h4>
+            <h4 className="font-body text-[18px] font-medium text-white">{o.title}</h4>
           </div>
-          <p className="mt-3 font-inter text-[15px] leading-[1.6] text-text-secondary">{o.text}</p>
+          <p className="mt-3 font-body text-[15px] leading-[1.6] text-text-secondary">{o.text}</p>
           <div className="flex flex-1 flex-col">{o.preview}</div>
         </li>
       ))}
@@ -279,8 +279,8 @@ function FlowNode({ step, title, children, strong }: { step: string; title: stri
         strong ? "border-[#2b57a8] bg-[#132850]" : "border-[#1b3868] bg-[#0c1a36]/70"
       )}
     >
-      <p className="font-inter text-[11px] uppercase tracking-[0.16em] text-[#8aaee3]">{step}</p>
-      <p className="mt-1.5 font-inter text-[17px] font-medium text-white">{title}</p>
+      <p className="font-body text-[11px] uppercase tracking-[0.16em] text-[#8aaee3]">{step}</p>
+      <p className="mt-1.5 font-body text-[17px] font-medium text-white">{title}</p>
       <div className="mt-4">{children}</div>
     </div>
   );
@@ -302,15 +302,15 @@ export function ZakazIqFlow() {
       <FlowNode step="02 · Systém" title="Všechno na jednom místě" strong>
         <span className="flex items-center gap-2.5">
           <ZakazIqMark size="sm" />
-          <span className="font-inter text-[15px] font-semibold text-white">ZakazIQ</span>
-          <span className="font-inter text-[13px] text-[#b8ceef]">zakázky · peníze · klienti</span>
+          <span className="font-body text-[15px] font-semibold text-white">ZakazIQ</span>
+          <span className="font-body text-[13px] text-[#b8ceef]">zakázky · peníze · klienti</span>
         </span>
       </FlowNode>
       <FlowArrow />
       <FlowNode step="03 · Služba" title="Automatizace a klienti">
         <ul className="space-y-1.5">
           {FLOW_OUT.map((f) => (
-            <li key={f} className="flex items-center gap-2 font-inter text-[13px] text-[#dce7f7]">
+            <li key={f} className="flex items-center gap-2 font-body text-[13px] text-[#dce7f7]">
               <span aria-hidden="true" className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#8aaee3]" />
               {f}
             </li>

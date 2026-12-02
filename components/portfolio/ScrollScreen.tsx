@@ -80,7 +80,7 @@ export function ScrollScreen({
       )}
       <span
         className={cn(
-          "pointer-events-none absolute bottom-[4%] left-[4%] flex items-center gap-2 rounded-full border border-white/15 bg-black/70 px-3.5 py-2 font-inter font-medium text-[11px] uppercase tracking-[0.12em] text-[#f0ece6] backdrop-blur-md transition-opacity duration-300",
+          "pointer-events-none absolute bottom-[4%] left-[4%] flex items-center gap-2 rounded-full border border-white/15 bg-black/70 px-3.5 py-2 font-body font-medium text-[11px] uppercase tracking-[0.12em] text-[#f0ece6] backdrop-blur-md transition-opacity duration-300",
           playing || screensBelow <= 0.05 ? "opacity-0" : "opacity-100",
         )}
         aria-hidden="true"

@@ -90,7 +90,7 @@ export default function OfferDashboard() {
           initial="hidden"
           whileInView="visible"
           viewport={viewport}
-          className="font-cormorant font-light text-[32px] md:text-[56px] leading-[1.1] text-[#f0ece6] mb-6 max-w-2xl"
+          className="font-display font-light text-[32px] md:text-[56px] leading-[1.1] text-[#f0ece6] mb-6 max-w-2xl"
         >
           Všechno pro váš byznys na jednom místě.
         </motion.h2>
@@ -100,12 +100,12 @@ export default function OfferDashboard() {
 
         <motion.div variants={fadeUp} initial="hidden" whileInView="visible" viewport={viewport} className="border border-white/[0.07]">
           <div className="flex items-center justify-between gap-4 border-b border-white/[0.07] bg-[#0b0b0b] px-5 py-4 md:px-6">
-            <p className="font-inter font-medium text-[11px] uppercase tracking-[0.14em] text-text-muted">
+            <p className="font-body font-medium text-[11px] uppercase tracking-[0.14em] text-text-muted">
               Nabídka <span className="text-text-muted/60">·</span> {TILES.length} služeb
             </p>
             <Link
               href="/sluzby"
-              className="inline-flex items-center gap-2 font-inter font-medium text-[12px] uppercase tracking-[0.1em] text-[#c9a84c] hover:text-[#d4b968] transition-colors duration-300"
+              className="inline-flex items-center gap-2 font-body font-medium text-[12px] uppercase tracking-[0.1em] text-[#c9a84c] hover:text-[#d4b968] transition-colors duration-300"
             >
               Služby a ceník <ArrowRight size={14} aria-hidden="true" />
             </Link>
@@ -127,10 +127,10 @@ export default function OfferDashboard() {
                     </span>
                     {tile.badge && <ServiceBadge badge={tile.badge} />}
                   </div>
-                  <h3 className="mb-2 font-inter font-medium text-[16px] text-[#f0ece6]">{tile.title}</h3>
-                  <p className="font-inter font-normal text-[14px] leading-[1.65] text-text-secondary">{tile.short}</p>
+                  <h3 className="mb-2 font-body font-medium text-[16px] text-[#f0ece6]">{tile.title}</h3>
+                  <p className="font-body font-normal text-[14px] leading-[1.65] text-text-secondary">{tile.short}</p>
                   <div className="mt-auto flex items-end justify-between gap-4 pt-8">
-                    <p className="font-inter font-medium text-[11px] uppercase tracking-[0.12em] leading-[1.7] text-text-muted">{tile.points}</p>
+                    <p className="font-body font-medium text-[11px] uppercase tracking-[0.12em] leading-[1.7] text-text-muted">{tile.points}</p>
                     <ArrowUpRight
                       size={18}
                       strokeWidth={1.5}

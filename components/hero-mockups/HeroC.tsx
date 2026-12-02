@@ -130,7 +130,7 @@ export default function HeroC() {
     <MotionConfig reducedMotion="user">
       <section id="hero" aria-label="Úvodní sekce" className="relative overflow-hidden bg-[#080808]">
         <div className="mx-auto max-w-7xl px-6 pb-20 pt-28 md:px-12 md:pt-40 lg:pb-24 lg:pt-36">
-          <h1 className="font-cormorant font-light leading-[0.98] tracking-[-0.02em] text-[#f0ece6] text-[clamp(42px,8vw,120px)]">
+          <h1 className="font-display font-light leading-[0.98] tracking-[-0.02em] text-[#f0ece6] text-[clamp(42px,8vw,120px)]">
             <motion.span {...rise(0.05)} className="block">
               Nekupujete si web.
             </motion.span>{" "}
@@ -141,7 +141,7 @@ export default function HeroC() {
 
           <div className="mt-12 grid gap-12 md:mt-16 lg:grid-cols-2 lg:gap-12">
             <div>
-              <motion.p {...rise(0.3)} className="max-w-md font-inter text-[17px] leading-[1.75] text-text-secondary md:text-[18px]">
+              <motion.p {...rise(0.3)} className="max-w-md font-body text-[17px] leading-[1.75] text-text-secondary md:text-[18px]">
                 Stavíme weby a e-shopy na míru pro firmy a živnostníky. Přivedou vám zákazníky a automatizace za vás
                 vyřídí, co následuje.
               </motion.p>
@@ -156,7 +156,7 @@ export default function HeroC() {
             {/* Živý panel: vyberte cíl a uvidíte ho v provozu. */}
             <motion.div {...rise(0.35)} data-ui className="border border-[#c9a84c]/30 bg-[#0b0b0b]">
               <div className="px-5 pt-5 md:px-6">
-                <p id="hero-c-goal" className="font-inter text-[15px] text-[#f0ece6]">
+                <p id="hero-c-goal" className="font-body text-[15px] text-[#f0ece6]">
                   Co vám má web přinášet?
                 </p>
                 <div role="tablist" aria-labelledby="hero-c-goal" className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-4">
@@ -171,7 +171,7 @@ export default function HeroC() {
                         aria-controls="hero-c-panel"
                         onClick={() => choose(index)}
                         className={cn(
-                          "px-3 py-3 text-left font-inter text-[13.5px] transition-colors duration-300 sm:text-center",
+                          "px-3 py-3 text-left font-body text-[13.5px] transition-colors duration-300 sm:text-center",
                           isActive
                             ? "bg-[#c9a84c] font-medium text-[#080808]"
                             : "bg-white/[0.04] text-text-secondary hover:bg-white/[0.08] hover:text-[#f0ece6]"
@@ -213,13 +213,13 @@ export default function HeroC() {
                           <span className="min-w-0">
                             <span
                               className={cn(
-                                "block truncate font-inter text-[14.5px] transition-colors duration-500",
+                                "block truncate font-body text-[14.5px] transition-colors duration-500",
                                 isDone ? "text-[#f0ece6]" : "text-text-muted"
                               )}
                             >
                               {step.title}
                             </span>
-                            <span className="block truncate font-inter text-[12.5px] text-text-muted">{step.sub}</span>
+                            <span className="block truncate font-body text-[12.5px] text-text-muted">{step.sub}</span>
                           </span>
                         </li>
                       );
@@ -229,7 +229,7 @@ export default function HeroC() {
               </div>
 
               <div className="flex flex-col gap-4 border-t border-white/[0.06] px-5 py-4 sm:flex-row sm:items-center sm:justify-between md:px-6">
-                <p className="font-inter text-[13px] text-text-muted">
+                <p className="font-body text-[13px] text-text-muted">
                   Postavíme:{" "}
                   {goal.build.map((part, index) => (
                     <span key={part} className="text-[#f0ece6]">
@@ -238,7 +238,7 @@ export default function HeroC() {
                     </span>
                   ))}
                 </p>
-                <CTAButton className="shrink-0 font-inter text-[14px] font-medium text-[#c9a84c] transition-colors duration-300 hover:text-[#d4b968]">
+                <CTAButton className="shrink-0 font-body text-[14px] font-medium text-[#c9a84c] transition-colors duration-300 hover:text-[#d4b968]">
                   {goal.cta} →
                 </CTAButton>
               </div>

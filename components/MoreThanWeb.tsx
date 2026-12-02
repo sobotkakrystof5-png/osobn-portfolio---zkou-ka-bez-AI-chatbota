@@ -100,7 +100,7 @@ export default function MoreThanWeb() {
           Víc než web
         </motion.p>
         <motion.h2 id="vic-nez-web-nadpis" variants={fadeUp} initial="hidden" whileInView="visible" viewport={viewport}
-          className="font-cormorant font-light text-[32px] md:text-[56px] leading-[1.1] text-[#f0ece6] mb-6 max-w-2xl">
+          className="font-display font-light text-[32px] md:text-[56px] leading-[1.1] text-[#f0ece6] mb-6 max-w-2xl">
           Web je teprve začátek.
         </motion.h2>
         <motion.p variants={fadeUp} initial="hidden" whileInView="visible" viewport={viewport} className={cn(t.lead, "max-w-2xl mb-12 md:mb-14")}>
@@ -142,10 +142,10 @@ export default function MoreThanWeb() {
                     <frame.icon size={17} strokeWidth={1.5} className="text-[#c9a84c]" />
                   </span>
                   <span className="flex flex-col gap-1">
-                    <span className={cn("font-inter font-medium text-[14px] leading-snug transition-colors duration-300 lg:text-[15px]", selected ? "text-[#f0ece6]" : "text-text-secondary group-hover:text-[#f0ece6]")}>
+                    <span className={cn("font-body font-medium text-[14px] leading-snug transition-colors duration-300 lg:text-[15px]", selected ? "text-[#f0ece6]" : "text-text-secondary group-hover:text-[#f0ece6]")}>
                       {frame.title}
                     </span>
-                    <span className="hidden font-inter font-normal text-[13px] leading-snug text-text-muted lg:block">{frame.lead}</span>
+                    <span className="hidden font-body font-normal text-[13px] leading-snug text-text-muted lg:block">{frame.lead}</span>
                   </span>
                 </button>
               );
@@ -170,22 +170,22 @@ export default function MoreThanWeb() {
                     <span className="w-14 h-14 border border-[#c9a84c]/50 flex items-center justify-center" aria-hidden="true">
                       <frame.icon size={24} strokeWidth={1.25} className="text-[#c9a84c]" />
                     </span>
-                    <span className="font-cormorant font-light text-[56px] leading-none text-[#c9a84c]/25 select-none" aria-hidden="true">
+                    <span className="font-display font-light text-[56px] leading-none text-[#c9a84c]/25 select-none" aria-hidden="true">
                       {String(index + 1).padStart(2, "0")}
                     </span>
                   </div>
-                  <h3 className="font-cormorant font-light text-[28px] md:text-[36px] leading-[1.15] text-[#f0ece6] mb-3">{frame.title}</h3>
-                  <p className="font-inter font-medium text-[14px] text-[#c9a84c] mb-5">{frame.lead}</p>
-                  <p className="font-inter font-normal text-[15px] md:text-[16px] text-text-secondary leading-[1.8] mb-8 max-w-xl">{brandText(frame.body)}</p>
+                  <h3 className="font-display font-light text-[28px] md:text-[36px] leading-[1.15] text-[#f0ece6] mb-3">{frame.title}</h3>
+                  <p className="font-body font-medium text-[14px] text-[#c9a84c] mb-5">{frame.lead}</p>
+                  <p className="font-body font-normal text-[15px] md:text-[16px] text-text-secondary leading-[1.8] mb-8 max-w-xl">{brandText(frame.body)}</p>
                   <ul className="flex flex-wrap gap-2 mb-10">
                     {frame.points.map((point) => (
-                      <li key={point} className="font-inter font-normal text-[12px] uppercase tracking-[0.12em] text-[#f0ece6] border border-white/[0.1] px-3 py-1.5">
+                      <li key={point} className="font-body font-normal text-[12px] uppercase tracking-[0.12em] text-[#f0ece6] border border-white/[0.1] px-3 py-1.5">
                         {brandText(point)}
                       </li>
                     ))}
                   </ul>
                   <Link href={frame.href}
-                    className="mt-auto inline-flex w-fit items-center gap-2 font-inter font-medium text-[12px] tracking-[0.1em] uppercase text-[#c9a84c] hover:text-[#d4b968] transition-colors duration-300">
+                    className="mt-auto inline-flex w-fit items-center gap-2 font-body font-medium text-[12px] tracking-[0.1em] uppercase text-[#c9a84c] hover:text-[#d4b968] transition-colors duration-300">
                     {frame.cta} <ArrowRight size={14} aria-hidden="true" />
                   </Link>
                 </div>

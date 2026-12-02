@@ -33,7 +33,7 @@ export function ZakazIqSteps({ steps, tone = "gold" }: { steps: Step[]; tone?: k
           <div aria-hidden="true" className="flex items-center gap-4">
             <span
               className={cn(
-                "font-cormorant text-[44px] font-light leading-none lining-nums tabular-nums transition-colors",
+                "font-display text-[44px] font-light leading-none lining-nums tabular-nums transition-colors",
                 reduced ? "duration-0" : "duration-700",
                 lit ? TONES[tone].lit : "text-white/20"
               )}
@@ -56,8 +56,8 @@ export function ZakazIqSteps({ steps, tone = "gold" }: { steps: Step[]; tone?: k
               </span>
             )}
           </div>
-          <h3 className="mt-4 font-inter text-[16px] font-medium text-[#f0ece6]">{step.title}</h3>
-          <p className="mt-1 font-inter text-[15px] text-text-secondary">{step.detail}</p>
+          <h3 className="mt-4 font-body text-[16px] font-medium text-[#f0ece6]">{step.title}</h3>
+          <p className="mt-1 font-body text-[15px] text-text-secondary">{step.detail}</p>
         </li>
       ))}
     </ol>

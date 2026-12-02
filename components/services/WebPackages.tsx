@@ -75,17 +75,17 @@ export function WebPackages() {
             />
           </span>
 
-          <p className="mt-8 border border-[#c9a84c]/25 bg-[#c9a84c]/[0.07] px-3 py-1.5 font-inter font-medium text-[11px] uppercase tracking-[0.16em] text-[#c9a84c]">
+          <p className="mt-8 border border-[#c9a84c]/25 bg-[#c9a84c]/[0.07] px-3 py-1.5 font-body font-medium text-[11px] uppercase tracking-[0.16em] text-[#c9a84c]">
             {pkg.kind}
           </p>
-          <h3 className="mt-5 font-cormorant font-light text-[34px] leading-none text-[#f0ece6]">{pkg.name}</h3>
-          <p className="mt-4 max-w-[34ch] font-inter font-normal text-[15px] leading-[1.75] text-text-secondary">{pkg.desc}</p>
+          <h3 className="mt-5 font-display font-light text-[34px] leading-none text-[#f0ece6]">{pkg.name}</h3>
+          <p className="mt-4 max-w-[34ch] font-body font-normal text-[15px] leading-[1.75] text-text-secondary">{pkg.desc}</p>
 
           <ul className="mt-6 flex flex-wrap justify-center gap-2" aria-label={`Co obsahuje ${pkg.name}`}>
             {pkg.tags.map((tag) => (
               <li
                 key={tag}
-                className="border border-white/[0.08] bg-white/[0.02] px-3 py-1.5 font-inter font-normal text-[13px] text-text-secondary"
+                className="border border-white/[0.08] bg-white/[0.02] px-3 py-1.5 font-body font-normal text-[13px] text-text-secondary"
               >
                 {tag}
               </li>
@@ -93,11 +93,11 @@ export function WebPackages() {
           </ul>
 
           <div className="mt-auto w-full pt-9">
-            <p className="font-cormorant font-light text-[38px] leading-none lining-nums text-[#f0ece6]">
+            <p className="font-display font-light text-[38px] leading-none lining-nums text-[#f0ece6]">
               <PriceLabel price={PRICE_BY_NAME[pkg.name]} />
             </p>
-            <p className="mt-2 font-inter font-normal text-[12px] uppercase tracking-[0.12em] text-text-muted">{pkg.delivery}</p>
-            <CTAButton className="mt-7 flex w-full justify-center bg-[#c9a84c] px-6 py-4 font-inter font-medium text-[13px] uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968]">
+            <p className="mt-2 font-body font-normal text-[12px] uppercase tracking-[0.12em] text-text-muted">{pkg.delivery}</p>
+            <CTAButton className="mt-7 flex w-full justify-center bg-[#c9a84c] px-6 py-4 font-body font-medium text-[13px] uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968]">
               Chci plán a cenu webu →
             </CTAButton>
           </div>

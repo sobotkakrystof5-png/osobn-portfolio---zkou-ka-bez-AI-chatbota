@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, Inter } from "next/font/google";
+import { Archivo, Chivo_Mono, Cormorant_Garamond } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import { cn } from "@/lib/utils";
@@ -59,19 +59,28 @@ const STORAGE_POLYFILL = `
 // storage spadne do catch a intro se chová jako při první návštěvě.
 const INTRO_SEEN = `try{if(sessionStorage.getItem("vizeon_intro"))document.documentElement.setAttribute("data-intro-seen","")}catch(e){}`;
 
+// Cormorant už jen pro logo VIZEON (components/brand/VizeonLogo.tsx), proto jen řez 300.
 const cormorant = Cormorant_Garamond({
   subsets: ["latin", "latin-ext"],
-  weight: ["300", "400"],
+  weight: ["300"],
   variable: "--font-cormorant",
   display: "swap",
 });
 
-// slop-exception: 05, Cormorant + Inter jsou pevná identita VIZEON (CLAUDE.md projektu).
-// Variabilní Inter (bez výčtu řezů): jeden soubor pokryje všechny váhy,
-// takže font-semibold/bold je skutečný řez, ne dopočítané ztučnění.
-const inter = Inter({
+// Archivo: proměnné písmo s osou šířky. Normální šířka je text a ovládací prvky
+// (`font-body`), rozšířená šířka (`font-stretch` v `.font-display`, globals.css)
+// jsou nadpisy. Bez výčtu řezů: jeden soubor pokryje všechny váhy.
+const archivo = Archivo({
   subsets: ["latin", "latin-ext"],
-  variable: "--font-inter",
+  axes: ["wdth"],
+  variable: "--font-archivo",
+  display: "swap",
+});
+
+// Chivo Mono: štítky, čísla a drobné technické popisky (`font-mono`).
+const chivoMono = Chivo_Mono({
+  subsets: ["latin", "latin-ext"],
+  variable: "--font-mono",
   display: "swap",
 });
 
@@ -240,7 +249,7 @@ export default function RootLayout({
   return (
     // suppressHydrationWarning: atribut data-intro-seen přidává inline skript
     // před hydratací, React by jinak hlásil nesoulad atributů na <html>.
-    <html lang="cs" className={cn(cormorant.variable, inter.variable, "font-sans")} suppressHydrationWarning>
+    <html lang="cs" className={cn(cormorant.variable, archivo.variable, chivoMono.variable, "font-sans")} suppressHydrationWarning>
       <head>
         <Script id="safe-storage-polyfill" strategy="beforeInteractive">
           {STORAGE_POLYFILL}

@@ -40,10 +40,10 @@ export function ArticleMeta({
           <Image src="/avatar.jpg" alt="" fill sizes="40px" className="object-cover object-top" />
         </span>
         <span className="flex flex-col gap-1 leading-none">
-          <span className="font-inter font-medium text-[14px] text-[#f0ece6] group-hover:text-[#c9a84c] transition-colors duration-300">
+          <span className="font-body font-medium text-[14px] text-[#f0ece6] group-hover:text-[#c9a84c] transition-colors duration-300">
             Kryštof
           </span>
-          <span className="font-inter font-normal text-[12px] text-text-secondary">
+          <span className="font-body font-normal text-[12px] text-text-secondary">
             zakladatel <Vizeon />
           </span>
         </span>
@@ -54,7 +54,7 @@ export function ArticleMeta({
       {/* Na mobilu každý údaj na vlastním řádku: dlouhý verzálkový řádek se po
           výměně písma Inter za náhradní zalamoval jinak a stránka poskočila
           (CLS 0,1 při šířce 390 px). Krátké řádky se zalomí vždycky stejně. */}
-      <p className="flex flex-col gap-1 font-inter font-medium text-[12px] uppercase tracking-[0.15em] text-text-secondary sm:flex-row sm:flex-wrap sm:gap-0">
+      <p className="flex flex-col gap-1 font-body font-medium text-[12px] uppercase tracking-[0.15em] text-text-secondary sm:flex-row sm:flex-wrap sm:gap-0">
         <time dateTime={date} className="whitespace-nowrap">Vydáno {formatDate(date)}</time>
         {updated && updated !== date && (
           <span className="whitespace-nowrap">

@@ -65,12 +65,12 @@ function PhotoCard({ reduced }: { reduced: boolean }) {
         </div>
         {/* Štítky vpředu: vystupují z karty víc než fotka */}
         <div className="absolute -left-3 bottom-6 bg-[#0b0906] px-5 py-4 md:-left-10 md:bottom-10" style={{ transform: "translateZ(80px)" }}>
-          <p className="font-cormorant text-[26px] font-light leading-none text-[#f0ece6] md:text-[30px]">Kryštof</p>
-          <p className="mt-2 font-inter text-[14px] text-text-secondary">
+          <p className="font-display text-[26px] font-light leading-none text-[#f0ece6] md:text-[30px]">Kryštof</p>
+          <p className="mt-2 font-body text-[14px] text-text-secondary">
             zakladatel <Vizeon /> a <Alteno />
           </p>
         </div>
-        <p className="absolute -right-3 top-6 bg-[#f0ece6] px-4 py-2.5 font-inter text-[14px] font-medium text-[#080808] md:-right-8 md:top-10" style={{ transform: "translateZ(55px)" }}>
+        <p className="absolute -right-3 top-6 bg-[#f0ece6] px-4 py-2.5 font-body text-[14px] font-medium text-[#080808] md:-right-8 md:top-10" style={{ transform: "translateZ(55px)" }}>
           Studuji v Německu
         </p>
       </motion.div>
@@ -91,13 +91,13 @@ export default function AboutHero() {
           <h1
             id="o-nas-nadpis"
             style={heroIn(100, 45)}
-            className="hero-in font-cormorant text-[46px] font-light leading-[0.98] tracking-[-0.015em] text-[#f0ece6] sm:text-[60px] md:text-[80px] lg:text-[86px]"
+            className="hero-in font-display text-[46px] font-light leading-[0.98] tracking-[-0.015em] text-[#f0ece6] sm:text-[60px] md:text-[80px] lg:text-[86px]"
           >
             Teprve začínáme.
             <br />
             Míříme vysoko.
           </h1>
-          <p style={heroIn(180, 45)} className="hero-in mt-8 max-w-xl font-inter text-[17px] leading-[1.7] text-[#f0ece6]/90 md:text-[19px]">
+          <p style={heroIn(180, 45)} className="hero-in mt-8 max-w-xl font-body text-[17px] leading-[1.7] text-[#f0ece6]/90 md:text-[19px]">
             Jsem Kryštof. Programovat jsem začal ve 14 letech, dnes studuji v Německu a stojím za značkami <Vizeon /> a <Alteno />.
             Každý projekt řeším osobně, od prvního nápadu po poslední detail.
           </p>
@@ -105,19 +105,19 @@ export default function AboutHero() {
           <dl style={heroIn(260, 45)} className="hero-in mt-12 grid max-w-xl grid-cols-3 gap-6">
             {FACTS.map((f) => (
               <div key={f.value} className="flex flex-col">
-                <dt className="order-2 mt-3 font-inter text-[14px] leading-[1.45] text-text-secondary md:text-[15px]">{f.label}</dt>
-                <dd className="order-1 font-cormorant text-[44px] font-light leading-none text-[#c9a84c] md:text-[60px]">{f.value}</dd>
+                <dt className="order-2 mt-3 font-body text-[14px] leading-[1.45] text-text-secondary md:text-[15px]">{f.label}</dt>
+                <dd className="order-1 font-display text-[44px] font-light leading-none text-[#c9a84c] md:text-[60px]">{f.value}</dd>
               </div>
             ))}
           </dl>
 
           <div style={heroIn(340, 45)} className="hero-in mt-12 flex flex-wrap items-center gap-x-8 gap-y-5">
-            <CTAButton className="inline-flex bg-[#c9a84c] px-8 py-4 font-inter text-[14px] font-medium text-[#080808] transition-colors duration-300 hover:bg-[#d4b968]">
+            <CTAButton className="inline-flex bg-[#c9a84c] px-8 py-4 font-body text-[14px] font-medium text-[#080808] transition-colors duration-300 hover:bg-[#d4b968]">
               Chci plán a cenu →
             </CTAButton>
             <a
               href="#cesta"
-              className="group inline-flex items-center gap-2 font-inter text-[15px] font-medium text-[#f0ece6] transition-colors duration-300 hover:text-[#c9a84c]"
+              className="group inline-flex items-center gap-2 font-body text-[15px] font-medium text-[#f0ece6] transition-colors duration-300 hover:text-[#c9a84c]"
             >
               Projít si cestu
               <ArrowDown size={16} aria-hidden="true" className="transition-transform duration-300 group-hover:translate-y-0.5" />

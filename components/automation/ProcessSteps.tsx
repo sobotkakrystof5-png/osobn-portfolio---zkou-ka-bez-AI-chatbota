@@ -21,16 +21,16 @@ export function ProcessSteps({ slug, steps }: { slug: string; steps: { title: st
               <span className="flex h-12 w-12 items-center justify-center border border-[#c9a84c]/35 bg-[#100e09]" aria-hidden="true">
                 <Icon size={21} strokeWidth={1.3} className="text-[#c9a84c]" />
               </span>
-              <span aria-hidden="true" className="hidden font-cormorant text-[34px] font-light leading-none lining-nums text-[#c9a84c]/40 sm:block">
+              <span aria-hidden="true" className="hidden font-display text-[34px] font-light leading-none lining-nums text-[#c9a84c]/40 sm:block">
                 {String(index + 1).padStart(2, "0")}
               </span>
             </div>
             <div className="sm:mt-6">
-              <h3 className="font-inter text-[17px] font-medium text-[#f0ece6]">
+              <h3 className="font-body text-[17px] font-medium text-[#f0ece6]">
                 <span aria-hidden="true" className="mr-2 text-[#c9a84c]/60 sm:hidden">{index + 1}.</span>
                 {step.title}
               </h3>
-              <p className="mt-2 font-inter text-[15px] leading-[1.6] text-text-secondary">{firstSentence(step.text)}</p>
+              <p className="mt-2 font-body text-[15px] leading-[1.6] text-text-secondary">{firstSentence(step.text)}</p>
             </div>
           </li>
         );

@@ -146,7 +146,7 @@ export default function ServiceConsole({ demo }: { demo: ConsoleDemo }) {
       {/* Plovoucí štítek. Na desktopu visí nad konzolí v prostoru
           (translateZ), na mobilu je z něj obyčejný chip v toku — 3D se
           tam vypíná celé, viz níž. */}
-      <span className="absolute right-0 top-0 z-10 rounded-sm border border-accent/35 bg-[#080808]/85 px-3 py-1.5 font-inter uppercase tracking-[0.1em] text-xs text-accent shadow-[0_18px_40px_-22px_rgba(0,0,0,0.55)] md:[transform:translateZ(96px)_rotate(-1.5deg)]">
+      <span className="absolute right-0 top-0 z-10 rounded-sm border border-accent/35 bg-[#080808]/85 px-3 py-1.5 font-body uppercase tracking-[0.1em] text-xs text-accent shadow-[0_18px_40px_-22px_rgba(0,0,0,0.55)] md:[transform:translateZ(96px)_rotate(-1.5deg)]">
         {demo.badge}
       </span>
 
@@ -175,7 +175,7 @@ export default function ServiceConsole({ demo }: { demo: ConsoleDemo }) {
           <div className="relative grid gap-3 md:gap-5 md:[transform-style:preserve-3d] md:grid-cols-[minmax(0,0.92fr)_minmax(0,1.18fr)_minmax(0,0.92fr)]">
             {/* ---------- vstup: fronta případů ---------- */}
             <div className="min-w-0">
-              <p className="mb-2.5 font-inter text-xs uppercase tracking-[0.15em] text-text-secondary">
+              <p className="mb-2.5 font-body text-xs uppercase tracking-[0.15em] text-text-secondary">
                 {demo.labels.input}
               </p>
               <div className="flex gap-2 overflow-x-auto pb-1 md:flex-col md:overflow-visible md:pb-0">
@@ -267,7 +267,7 @@ export default function ServiceConsole({ demo }: { demo: ConsoleDemo }) {
                   <div>
                     <p className="text-sm font-medium text-[#f0ece6]">{demo.actor}</p>
                     <p
-                      className={`font-inter text-xs uppercase tracking-wide ${
+                      className={`font-body text-xs uppercase tracking-wide ${
                         isWorking ? "text-accent" : "text-text-secondary"
                       }`}
                     >
@@ -301,7 +301,7 @@ export default function ServiceConsole({ demo }: { demo: ConsoleDemo }) {
                     return (
                       <li
                         key={`${activeCase.id}-${step.tool}-${i}`}
-                        className={`flex items-center gap-2.5 font-inter uppercase tracking-[0.1em] text-xs transition-[opacity,transform] duration-300 ${
+                        className={`flex items-center gap-2.5 font-body uppercase tracking-[0.1em] text-xs transition-[opacity,transform] duration-300 ${
                           shown
                             ? "translate-y-0 text-text-secondary opacity-100"
                             : "translate-y-1 text-text-secondary opacity-0"
@@ -322,11 +322,11 @@ export default function ServiceConsole({ demo }: { demo: ConsoleDemo }) {
 
             {/* ---------- výstup ---------- */}
             <div className="flex min-w-0 flex-col">
-              <p className="mb-2.5 font-inter text-xs uppercase tracking-[0.15em] text-text-secondary">
+              <p className="mb-2.5 font-body text-xs uppercase tracking-[0.15em] text-text-secondary">
                 {demo.labels.output}
               </p>
               <div className="flex flex-1 flex-col gap-2.5 rounded-sm border border-white/[0.08] bg-[#0e0e0e]/85 p-3.5 md:[transform:translateZ(18px)]">
-                <p className="font-inter text-xs uppercase tracking-[0.14em] text-text-secondary">
+                <p className="font-body text-xs uppercase tracking-[0.14em] text-text-secondary">
                   Výsledek
                 </p>
                 <div
@@ -347,7 +347,7 @@ export default function ServiceConsole({ demo }: { demo: ConsoleDemo }) {
                         {activeCase.result.tags.map((tag) => (
                           <span
                             key={tag}
-                            className="rounded-sm border border-accent/25 bg-accent/10 px-1.5 py-0.5 font-inter uppercase tracking-[0.1em] text-xs text-accent"
+                            className="rounded-sm border border-accent/25 bg-accent/10 px-1.5 py-0.5 font-body uppercase tracking-[0.1em] text-xs text-accent"
                           >
                             {tag}
                           </span>

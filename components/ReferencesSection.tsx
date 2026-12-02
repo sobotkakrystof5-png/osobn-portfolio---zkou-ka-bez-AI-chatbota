@@ -64,7 +64,7 @@ export default function ReferencesSection() {
               initial="hidden"
               whileInView="visible"
               viewport={viewport}
-              className="font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c] mb-4"
+              className="font-mono font-normal text-[11px] uppercase tracking-[0.14em] text-[#c9a84c] mb-4"
             >
               Upřímně
             </motion.p>
@@ -73,12 +73,12 @@ export default function ReferencesSection() {
               initial="hidden"
               whileInView="visible"
               viewport={viewport}
-              className="font-cormorant font-light text-[32px] md:text-[56px] leading-[1.1] text-[#f0ece6] max-w-2xl"
+              className="font-display font-light text-[32px] md:text-[56px] leading-[1.1] text-[#f0ece6] max-w-2xl"
             >
               Co o nás <span className="italic">říkají klienti.</span>
             </motion.h2>
           </div>
-          <p aria-live="polite" className="hidden md:flex items-baseline gap-2 font-cormorant font-light text-[#f0ece6]">
+          <p aria-live="polite" className="hidden md:flex items-baseline gap-2 font-display font-light text-[#f0ece6]">
             <span className="sr-only">Reference </span>
             <span className="text-[48px] leading-none tabular-nums">{pad(selected + 1)}</span>
             <span className="text-[20px] text-[#c9a84c]/60 tabular-nums">
@@ -145,7 +145,7 @@ export default function ReferencesSection() {
         </div>
 
         <div className="mt-10 flex items-center gap-5">
-          <span className="md:hidden font-cormorant font-light text-[20px] text-[#f0ece6] tabular-nums" aria-hidden="true">
+          <span className="md:hidden font-display font-light text-[20px] text-[#f0ece6] tabular-nums" aria-hidden="true">
             {pad(selected + 1)}
             <span className="text-[#c9a84c]/60"> / {pad(total)}</span>
           </span>

@@ -173,11 +173,11 @@ export default function HowItWorks({ variant = "page" }: { variant?: "home" | "p
       <div className="max-w-6xl mx-auto px-6 md:px-12">
         <div className="max-w-4xl md:mx-auto md:text-center">
           <motion.p {...enter(0)}
-            className={enterClass + "font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c] mb-4"}>
+            className={enterClass + "font-mono font-normal text-[11px] uppercase tracking-[0.14em] text-[#c9a84c] mb-4"}>
             Jak to probíhá
           </motion.p>
           <Heading {...enter(80)}
-            className={enterClass + "font-cormorant font-light text-[36px] md:text-[60px] leading-[1.06] text-[#f0ece6] text-balance"}>
+            className={enterClass + "font-display font-light text-[36px] md:text-[60px] leading-[1.06] text-[#f0ece6] text-balance"}>
             Čtyři kroky od nápadu <em className="italic text-[#c9a84c]">ke&nbsp;spuštění.</em>
           </Heading>
           {/* Linku spouští obal: IntersectionObserver prvek se scaleX(0)
@@ -192,7 +192,7 @@ export default function HowItWorks({ variant = "page" }: { variant?: "home" | "p
             />
           </motion.div>
           <motion.p {...enter(160)}
-            className={enterClass + "mt-7 font-inter font-normal text-[15px] md:text-[17px] text-text-secondary leading-[1.7] max-w-xl md:mx-auto"}>
+            className={enterClass + "mt-7 font-body font-normal text-[15px] md:text-[17px] text-text-secondary leading-[1.7] max-w-xl md:mx-auto"}>
             Od prvního hovoru po spuštěný web. Vždy víte, co se děje a kdy.
           </motion.p>
         </div>
@@ -256,19 +256,19 @@ export default function HowItWorks({ variant = "page" }: { variant?: "home" | "p
               />
             </div>
             <motion.div variants={reveal} initial="hidden" whileInView="visible" viewport={viewport} className="pt-1 lg:pt-0 lg:mt-8">
-              <p className="font-cormorant font-light text-[32px] md:text-[44px] leading-[1.1] text-[#f0ece6]">
+              <p className="font-display font-light text-[32px] md:text-[44px] leading-[1.1] text-[#f0ece6]">
                 A váš web <em className="italic text-[#c9a84c]">je online.</em>
               </p>
-              <p className="mt-3 font-inter font-normal text-[15px] md:text-[16px] text-text-secondary leading-[1.7]">
+              <p className="mt-3 font-body font-normal text-[15px] md:text-[16px] text-text-secondary leading-[1.7]">
                 S přístupy, návodem i podporou. Web je celý váš.
               </p>
               {isHome ? (
                 <div className="mt-8 flex flex-col gap-5 sm:flex-row sm:items-center lg:justify-center">
-                  <CTAButton className="font-inter font-medium text-[13px] tracking-[0.1em] uppercase text-[#080808] bg-[#c9a84c] px-8 py-4 hover:bg-[#d4b968] transition-all duration-300 text-center">
+                  <CTAButton className="font-body font-medium text-[13px] tracking-[0.1em] uppercase text-[#080808] bg-[#c9a84c] px-8 py-4 hover:bg-[#d4b968] transition-all duration-300 text-center">
                     Prověřit můj web zdarma
                   </CTAButton>
                   <Link href="/spoluprace"
-                    className="inline-flex items-center gap-2 font-inter font-medium text-[12px] tracking-[0.1em] uppercase text-[#c9a84c] hover:text-[#d4b968] transition-colors duration-300">
+                    className="inline-flex items-center gap-2 font-body font-medium text-[12px] tracking-[0.1em] uppercase text-[#c9a84c] hover:text-[#d4b968] transition-colors duration-300">
                     Celý postup <ArrowRight size={14} aria-hidden="true" />
                   </Link>
                 </div>
@@ -339,20 +339,20 @@ function StepRow({
             aria-hidden="true"
             style={{ y: reduced ? 0 : numberY }}
             className={cn(
-              "pointer-events-none absolute -top-16 right-0 -z-10 select-none font-cormorant font-light text-[110px] md:text-[150px] leading-none text-white/[0.04]",
+              "pointer-events-none absolute -top-16 right-0 -z-10 select-none font-display font-light text-[110px] md:text-[150px] leading-none text-white/[0.04]",
               flip ? "lg:right-0" : "lg:left-0 lg:right-auto"
             )}
           >
             {step.number}
           </motion.span>
-          <p className="font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c] mb-3">
+          <p className="font-mono font-normal text-[11px] uppercase tracking-[0.14em] text-[#c9a84c] mb-3">
             Krok {step.number} <span className="text-[#c9a84c]/50">·</span> {step.tag}
           </p>
-          <h3 className="font-cormorant font-light text-[30px] md:text-[38px] leading-[1.1] text-[#f0ece6] mb-3">
+          <h3 className="font-display font-light text-[30px] md:text-[38px] leading-[1.1] text-[#f0ece6] mb-3">
             {step.title}
           </h3>
           <p className={cn(
-            "font-inter font-normal text-[15px] md:text-[16px] text-text-secondary leading-[1.75] max-w-[440px]",
+            "font-body font-normal text-[15px] md:text-[16px] text-text-secondary leading-[1.75] max-w-[440px]",
             !flip && "lg:ml-auto"
           )}>
             {isHome ? step.short : step.detail}

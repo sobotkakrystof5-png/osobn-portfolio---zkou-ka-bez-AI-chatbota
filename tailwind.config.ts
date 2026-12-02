@@ -30,7 +30,9 @@ const config: Config = {
       },
       fontFamily: {
         cormorant: ["var(--font-cormorant)", "Georgia", "serif"],
-        inter: ["var(--font-inter)", "system-ui", "sans-serif"],
+        body: ["var(--font-archivo)", "system-ui", "sans-serif"],
+        display: ["var(--font-archivo)", "system-ui", "sans-serif"],
+        mono: ["var(--font-mono)", "ui-monospace", "monospace"],
       },
       // Automatizace (port z alteno). Stejné keyframes jsou i v
       // app/globals.css včetně reduced-motion pojistky.

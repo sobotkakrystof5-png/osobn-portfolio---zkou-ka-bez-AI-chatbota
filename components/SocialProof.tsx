@@ -78,12 +78,12 @@ export default function SocialProof() {
               <span className="w-9 h-9 border border-[rgba(201,168,76,0.4)] flex items-center justify-center mb-4" aria-hidden="true">
                 <Icon size={16} strokeWidth={1.25} className="text-[#c9a84c]" />
               </span>
-              <p className="font-inter font-semibold text-[clamp(38px,3vw+20px,52px)] leading-none tracking-[-0.035em] tabular-nums text-[#c9a84c] mb-3">
+              <p className="font-body font-semibold text-[clamp(38px,3vw+20px,52px)] leading-none tracking-[-0.035em] tabular-nums text-[#c9a84c] mb-3">
                 <CountUp to={value} delay={index * 0.1} />
                 <span className="text-[0.5em] font-medium tracking-normal text-[#c9a84c]/70">{suffix}</span>
               </p>
-              <p className="font-inter font-medium text-[15px] text-[#f0ece6] mb-1">{title}</p>
-              <p className="font-inter font-normal text-[13px] text-text-secondary leading-[1.6]">{sub}</p>
+              <p className="font-body font-medium text-[15px] text-[#f0ece6] mb-1">{title}</p>
+              <p className="font-body font-normal text-[13px] text-text-secondary leading-[1.6]">{sub}</p>
             </li>
           ))}
         </ul>

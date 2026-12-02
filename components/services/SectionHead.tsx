@@ -7,7 +7,7 @@ export function SectionHead({ id, eyebrow, title, lead }: { id: string; eyebrow:
   return (
     <div className="mb-12 md:mb-16">
       <p className={cn(t.eyebrow, "mb-4")}>{eyebrow}</p>
-      <h2 id={id} className="max-w-3xl font-cormorant font-light text-[34px] leading-[1.08] text-[#f0ece6] md:text-[52px]">
+      <h2 id={id} className="max-w-3xl font-display font-light text-[34px] leading-[1.08] text-[#f0ece6] md:text-[52px]">
         {title}
       </h2>
       {lead ? <p className={cn(t.lead, "mt-5 max-w-2xl")}>{lead}</p> : null}

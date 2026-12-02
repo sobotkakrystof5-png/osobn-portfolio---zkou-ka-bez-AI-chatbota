@@ -79,8 +79,8 @@ export function LaunchTimeline({ steps = STEPS }: { steps?: TimelineStep[] }) {
               <Icon size={22} strokeWidth={1.5} />
             </motion.span>
             <div className="lg:mt-5">
-              <h3 className="font-inter text-[17px] font-medium text-[#f0ece6]">{step.title}</h3>
-              <p className="mt-1.5 font-inter text-[15px] leading-[1.6] text-text-secondary">{step.text}</p>
+              <h3 className="font-body text-[17px] font-medium text-[#f0ece6]">{step.title}</h3>
+              <p className="mt-1.5 font-body text-[15px] leading-[1.6] text-text-secondary">{step.text}</p>
             </div>
           </motion.li>
         );

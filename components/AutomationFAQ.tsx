@@ -51,7 +51,7 @@ export default function AutomationFAQ({
             >
               <span
                 className={cn(
-                  "font-inter font-medium text-[16px] transition-colors duration-300",
+                  "font-body font-medium text-[16px] transition-colors duration-300",
                   isOpen ? "text-[#c9a84c]" : "text-[#f0ece6] group-hover:text-[#c9a84c]",
                 )}
               >

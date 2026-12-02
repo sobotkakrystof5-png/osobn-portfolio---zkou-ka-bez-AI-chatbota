@@ -6,7 +6,7 @@ export function PriceLabel({ price }: { price: string }) {
 
   return (
     <>
-      <span className="font-inter text-[0.42em] font-normal uppercase tracking-[0.08em] opacity-55 mr-[0.3em] align-middle">
+      <span className="font-body text-[0.42em] font-normal uppercase tracking-[0.08em] opacity-55 mr-[0.3em] align-middle">
         od
       </span>
       {price.slice(FROM_PREFIX.length)}

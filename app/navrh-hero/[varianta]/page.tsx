@@ -43,7 +43,7 @@ export default async function NavrhHeroPage({ params }: { params: Promise<{ vari
       <nav
         aria-label="Přepnout návrh"
         data-mockup-switcher
-        className="fixed bottom-5 left-1/2 z-50 flex -translate-x-1/2 bg-[#161616] p-1 font-inter text-[13px] shadow-[0_12px_40px_rgba(0,0,0,0.6)]"
+        className="fixed bottom-5 left-1/2 z-50 flex -translate-x-1/2 bg-[#161616] p-1 font-body text-[13px] shadow-[0_12px_40px_rgba(0,0,0,0.6)]"
       >
         {(Object.keys(VARIANTS) as Key[]).map((key) => (
           <Link

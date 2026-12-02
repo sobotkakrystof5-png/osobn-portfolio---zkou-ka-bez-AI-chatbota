@@ -139,7 +139,7 @@ function SceneCard({ step, reduced }: { step: Step; reduced: boolean }) {
         <span className="flex h-8 w-8 items-center justify-center border border-[#c9a84c]/35 bg-[#c9a84c]/[0.08]">
           <Icon size={15} strokeWidth={1.5} className="text-[#c9a84c]" />
         </span>
-        <span className="font-inter text-[14px] font-medium text-[#f0ece6]">{step.scene.title}</span>
+        <span className="font-body text-[14px] font-medium text-[#f0ece6]">{step.scene.title}</span>
       </div>
       <ul className="px-5 py-3">
         {step.scene.rows.map(([label, value], index) => (
@@ -150,7 +150,7 @@ function SceneCard({ step, reduced }: { step: Step; reduced: boolean }) {
             transition={{ duration: 0.45, delay: reduced ? 0 : 0.15 + index * 0.22, ease: EASE }}
             className="flex items-center justify-between gap-4 border-b border-white/[0.04] py-3 last:border-0"
           >
-            <span className="flex items-center gap-3 font-inter text-[14px] text-[#f0ece6]">
+            <span className="flex items-center gap-3 font-body text-[14px] text-[#f0ece6]">
               <motion.span
                 initial={reduced ? false : { scale: 0 }}
                 animate={{ scale: 1 }}
@@ -161,7 +161,7 @@ function SceneCard({ step, reduced }: { step: Step; reduced: boolean }) {
               </motion.span>
               {label}
             </span>
-            <span className="font-inter text-[13px] tabular-nums text-text-secondary">{value}</span>
+            <span className="font-body text-[13px] tabular-nums text-text-secondary">{value}</span>
           </motion.li>
         ))}
       </ul>
@@ -169,7 +169,7 @@ function SceneCard({ step, reduced }: { step: Step; reduced: boolean }) {
         initial={reduced ? false : { opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.4, delay: reduced ? 0 : 0.9 }}
-        className="bg-[#c9a84c] px-5 py-3.5 text-center font-inter text-[13px] font-medium uppercase tracking-[0.1em] text-[#080808]"
+        className="bg-[#c9a84c] px-5 py-3.5 text-center font-body text-[13px] font-medium uppercase tracking-[0.1em] text-[#080808]"
       >
         {step.scene.footer}
       </motion.div>
@@ -336,7 +336,7 @@ export function OrderJourney() {
                 </span>
                 <span
                   className={cn(
-                    "hidden whitespace-nowrap font-inter text-[13px] transition-colors duration-500 sm:block",
+                    "hidden whitespace-nowrap font-body text-[13px] transition-colors duration-500 sm:block",
                     isActive ? "text-[#f0ece6]" : "text-text-muted"
                   )}
                 >
@@ -363,16 +363,16 @@ export function OrderJourney() {
                 animate={{ opacity: isActive ? 1 : 0, y: isActive || reduced ? 0 : 10 }}
                 transition={{ duration: reduced ? 0 : 0.5, delay: isActive && !reduced ? 0.2 : 0, ease: EASE }}
               >
-                <p className="font-inter text-[12px] uppercase tracking-[0.14em] text-[#c9a84c] tabular-nums">
+                <p className="font-body text-[12px] uppercase tracking-[0.14em] text-[#c9a84c] tabular-nums">
                   {String(index + 1).padStart(2, "0")} / {String(STEPS.length).padStart(2, "0")} · {step.station}
                 </p>
-                <h3 className="mt-3 font-cormorant font-light text-[32px] leading-[1.1] text-[#f0ece6] md:text-[40px]">{step.title}</h3>
-                <p className="mt-3 max-w-lg font-inter text-[16px] leading-[1.7] text-text-secondary md:text-[17px]">{step.text}</p>
+                <h3 className="mt-3 font-display font-light text-[32px] leading-[1.1] text-[#f0ece6] md:text-[40px]">{step.title}</h3>
+                <p className="mt-3 max-w-lg font-body text-[16px] leading-[1.7] text-text-secondary md:text-[17px]">{step.text}</p>
                 <ul className="mt-6 flex flex-wrap gap-2" aria-label="Co nastavíme">
                   {step.we.map((item) => (
                     <li
                       key={item}
-                      className="flex items-center gap-1.5 border border-[#c9a84c]/25 bg-[#c9a84c]/[0.06] px-3 py-1.5 font-inter text-[13px] text-[#f0ece6]"
+                      className="flex items-center gap-1.5 border border-[#c9a84c]/25 bg-[#c9a84c]/[0.06] px-3 py-1.5 font-body text-[13px] text-[#f0ece6]"
                     >
                       <Check size={12} strokeWidth={2.5} className="text-[#c9a84c]" aria-hidden="true" />
                       {item}
@@ -404,7 +404,7 @@ export function OrderJourney() {
             <button
               type="button"
               onClick={() => setPausedByUser(!paused)}
-              className="flex items-center gap-2 font-inter text-[12px] uppercase tracking-[0.12em] text-text-muted transition-colors duration-300 hover:text-[#f0ece6] focus-visible:text-[#f0ece6] focus-visible:outline-none"
+              className="flex items-center gap-2 font-body text-[12px] uppercase tracking-[0.12em] text-text-muted transition-colors duration-300 hover:text-[#f0ece6] focus-visible:text-[#f0ece6] focus-visible:outline-none"
             >
               {paused ? <Play size={13} strokeWidth={1.75} aria-hidden="true" /> : <Pause size={13} strokeWidth={1.75} aria-hidden="true" />}
               {paused ? "Přehrát cestu" : "Pozastavit"}

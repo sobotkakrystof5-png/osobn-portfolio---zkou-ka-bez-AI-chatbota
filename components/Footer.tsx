@@ -36,22 +36,22 @@ export default function Footer() {
               <span className="font-cormorant font-light text-[28px] text-[#f0ece6] tracking-[0.12em] group-hover:text-[#c9a84c] transition-colors duration-300">
                 VIZEON
               </span>
-              <span className="font-inter font-normal text-[10px] uppercase tracking-[0.25em] text-text-secondary mt-0.5">
+              <span className="font-mono font-normal text-[10px] uppercase tracking-[0.16em] text-text-secondary mt-0.5">
                 Vize. Vývoj. Výsledky.
               </span>
             </Link>
-            <p className="font-inter font-normal text-[13px] text-text-secondary leading-[1.7] max-w-xs mt-4">
+            <p className="font-body font-normal text-[13px] text-text-secondary leading-[1.7] max-w-xs mt-4">
               <Vizeon /> je české studio, které tvoří weby, e-shopy, rezervační systémy a webové aplikace na míru pro živnostníky a malé firmy. Komunikujete přímo s tím, kdo web staví.
             </p>
 
             {/* Rodina značek sedí pod Brand sloupcem, ne v navigaci: lišta má
                 nejvýš 7 prvků (viz lib/nav.ts). */}
             <div className="mt-8 pt-6 border-t border-white/[0.05] max-w-xs">
-              <p className="font-inter font-normal text-[10px] uppercase tracking-[0.2em] text-[#c9a84c] mb-3">
+              <p className="font-mono font-normal text-[10px] uppercase tracking-[0.14em] text-[#c9a84c] mb-3">
                 Rodina značek
               </p>
               <BrandLockup size="sm" altenoHref={altenoUrl("/", "footer")} className="mb-3" />
-              <p className="font-inter font-normal text-[12px] text-text-secondary leading-[1.7]">
+              <p className="font-body font-normal text-[12px] text-text-secondary leading-[1.7]">
                 Weby děláme pod značkou <Vizeon />,{" "}
                 <Link href="/automatizace" className="text-[#c9a84c] hover:underline">
                   automatizaci firemních procesů
@@ -63,13 +63,13 @@ export default function Footer() {
 
           {/* Navigation */}
           <Reveal>
-            <p className="font-inter font-normal text-[10px] uppercase tracking-[0.2em] text-[#c9a84c] mb-5">Navigace</p>
+            <p className="font-mono font-normal text-[10px] uppercase tracking-[0.14em] text-[#c9a84c] mb-5">Navigace</p>
             <nav className="flex flex-col gap-3" aria-label="Patičková navigace">
               {FOOTER_LINKS.map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className="font-inter font-normal text-[13px] text-text-secondary hover:text-[#f0ece6] transition-colors duration-300 w-fit"
+                  className="font-body font-normal text-[13px] text-text-secondary hover:text-[#f0ece6] transition-colors duration-300 w-fit"
                 >
                   {link.label}
                 </Link>
@@ -78,13 +78,13 @@ export default function Footer() {
 
             {/* Automatizace zvlášť: v liště je rozbalovací nabídka, kterou
                 patička nemá, proto ji FOOTER_LINKS vynechává. */}
-            <p className="font-inter font-normal text-[10px] uppercase tracking-[0.2em] text-[#c9a84c] mt-10 mb-5">Automatizace</p>
+            <p className="font-mono font-normal text-[10px] uppercase tracking-[0.14em] text-[#c9a84c] mt-10 mb-5">Automatizace</p>
             <ul className="flex flex-col gap-3">
               {FOOTER_AUTOMATION_LINKS.map((item) => (
                 <li key={item.href} className="flex">
                   <Link
                     href={item.href}
-                    className="font-inter font-normal text-[13px] text-text-secondary hover:text-[#f0ece6] transition-colors duration-300 w-fit flex items-center gap-2"
+                    className="font-body font-normal text-[13px] text-text-secondary hover:text-[#f0ece6] transition-colors duration-300 w-fit flex items-center gap-2"
                   >
                     {item.label}
                     {item.comingSoon ? (
@@ -100,11 +100,11 @@ export default function Footer() {
 
           {/* Contact */}
           <Reveal>
-            <p className="font-inter font-normal text-[10px] uppercase tracking-[0.2em] text-[#c9a84c] mb-5">Kontakt</p>
+            <p className="font-mono font-normal text-[10px] uppercase tracking-[0.14em] text-[#c9a84c] mb-5">Kontakt</p>
             <div className="flex flex-col gap-4">
               <a href="mailto:info@vizeon.cz" className="flex items-center gap-3 group" aria-label="Email">
                 <Mail size={13} className="text-[#c9a84c] shrink-0" />
-                <span className="font-inter font-normal text-[13px] text-text-secondary group-hover:text-[#f0ece6] transition-colors duration-300 break-all">
+                <span className="font-body font-normal text-[13px] text-text-secondary group-hover:text-[#f0ece6] transition-colors duration-300 break-all">
                   info@vizeon.cz
                 </span>
               </a>
@@ -117,11 +117,11 @@ export default function Footer() {
                 aria-label="Instagram"
               >
                 <InstagramIcon size={13} />
-                <span className="font-inter font-normal text-[13px] text-text-secondary group-hover:text-[#f0ece6] transition-colors duration-300">
+                <span className="font-body font-normal text-[13px] text-text-secondary group-hover:text-[#f0ece6] transition-colors duration-300">
                   Instagram
                 </span>
               </a>
-              <p className="font-inter font-normal text-[13px] text-text-secondary">
+              <p className="font-body font-normal text-[13px] text-text-secondary">
                 IČO: 29977231
               </p>
             </div>
@@ -133,20 +133,20 @@ export default function Footer() {
 
         {/* Bottom row */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p className="font-inter font-normal text-[12px] text-text-muted">
+          <p className="font-body font-normal text-[12px] text-text-muted">
             © 2026 <Vizeon />. Všechna práva vyhrazena.
           </p>
           <div className="flex items-center gap-4">
             <Link
               href="/gdpr"
-              className="font-inter font-normal text-[12px] text-text-muted hover:text-text-secondary transition-colors duration-300"
+              className="font-body font-normal text-[12px] text-text-muted hover:text-text-secondary transition-colors duration-300"
             >
               Ochrana osobních údajů
             </Link>
-            <span className="font-inter font-normal text-[12px] text-text-muted" aria-hidden="true">·</span>
+            <span className="font-body font-normal text-[12px] text-text-muted" aria-hidden="true">·</span>
             <Link
               href="/podminky"
-              className="font-inter font-normal text-[12px] text-text-muted hover:text-text-secondary transition-colors duration-300"
+              className="font-body font-normal text-[12px] text-text-muted hover:text-text-secondary transition-colors duration-300"
             >
               Obchodní podmínky
             </Link>

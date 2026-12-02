@@ -43,7 +43,7 @@ export function WhoYouTalkTo() {
         </p>
         <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
           {FACTS.map(({ icon: Icon, label, href }) => (
-            <li key={label} className="flex items-center gap-2 font-inter text-[13px] text-text-secondary">
+            <li key={label} className="flex items-center gap-2 font-body text-[13px] text-text-secondary">
               <Icon size={14} className="shrink-0 text-[#c9a84c]" aria-hidden="true" />
               {href ? (
                 <Link href={href} className={t.link}>

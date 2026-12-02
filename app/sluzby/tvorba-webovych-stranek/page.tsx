@@ -109,7 +109,7 @@ export default function TvorbaWebovychStranekPage() {
             </p>
             <Link
               href="/ukazky-webu"
-              className="shrink-0 border border-white/10 px-8 py-4 text-center font-inter font-medium text-[13px] uppercase tracking-[0.1em] text-[#f0ece6] transition-all duration-300 hover:border-white/20 hover:bg-white/5"
+              className="shrink-0 border border-white/10 px-8 py-4 text-center font-body font-medium text-[13px] uppercase tracking-[0.1em] text-[#f0ece6] transition-all duration-300 hover:border-white/20 hover:bg-white/5"
             >
               Ukázky našich webů →
             </Link>
@@ -141,7 +141,7 @@ export default function TvorbaWebovychStranekPage() {
               <li key={obor.href}>
                 <Link
                   href={obor.href}
-                  className="group inline-flex items-center gap-1.5 border border-white/[0.08] px-3.5 py-2 font-inter font-normal text-[13px] text-text-secondary transition-colors duration-300 hover:border-[#c9a84c]/40 hover:text-[#f0ece6]"
+                  className="group inline-flex items-center gap-1.5 border border-white/[0.08] px-3.5 py-2 font-body font-normal text-[13px] text-text-secondary transition-colors duration-300 hover:border-[#c9a84c]/40 hover:text-[#f0ece6]"
                 >
                   {obor.label}
                   <ArrowUpRight size={13} strokeWidth={1.5} aria-hidden="true" className="text-text-muted transition-colors duration-300 group-hover:text-[#c9a84c]" />

@@ -80,7 +80,7 @@ export function EshopHeroVisual({ className }: { className?: string }) {
             <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#c9a84c]">
               <ShoppingBag size={14} strokeWidth={2} className="text-[#080808]" />
             </span>
-            <span className="font-inter text-[13px] text-[#f0ece6]">
+            <span className="font-body text-[13px] text-[#f0ece6]">
               Nová objednávka <span className="text-[#c9a84c]">· {order.price}</span>
             </span>
           </motion.div>
@@ -89,14 +89,14 @@ export function EshopHeroVisual({ className }: { className?: string }) {
 
       <div aria-hidden="true" className="relative border border-[#c9a84c]/30 bg-[#0b0b0b]">
         <div className="flex items-center justify-between border-b border-white/[0.06] px-6 py-4">
-          <span className="font-inter text-[12px] uppercase tracking-[0.14em] text-text-muted">Objednávka</span>
+          <span className="font-body text-[12px] uppercase tracking-[0.14em] text-text-muted">Objednávka</span>
           <AnimatePresence mode="wait">
             <motion.span
               key={order.id}
               initial={reduced ? false : { opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
-              className="font-inter text-[13px] tabular-nums text-[#f0ece6]"
+              className="font-body text-[13px] tabular-nums text-[#f0ece6]"
             >
               #{order.id}
             </motion.span>
@@ -116,8 +116,8 @@ export function EshopHeroVisual({ className }: { className?: string }) {
               transition={{ duration: 0.4, ease: EASE }}
               className="min-w-0"
             >
-              <p className="truncate font-inter text-[15px] text-[#f0ece6]">{order.product}</p>
-              <p className="mt-1 font-cormorant text-[24px] leading-none lining-nums text-[#f0ece6]">{order.price}</p>
+              <p className="truncate font-body text-[15px] text-[#f0ece6]">{order.product}</p>
+              <p className="mt-1 font-display text-[24px] leading-none lining-nums text-[#f0ece6]">{order.price}</p>
             </motion.div>
           </AnimatePresence>
         </div>
@@ -155,7 +155,7 @@ export function EshopHeroVisual({ className }: { className?: string }) {
                 </motion.span>
                 <span
                   className={cn(
-                    "font-inter text-[14px] transition-colors duration-500",
+                    "font-body text-[14px] transition-colors duration-500",
                     isDone ? "text-[#f0ece6]" : "text-text-muted"
                   )}
                 >
@@ -167,11 +167,11 @@ export function EshopHeroVisual({ className }: { className?: string }) {
         </ol>
 
         <div className="flex items-center justify-between border-t border-white/[0.06] px-6 py-4">
-          <span className="font-inter text-[13px] text-text-muted">Bez ručního přepisování</span>
+          <span className="font-body text-[13px] text-text-muted">Bez ručního přepisování</span>
           <motion.span
             initial={false}
             animate={{ opacity: delivered ? 1 : 0.35 }}
-            className="font-inter text-[12px] font-medium uppercase tracking-[0.12em] text-[#c9a84c]"
+            className="font-body text-[12px] font-medium uppercase tracking-[0.12em] text-[#c9a84c]"
           >
             {delivered ? "Hotovo" : "Zpracovává se"}
           </motion.span>

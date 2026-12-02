@@ -118,7 +118,7 @@ export default function CenaTvorbyWebuPage() {
             <PriceTable categories={["Weby"]} />
             <h3 className={cn(t.h3, "mt-10 mb-4")}>Srovnání variant: cena, typ a termín</h3>
             <PackageCompareTable caption="Srovnání variant webu a e-shopu VIZEON: cena, typ, použití a termín dodání" />
-            <p className="mt-3 font-inter text-[12px] text-text-muted">
+            <p className="mt-3 font-body text-[12px] text-text-muted">
               Ceny platí od{" "}
               <time dateTime={PRICING_UPDATED}>
                 {new Date(PRICING_UPDATED).toLocaleDateString("cs-CZ", { day: "numeric", month: "long", year: "numeric" })}

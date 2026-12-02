@@ -42,7 +42,7 @@ export function CursorStage({ label, children, className }: { label: string; chi
         transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
         className="pointer-events-none absolute left-0 top-0 z-30 -ml-[46px] -mt-[46px] hidden h-[92px] w-[92px] flex-col items-center justify-center gap-0.5 rounded-full bg-[#c9a84c] text-[#080808] shadow-[0_10px_40px_-8px_rgba(201,168,76,0.6)] [@media(pointer:fine)]:flex"
       >
-        <span className="font-inter font-medium text-[10px] uppercase tracking-[0.16em]">{label}</span>
+        <span className="font-body font-medium text-[10px] uppercase tracking-[0.16em]">{label}</span>
         <ArrowUpRight size={15} strokeWidth={1.75} />
       </motion.span>
     </div>

@@ -56,9 +56,9 @@ import { cn } from "@/lib/utils";
 // Fakta z repa ProjectIQ (PRODUCT.md, landing zakaziq.cz, R-134) jsou
 // v lib/data/zakaziq.ts. Nevymýšlet čísla ani výsledky.
 
-const h2 = "font-cormorant font-light text-[34px] leading-[1.08] text-[#f0ece6] md:text-[46px]";
-const h3 = "font-cormorant text-[30px] font-light leading-[1.1] text-[#f0ece6] md:text-[38px]";
-const eyebrowNavy = "font-inter text-[11px] font-normal uppercase tracking-[0.2em] text-[#8aaee3]";
+const h2 = "font-display font-light text-[34px] leading-[1.08] text-[#f0ece6] md:text-[46px]";
+const h3 = "font-display text-[30px] font-light leading-[1.1] text-[#f0ece6] md:text-[38px]";
+const eyebrowNavy = "font-body text-[11px] font-normal uppercase tracking-[0.2em] text-[#8aaee3]";
 const sectionGap = "mt-24 md:mt-32";
 const pad = (n: number) => String(n).padStart(2, "0");
 
@@ -175,7 +175,7 @@ function SecondaryLink({ link }: { link: Secondary }) {
     <a
       href={link.href}
       {...(link.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-      className="min-h-11 content-center font-inter text-[14px] text-[#b8ceef] underline decoration-[#2b57a8] underline-offset-[6px] transition-colors hover:text-white"
+      className="min-h-11 content-center font-body text-[14px] text-[#b8ceef] underline decoration-[#2b57a8] underline-offset-[6px] transition-colors hover:text-white"
     >
       {link.label}
     </a>
@@ -204,7 +204,7 @@ function SaasCta({
         {secondary && <SecondaryLink link={secondary} />}
       </div>
       {note && (
-        <p className="mt-3 flex items-center gap-1.5 font-inter text-[13px] text-[#b8ceef]">
+        <p className="mt-3 flex items-center gap-1.5 font-body text-[13px] text-[#b8ceef]">
           <ShieldCheck size={14} strokeWidth={1.75} aria-hidden="true" />
           {note}
         </p>
@@ -239,11 +239,11 @@ function CtaBand({
       )}
     >
       <div>
-        <p className={cn("font-cormorant font-light leading-[1.1] text-white", big ? "text-[36px] md:text-[52px]" : "text-[28px] md:text-[36px]")}>
+        <p className={cn("font-display font-light leading-[1.1] text-white", big ? "text-[36px] md:text-[52px]" : "text-[28px] md:text-[36px]")}>
           {heading}
         </p>
-        <p className="mt-2 font-inter text-[15px] text-[#b8ceef]">{text}</p>
-        <p className="mt-3 flex items-center gap-1.5 font-inter text-[13px] text-[#8aaee3]">
+        <p className="mt-2 font-body text-[15px] text-[#b8ceef]">{text}</p>
+        <p className="mt-3 flex items-center gap-1.5 font-body text-[13px] text-[#8aaee3]">
           <ShieldCheck size={14} strokeWidth={1.75} aria-hidden="true" />
           {RISK_NOTE}
         </p>
@@ -298,15 +298,15 @@ export default function ZakazIQ() {
             <a
               href="#klientsky-prostor"
               aria-current="true"
-              className="inline-flex min-h-11 items-center gap-2 border border-[#c9a84c]/50 bg-[#c9a84c]/[0.08] px-4 font-inter text-[13px] text-[#f0ece6]"
+              className="inline-flex min-h-11 items-center gap-2 border border-[#c9a84c]/50 bg-[#c9a84c]/[0.08] px-4 font-body text-[13px] text-[#f0ece6]"
             >
-              <span className="font-cormorant text-[18px] leading-none text-[#c9a84c]">01</span> Klientský prostor
+              <span className="font-display text-[18px] leading-none text-[#c9a84c]">01</span> Klientský prostor
             </a>
             <a
               href="#pro-firmy"
-              className="inline-flex min-h-11 items-center gap-2 rounded-full border border-[#2b57a8]/70 px-4 font-inter text-[13px] text-text-secondary transition-colors hover:border-[#8aaee3] hover:text-[#f0ece6]"
+              className="inline-flex min-h-11 items-center gap-2 rounded-full border border-[#2b57a8]/70 px-4 font-body text-[13px] text-text-secondary transition-colors hover:border-[#8aaee3] hover:text-[#f0ece6]"
             >
-              <span className="font-cormorant text-[18px] leading-none text-[#8aaee3]">02</span> ZakazIQ pro vaši firmu
+              <span className="font-display text-[18px] leading-none text-[#8aaee3]">02</span> ZakazIQ pro vaši firmu
             </a>
           </nav>
 
@@ -317,11 +317,11 @@ export default function ZakazIQ() {
               <h1 id="zakaziq-h1">
                 <span className="flex items-center gap-4">
                   <ZakazIqMark />
-                  <span className={cn("pb-1 font-inter text-[44px] font-semibold leading-none tracking-tight sm:text-[56px]", zakaziqWordmark)}>
+                  <span className={cn("pb-1 font-body text-[44px] font-semibold leading-none tracking-tight sm:text-[56px]", zakaziqWordmark)}>
                     ZakazIQ
                   </span>
                 </span>
-                <span className="mt-6 block font-cormorant text-[36px] font-light leading-[1.06] text-[#f0ece6] md:text-[48px]">
+                <span className="mt-6 block font-display text-[36px] font-light leading-[1.06] text-[#f0ece6] md:text-[48px]">
                   Rychlejší projekty. Spokojenější klienti.
                 </span>
               </h1>
@@ -335,7 +335,7 @@ export default function ZakazIQ() {
                 {HERO_BENEFITS.map((b) => (
                   <li
                     key={b}
-                    className="inline-flex items-center gap-1.5 border border-white/[0.1] px-3 py-1.5 font-inter text-[13px] text-text-secondary"
+                    className="inline-flex items-center gap-1.5 border border-white/[0.1] px-3 py-1.5 font-body text-[13px] text-text-secondary"
                   >
                     <Check size={13} strokeWidth={2} className="text-[#c9a84c]" aria-hidden="true" />
                     {b}
@@ -344,13 +344,13 @@ export default function ZakazIQ() {
               </ul>
 
               <div className="mt-9 flex flex-wrap items-center gap-x-7 gap-y-4">
-                <CTAButton className="inline-flex items-center justify-center gap-2 bg-[#c9a84c] px-8 py-4 font-inter text-[14px] font-semibold uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968] active:scale-[0.98]">
+                <CTAButton className="inline-flex items-center justify-center gap-2 bg-[#c9a84c] px-8 py-4 font-body text-[14px] font-semibold uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968] active:scale-[0.98]">
                   Začněme váš projekt
                   <ArrowRight size={16} strokeWidth={2.2} aria-hidden="true" />
                 </CTAButton>
                 <a
                   href="#pro-firmy"
-                  className="min-h-11 content-center font-inter text-[14px] text-text-secondary underline decoration-white/20 underline-offset-[6px] transition-colors hover:text-[#f0ece6]"
+                  className="min-h-11 content-center font-body text-[14px] text-text-secondary underline decoration-white/20 underline-offset-[6px] transition-colors hover:text-[#f0ece6]"
                 >
                   Hledáte aplikaci pro svou firmu?
                 </a>
@@ -370,14 +370,14 @@ export default function ZakazIQ() {
             <ul className="mt-12 grid grid-cols-1 gap-5 md:grid-cols-3">
               {PILLARS.map((p, i) => (
                 <li key={p.title} className="glass-panel flex flex-col p-7">
-                  <span aria-hidden="true" className="font-cormorant text-[32px] font-light leading-none lining-nums text-[#c9a84c]/70">
+                  <span aria-hidden="true" className="font-display text-[32px] font-light leading-none lining-nums text-[#c9a84c]/70">
                       {pad(i + 1)}
                     </span>
-                  <h3 className="mt-6 font-inter text-[20px] font-medium text-[#f0ece6]">{p.title}</h3>
-                  <p className="mt-1.5 font-inter text-[15px] text-text-secondary">{p.lead}</p>
+                  <h3 className="mt-6 font-body text-[20px] font-medium text-[#f0ece6]">{p.title}</h3>
+                  <p className="mt-1.5 font-body text-[15px] text-text-secondary">{p.lead}</p>
                   <ul className="mt-6 space-y-3 border-t border-white/[0.07] pt-5">
                     {p.points.map((point) => (
-                      <li key={point} className="flex items-start gap-3 font-inter text-[15px] leading-[1.5] text-[#f0ece6]">
+                      <li key={point} className="flex items-start gap-3 font-body text-[15px] leading-[1.5] text-[#f0ece6]">
                         <Check size={16} strokeWidth={2} className="mt-0.5 shrink-0 text-[#c9a84c]" aria-hidden="true" />
                         {point}
                       </li>
@@ -404,14 +404,14 @@ export default function ZakazIQ() {
           {/* ─── Výzva části 1 ─── */}
           <Reveal className="mt-10 flex flex-col items-start justify-between gap-6 border border-[#c9a84c]/30 bg-[#c9a84c]/[0.05] p-7 md:flex-row md:items-center md:p-10">
             <div>
-              <p className="font-cormorant text-[28px] font-light leading-[1.15] text-[#f0ece6] md:text-[36px]">
+              <p className="font-display text-[28px] font-light leading-[1.15] text-[#f0ece6] md:text-[36px]">
                 Chcete projekt, u kterého víte, na čem jste?
               </p>
-              <p className="mt-2 font-inter text-[15px] text-text-secondary">
+              <p className="mt-2 font-body text-[15px] text-text-secondary">
                 Ozveme se do hodiny. Klientský prostor dostanete k zakázce u <Vizeon />.
               </p>
             </div>
-            <CTAButton className="inline-flex shrink-0 items-center gap-2 bg-[#c9a84c] px-8 py-4 font-inter text-[14px] font-semibold uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968] active:scale-[0.98]">
+            <CTAButton className="inline-flex shrink-0 items-center gap-2 bg-[#c9a84c] px-8 py-4 font-body text-[14px] font-semibold uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968] active:scale-[0.98]">
               Chci plán a cenu
               <ArrowRight size={16} strokeWidth={2.2} aria-hidden="true" />
             </CTAButton>
@@ -434,12 +434,12 @@ export default function ZakazIQ() {
           {/* ─── Úvod části 2 ─── */}
           <div id="pro-firmy-hero" className="grid grid-cols-1 gap-14 lg:grid-cols-12 lg:items-center">
             <Reveal className="lg:col-span-5">
-              <span className="inline-flex items-center gap-2 rounded-full border border-[#2b57a8] bg-[#0c1a36]/80 px-3.5 py-1.5 font-inter text-[12px] font-medium text-[#b8ceef]">
+              <span className="inline-flex items-center gap-2 rounded-full border border-[#2b57a8] bg-[#0c1a36]/80 px-3.5 py-1.5 font-body text-[12px] font-medium text-[#b8ceef]">
                 <ZakazIqMark size="sm" className="h-5 w-5" />
-                <span className="font-cormorant text-[16px] leading-none text-[#8aaee3]">02</span>
+                <span className="font-display text-[16px] leading-none text-[#8aaee3]">02</span>
                 ZakazIQ pro vaši firmu
               </span>
-              <h2 id="pro-firmy-h2" className="mt-6 font-cormorant text-[40px] font-light leading-[1.04] text-[#f0ece6] md:text-[58px]">
+              <h2 id="pro-firmy-h2" className="mt-6 font-display text-[40px] font-light leading-[1.04] text-[#f0ece6] md:text-[58px]">
                 Každá poptávka na svém místě.
               </h2>
               <p className={cn(t.lead, "mt-5 max-w-xl text-[#d6cebf]")}>
@@ -450,7 +450,7 @@ export default function ZakazIQ() {
                 {SAAS_FACTS.map((fact) => (
                   <li
                     key={fact}
-                    className="inline-flex items-center gap-1.5 rounded-full border border-[#1b3868] bg-[#0c1a36]/60 px-3 py-1 font-inter text-[13px] text-[#dce7f7]"
+                    className="inline-flex items-center gap-1.5 rounded-full border border-[#1b3868] bg-[#0c1a36]/60 px-3 py-1 font-body text-[13px] text-[#dce7f7]"
                   >
                     <Check size={13} strokeWidth={2} className="text-[#8aaee3]" aria-hidden="true" />
                     {fact}
@@ -459,7 +459,7 @@ export default function ZakazIQ() {
               </ul>
               <a
                 href="#dukaz"
-                className="mt-5 inline-flex min-h-11 items-center gap-2.5 rounded-full border border-[#8aaee3]/60 bg-[#23478b]/40 py-1.5 pl-1.5 pr-4 font-inter text-[14px] text-white transition-colors hover:bg-[#23478b]/70"
+                className="mt-5 inline-flex min-h-11 items-center gap-2.5 rounded-full border border-[#8aaee3]/60 bg-[#23478b]/40 py-1.5 pl-1.5 pr-4 font-body text-[14px] text-white transition-colors hover:bg-[#23478b]/70"
               >
                 <span className="rounded-full bg-white px-2.5 py-1 font-semibold text-[#0c1a36]">{ZAKAZIQ_OWN_RESULT.value} %</span>
                 {ZAKAZIQ_OWN_RESULT.label} <ArrowRight size={14} aria-hidden="true" />
@@ -478,15 +478,15 @@ export default function ZakazIQ() {
             <ul className="grid grid-cols-2 gap-px overflow-hidden rounded-[24px] border border-[#1b3868] bg-[#1b3868] lg:grid-cols-4">
               {ZAKAZIQ_PROOF.map((p) => (
                 <li key={p.label} className="bg-[#0a152b] p-6 md:p-8">
-                  <p className="font-cormorant text-[48px] font-light leading-none lining-nums text-white md:text-[64px]">{p.value}</p>
-                  <p className="mt-3 font-inter text-[14px] leading-[1.5] text-[#b8ceef]">{p.label}</p>
+                  <p className="font-display text-[48px] font-light leading-none lining-nums text-white md:text-[64px]">{p.value}</p>
+                  <p className="mt-3 font-body text-[14px] leading-[1.5] text-[#b8ceef]">{p.label}</p>
                 </li>
               ))}
             </ul>
             <div className="mt-6 flex flex-wrap items-center gap-2">
-              <span className="mr-1 font-inter text-[13px] text-text-muted">Připravené pro obory:</span>
+              <span className="mr-1 font-body text-[13px] text-text-muted">Připravené pro obory:</span>
               {ZAKAZIQ_OBORY.map((o) => (
-                <span key={o} className="rounded-full border border-[#1b3868] px-3 py-1 font-inter text-[13px] text-[#dce7f7]">
+                <span key={o} className="rounded-full border border-[#1b3868] px-3 py-1 font-body text-[13px] text-[#dce7f7]">
                   {o}
                 </span>
               ))}
@@ -499,16 +499,16 @@ export default function ZakazIQ() {
             <h2 className={cn(h2, "max-w-3xl")}>Co zažijete u nás, mohou mít vaši zákazníci u vás.</h2>
             <div className="mt-10">
               <div className="hidden grid-cols-[1fr_56px_1fr] gap-6 px-6 pb-3 md:grid">
-                <p className="font-inter text-[11px] font-medium uppercase tracking-[0.2em] text-text-muted">Jako náš klient</p>
+                <p className="font-body text-[11px] font-medium uppercase tracking-[0.2em] text-text-muted">Jako náš klient</p>
                 <span />
-                <p className="font-inter text-[11px] font-medium uppercase tracking-[0.2em] text-[#8aaee3]">Vaši zákazníci u vás</p>
+                <p className="font-body text-[11px] font-medium uppercase tracking-[0.2em] text-[#8aaee3]">Vaši zákazníci u vás</p>
               </div>
               <ul className="space-y-3">
                 {MIRROR.map((row) => (
                   <li key={row.us} className={cn(zqCard, "grid grid-cols-1 items-center gap-4 rounded-[20px] px-6 py-5 md:grid-cols-[1fr_56px_1fr] md:gap-6")}>
                     <div>
-                      <p className="mb-1 font-inter text-[11px] uppercase tracking-[0.18em] text-text-muted md:hidden">Jako náš klient</p>
-                      <p className="font-inter text-[16px] leading-[1.55] text-text-secondary">{row.us}</p>
+                      <p className="mb-1 font-body text-[11px] uppercase tracking-[0.18em] text-text-muted md:hidden">Jako náš klient</p>
+                      <p className="font-body text-[16px] leading-[1.55] text-text-secondary">{row.us}</p>
                     </div>
                     <span
                       aria-hidden="true"
@@ -517,8 +517,8 @@ export default function ZakazIQ() {
                       <row.icon size={19} strokeWidth={1.75} />
                     </span>
                     <div>
-                      <p className="mb-1 font-inter text-[11px] uppercase tracking-[0.18em] text-[#8aaee3] md:hidden">Vaši zákazníci u vás</p>
-                      <p className="font-inter text-[16px] font-medium leading-[1.55] text-[#f0ece6]">{row.you}</p>
+                      <p className="mb-1 font-body text-[11px] uppercase tracking-[0.18em] text-[#8aaee3] md:hidden">Vaši zákazníci u vás</p>
+                      <p className="font-body text-[16px] font-medium leading-[1.55] text-[#f0ece6]">{row.you}</p>
                     </div>
                   </li>
                 ))}
@@ -565,27 +565,27 @@ export default function ZakazIQ() {
 
           <Reveal className={cn(zqCard, "mt-16 grid grid-cols-1 overflow-hidden md:mt-20 lg:grid-cols-12")}>
             <div className="flex flex-col justify-center bg-[#10244a] p-8 md:p-12 lg:col-span-5">
-              <p className="flex items-start gap-1 font-cormorant font-light leading-none text-white">
+              <p className="flex items-start gap-1 font-display font-light leading-none text-white">
                 <span className="text-[104px] lining-nums md:text-[150px]">{ZAKAZIQ_OWN_RESULT.value}</span>
                 <span className="mt-4 text-[44px] md:mt-6 md:text-[60px]">%</span>
               </p>
-              <p className="mt-4 font-inter text-[18px] font-medium text-white">{ZAKAZIQ_OWN_RESULT.label}</p>
-              <p className="mt-1 font-inter text-[14px] text-[#b8ceef]">{ZAKAZIQ_OWN_RESULT.context}</p>
+              <p className="mt-4 font-body text-[18px] font-medium text-white">{ZAKAZIQ_OWN_RESULT.label}</p>
+              <p className="mt-1 font-body text-[14px] text-[#b8ceef]">{ZAKAZIQ_OWN_RESULT.context}</p>
             </div>
 
             <div className="border-t border-[#1b3868] p-8 md:p-12 lg:col-span-7 lg:border-l lg:border-t-0">
               <TrendingUp size={28} strokeWidth={1.25} className="text-[#3a6ec4]" aria-hidden="true" />
-              <blockquote className="mt-4 font-cormorant text-[26px] font-light leading-[1.25] text-white md:text-[32px]">
+              <blockquote className="mt-4 font-display text-[26px] font-light leading-[1.25] text-white md:text-[32px]">
                 {ZAKAZIQ_OWN_RESULT.quote}
               </blockquote>
-              <p className="mt-5 font-inter text-[14px] text-[#b8ceef]">
+              <p className="mt-5 font-body text-[14px] text-[#b8ceef]">
                 Kryštof, zakladatel <Vizeon />
               </p>
               <ul aria-label="Co nám ZakazIQ dalo" className="mt-8 flex flex-wrap gap-2">
                 {OWN_RESULT_WORDS.map((w) => (
                   <li
                     key={w}
-                    className="inline-flex items-center gap-1.5 rounded-full border border-[#2b57a8] bg-[#0c1a36]/60 px-3.5 py-1.5 font-inter text-[13px] text-[#dce7f7]"
+                    className="inline-flex items-center gap-1.5 rounded-full border border-[#2b57a8] bg-[#0c1a36]/60 px-3.5 py-1.5 font-body text-[13px] text-[#dce7f7]"
                   >
                     <Check size={13} strokeWidth={2.2} className="text-[#8aaee3]" aria-hidden="true" />
                     {w}
@@ -628,8 +628,8 @@ export default function ZakazIQ() {
               {CONNECT.map((c) => (
                 <li key={c.title} className={cn(zqCard, "flex flex-col p-6")}>
                   <c.icon size={22} strokeWidth={1.4} className="text-[#8aaee3]" aria-hidden="true" />
-                  <h3 className="mt-5 font-inter text-[17px] font-medium text-[#f0ece6]">{c.title}</h3>
-                  <p className="mt-2 font-inter text-[15px] leading-[1.6] text-text-secondary">{c.text}</p>
+                  <h3 className="mt-5 font-body text-[17px] font-medium text-[#f0ece6]">{c.title}</h3>
+                  <p className="mt-2 font-body text-[15px] leading-[1.6] text-text-secondary">{c.text}</p>
                   <div className="mt-auto pt-6">
                     {c.code ? (
                       <code className={cn("block break-all rounded-[12px] border bg-[#0c1a36] px-3.5 py-3 text-[13px] text-[#eef2fb]", zq.line, zq.data)}>
@@ -638,7 +638,7 @@ export default function ZakazIQ() {
                     ) : (
                       <Link
                         href={c.href!}
-                        className="inline-flex min-h-11 items-center gap-2 font-inter text-[14px] font-medium text-[#8aaee3] hover:text-white hover:underline"
+                        className="inline-flex min-h-11 items-center gap-2 font-body text-[14px] font-medium text-[#8aaee3] hover:text-white hover:underline"
                       >
                         Tvorba webových stránek <ArrowRight size={15} aria-hidden="true" />
                       </Link>
@@ -662,17 +662,17 @@ export default function ZakazIQ() {
             <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center">
               <div className="lg:col-span-7">
                 <p className={cn(eyebrowNavy, "mb-4 text-[#b8ceef]")}>Spouštíme s prvními firmami</p>
-                <p className="font-cormorant text-[34px] font-light leading-[1.08] text-white md:text-[46px]">
+                <p className="font-display text-[34px] font-light leading-[1.08] text-white md:text-[46px]">
                   Buďte mezi prvními, kdo má poptávky v kalendáři.
                 </p>
-                <p className="mt-4 max-w-xl font-inter text-[15px] leading-[1.65] text-[#b8ceef]">
+                <p className="mt-4 max-w-xl font-body text-[15px] leading-[1.65] text-[#b8ceef]">
                   Osobní nastavení nám zabere čas, proto firmy přibíráme postupně.
                 </p>
               </div>
               <div className="lg:col-span-5">
                 <ul className="space-y-3">
                   {EARLY_POINTS.map((point) => (
-                    <li key={point} className="flex items-start gap-3 font-inter text-[15px] leading-[1.55] text-white">
+                    <li key={point} className="flex items-start gap-3 font-body text-[15px] leading-[1.55] text-white">
                       <span className="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-[7px] bg-white/10">
                         <Check size={14} strokeWidth={2} className="text-white" aria-hidden="true" />
                       </span>
@@ -692,10 +692,10 @@ export default function ZakazIQ() {
                 <p className={cn(eyebrowNavy, "mb-4")}>Cena</p>
                 <h2 className={h2}>Všechny funkce za jednu cenu.</h2>
                 <p className="mt-8 flex items-baseline gap-3">
-                  <span className="font-cormorant text-[88px] font-light leading-none lining-nums text-white md:text-[112px]">
+                  <span className="font-display text-[88px] font-light leading-none lining-nums text-white md:text-[112px]">
                     {ZAKAZIQ_PRICE}
                   </span>
-                  <span className="font-inter text-[18px] text-[#b8ceef]">Kč / měsíc</span>
+                  <span className="font-body text-[18px] text-[#b8ceef]">Kč / měsíc</span>
                 </p>
                 <p className={cn(t.body, "mt-5 max-w-md")}>
                   Konečná cena, nic se nepřipočítává. 14 dní zdarma, kartu zadáte předem a zrušíte kdykoli.
@@ -703,8 +703,8 @@ export default function ZakazIQ() {
 
                 {/* Klienti webu: R-134 v ProjectIQ (30 dní a nastavení spolu, cena beze slevy) */}
                 <div className="mt-8 border-l-2 border-[#8aaee3]/60 pl-5">
-                  <p className="font-inter text-[15px] font-medium text-[#f0ece6]">Máte od nás web?</p>
-                  <p className="mt-1 font-inter text-[15px] leading-[1.6] text-text-secondary">
+                  <p className="font-body text-[15px] font-medium text-[#f0ece6]">Máte od nás web?</p>
+                  <p className="mt-1 font-body text-[15px] leading-[1.6] text-text-secondary">
                     ZakazIQ vám připravíme předem a projdeme spolu za 20 minut. Na vyzkoušení máte 30 dní.
                   </p>
                 </div>
@@ -712,10 +712,10 @@ export default function ZakazIQ() {
 
               <div className="flex flex-col justify-center gap-8 border-t border-[#1b3868] p-8 md:p-12 lg:border-l lg:border-t-0">
                 <div>
-                  <h3 className="font-inter text-[17px] font-medium text-[#f0ece6]">Co je v ceně</h3>
+                  <h3 className="font-body text-[17px] font-medium text-[#f0ece6]">Co je v ceně</h3>
                   <ul className="mt-5 space-y-3">
                     {ZAKAZIQ_PRICE_INCLUDES.map((item) => (
-                      <li key={item} className="flex items-start gap-3 font-inter text-[16px] text-[#f0ece6]">
+                      <li key={item} className="flex items-start gap-3 font-body text-[16px] text-[#f0ece6]">
                         <span className="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-[7px] bg-[#1b3868]">
                           <Check size={14} strokeWidth={1.75} className="text-[#b8ceef]" aria-hidden="true" />
                         </span>
@@ -736,8 +736,8 @@ export default function ZakazIQ() {
               {TRUST.map((item) => (
                 <li key={item.title} className={cn(zqCard, "p-6")}>
                   <item.icon size={22} strokeWidth={1.4} className="text-[#8aaee3]" aria-hidden="true" />
-                  <h3 className="mt-5 font-inter text-[16px] font-medium text-[#f0ece6]">{item.title}</h3>
-                  <p className="mt-2 font-inter text-[14px] leading-[1.6] text-text-secondary">{item.text}</p>
+                  <h3 className="mt-5 font-body text-[16px] font-medium text-[#f0ece6]">{item.title}</h3>
+                  <p className="mt-2 font-body text-[14px] leading-[1.6] text-text-secondary">{item.text}</p>
                 </li>
               ))}
             </ul>

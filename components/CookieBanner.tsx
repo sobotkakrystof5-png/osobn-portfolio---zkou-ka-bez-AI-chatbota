@@ -65,7 +65,7 @@ export default function CookieBanner() {
           <div className="h-[1px]" style={{ background: "rgba(201,168,76,0.25)" }} aria-hidden="true" />
 
           <div className="max-w-7xl mx-auto px-6 md:px-12 py-3.5 sm:py-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-4">
-            <p className="font-inter font-normal text-[12px] sm:text-[13px] text-text-secondary leading-[1.5] sm:leading-[1.6] max-w-xl">
+            <p className="font-body font-normal text-[12px] sm:text-[13px] text-text-secondary leading-[1.5] sm:leading-[1.6] max-w-xl">
               Tento web používá cookies pro lepší uživatelský zážitek a analýzu návštěvnosti.{" "}
               <a href="/gdpr" className="text-[#c9a84c] hover:underline underline-offset-4 transition-all">
                 Více informací
@@ -74,13 +74,13 @@ export default function CookieBanner() {
             <div className="flex items-center gap-2.5 sm:gap-3 shrink-0">
               <button
                 onClick={accept}
-                className="font-inter font-medium text-[12px] tracking-[0.08em] uppercase text-[#080808] bg-[#c9a84c] px-4 py-2 sm:px-5 sm:py-2.5 hover:bg-[#d4b968] transition-colors duration-300 focus-visible:ring-2 focus-visible:ring-[#c9a84c]/40 focus-visible:outline-none"
+                className="font-body font-medium text-[12px] tracking-[0.08em] uppercase text-[#080808] bg-[#c9a84c] px-4 py-2 sm:px-5 sm:py-2.5 hover:bg-[#d4b968] transition-colors duration-300 focus-visible:ring-2 focus-visible:ring-[#c9a84c]/40 focus-visible:outline-none"
               >
                 Přijmout
               </button>
               <button
                 onClick={reject}
-                className="font-inter font-medium text-[12px] tracking-[0.08em] uppercase text-text-secondary border border-white/[0.07] px-4 py-2 sm:px-5 sm:py-2.5 hover:border-white/20 hover:text-[#f0ece6] transition-all duration-300 focus-visible:ring-2 focus-visible:ring-white/10 focus-visible:outline-none"
+                className="font-body font-medium text-[12px] tracking-[0.08em] uppercase text-text-secondary border border-white/[0.07] px-4 py-2 sm:px-5 sm:py-2.5 hover:border-white/20 hover:text-[#f0ece6] transition-all duration-300 focus-visible:ring-2 focus-visible:ring-white/10 focus-visible:outline-none"
               >
                 Odmítnout
               </button>

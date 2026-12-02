@@ -17,7 +17,7 @@ export function ShiftList({ shifts }: { shifts: { pain: string; fix: string }[] 
 
   return (
     <div>
-      <div className="mb-4 hidden grid-cols-[1fr_56px_1.15fr] font-inter text-[13px] font-medium uppercase tracking-[0.14em] md:grid">
+      <div className="mb-4 hidden grid-cols-[1fr_56px_1.15fr] font-body text-[13px] font-medium uppercase tracking-[0.14em] md:grid">
         <p className="text-text-muted">Dnes</p>
         <span />
         <p className="text-[#e3c878]">
@@ -49,7 +49,7 @@ export function ShiftList({ shifts }: { shifts: { pain: string; fix: string }[] 
                   visible: { textDecorationColor: "rgba(228,138,125,0.75)", color: "#a39a8b" },
                 }}
                 transition={{ duration: d(0.5), delay: d(0.55 + i * 0.12) }}
-                className="font-inter text-[16px] leading-[1.55] line-through decoration-1 md:text-[17px]"
+                className="font-body text-[16px] leading-[1.55] line-through decoration-1 md:text-[17px]"
               >
                 {shift.pain}
               </motion.p>
@@ -72,7 +72,7 @@ export function ShiftList({ shifts }: { shifts: { pain: string; fix: string }[] 
               <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#c9a84c] text-[#080808]">
                 <Check size={16} strokeWidth={3} aria-hidden="true" />
               </span>
-              <p className="font-inter text-[16px] font-medium leading-[1.55] text-[#f6f2ea] md:text-[17px]">{shift.fix}</p>
+              <p className="font-body text-[16px] font-medium leading-[1.55] text-[#f6f2ea] md:text-[17px]">{shift.fix}</p>
             </motion.div>
           </motion.li>
         ))}

@@ -27,20 +27,20 @@ export default function FounderBlock() {
         </motion.div>
 
         <motion.div variants={slideRight} initial="hidden" whileInView="visible" viewport={viewport} className="md:col-span-7">
-          <p className="font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c] mb-6">Kdo za tím stojí</p>
+          <p className="font-mono font-normal text-[11px] uppercase tracking-[0.14em] text-[#c9a84c] mb-6">Kdo za tím stojí</p>
           <figure>
             <blockquote>
-              <p className="font-cormorant font-light text-[28px] md:text-[36px] leading-[1.25] text-[#f0ece6]">
+              <p className="font-display font-light text-[28px] md:text-[36px] leading-[1.25] text-[#f0ece6]">
                 „Za svou prací stojím vlastním jménem, a proto mi na jejím výsledku záleží stejně jako vám.“
               </p>
             </blockquote>
             <figcaption className="mt-8">
-              <span className="block font-inter font-medium text-[15px] text-[#f0ece6]">Kryštof</span>
-              <span className="block font-inter font-normal text-[14px] text-text-secondary">zakladatel <Vizeon /></span>
+              <span className="block font-body font-medium text-[15px] text-[#f0ece6]">Kryštof</span>
+              <span className="block font-body font-normal text-[14px] text-text-secondary">zakladatel <Vizeon /></span>
             </figcaption>
           </figure>
           <Link href="/o-mne"
-            className="mt-8 inline-flex items-center gap-2 font-inter font-medium text-[12px] tracking-[0.1em] uppercase text-[#c9a84c] hover:text-[#d4b968] transition-colors duration-300">
+            className="mt-8 inline-flex items-center gap-2 font-body font-medium text-[12px] tracking-[0.1em] uppercase text-[#c9a84c] hover:text-[#d4b968] transition-colors duration-300">
             Více o nás <ArrowRight size={14} aria-hidden="true" />
           </Link>
         </motion.div>

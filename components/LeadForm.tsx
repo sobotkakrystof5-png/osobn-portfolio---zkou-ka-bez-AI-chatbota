@@ -52,14 +52,14 @@ const NEXT_STEPS = [
 // zmizí se zavřením karty a po odeslání se maže.
 const DRAFT_KEY = "vizeon_lead_draft";
 
-const labelClass = "block font-inter font-normal text-[12px] uppercase tracking-[0.1em] text-text-secondary mb-2";
-const inputClass = "w-full bg-[#111111] border border-white/[0.07] text-[#f0ece6] font-inter font-normal text-base md:text-[14px] px-4 py-3 pr-10 outline-none focus:border-[rgba(201,168,76,0.4)] focus-visible:ring-1 focus-visible:ring-[rgba(201,168,76,0.3)] transition-colors placeholder-text-muted";
-const tileClass = "group flex items-center gap-2.5 sm:gap-3 border bg-[#111111] px-3 sm:px-4 text-left font-inter font-normal text-[14px] sm:text-[15px] transition-[border-color,background-color,color,transform] duration-200 ease-out active:scale-[0.98] focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[rgba(201,168,76,0.5)]";
+const labelClass = "block font-body font-normal text-[12px] uppercase tracking-[0.1em] text-text-secondary mb-2";
+const inputClass = "w-full bg-[#111111] border border-white/[0.07] text-[#f0ece6] font-body font-normal text-base md:text-[14px] px-4 py-3 pr-10 outline-none focus:border-[rgba(201,168,76,0.4)] focus-visible:ring-1 focus-visible:ring-[rgba(201,168,76,0.3)] transition-colors placeholder-text-muted";
+const tileClass = "group flex items-center gap-2.5 sm:gap-3 border bg-[#111111] px-3 sm:px-4 text-left font-body font-normal text-[14px] sm:text-[15px] transition-[border-color,background-color,color,transform] duration-200 ease-out active:scale-[0.98] focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[rgba(201,168,76,0.5)]";
 const tileState = (on: boolean) =>
   on
     ? "border-[rgba(201,168,76,0.6)] bg-[rgba(201,168,76,0.08)] text-[#f0ece6]"
     : "border-white/[0.08] text-text-secondary hover:border-white/[0.2] hover:text-[#f0ece6]";
-const chipClass = "inline-flex min-h-[36px] items-center gap-1.5 rounded-full border border-white/[0.1] px-3 font-inter text-[13px] text-text-secondary hover:border-white/[0.2] hover:text-[#f0ece6] transition-colors";
+const chipClass = "inline-flex min-h-[36px] items-center gap-1.5 rounded-full border border-white/[0.1] px-3 font-body text-[13px] text-text-secondary hover:border-white/[0.2] hover:text-[#f0ece6] transition-colors";
 
 function newKey(): string {
   return typeof crypto !== "undefined" && "randomUUID" in crypto
@@ -270,22 +270,22 @@ export default function LeadForm() {
       <motion.div initial={{ opacity: 0, y: reduce ? 0 : 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.3, ease: "easeOut" }}
         className="flex flex-col items-start gap-5" role="status">
         <CheckCircle size={40} className="text-[#c9a84c]" aria-hidden="true" />
-        <h3 className="font-cormorant font-light text-[34px] leading-tight text-[#f0ece6]">
+        <h3 className="font-display font-light text-[34px] leading-tight text-[#f0ece6]">
           Díky{sentName ? `, ${sentName}` : ""}. Máme to.
         </h3>
         <ol className="space-y-3">
           {NEXT_STEPS.map((s, i) => (
-            <li key={s} className="flex items-center gap-3 font-inter font-normal text-[15px] text-text-secondary">
+            <li key={s} className="flex items-center gap-3 font-body font-normal text-[15px] text-text-secondary">
               <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-[rgba(201,168,76,0.4)] text-[12px] tabular-nums text-[#c9a84c]">{i + 1}</span>
               {s}
             </li>
           ))}
         </ol>
-        <div className="flex flex-wrap items-center gap-x-3 gap-y-1 font-inter text-[14px] text-text-muted">
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-1 font-body text-[14px] text-text-muted">
           Spěchá to? <PhoneReveal iconSize={14} textSize={14} />
         </div>
         <button type="button" onClick={() => { setSentName(null); setStep(0); setInterest(null); setTimeline(null); setUrl(""); setShowNote(false); }}
-          className="font-inter font-medium text-[13px] text-[#c9a84c] underline underline-offset-4 hover:no-underline">
+          className="font-body font-medium text-[13px] text-[#c9a84c] underline underline-offset-4 hover:no-underline">
           Odeslat další poptávku
         </button>
       </motion.div>
@@ -311,7 +311,7 @@ export default function LeadForm() {
             <span key={i} className={`h-[2px] flex-1 transition-colors duration-300 ${i <= step ? "bg-[#c9a84c]" : "bg-white/[0.1]"}`} />
           ))}
         </div>
-        <span className="shrink-0 font-inter text-[12px] tabular-nums text-text-muted">Krok {step + 1} ze 3</span>
+        <span className="shrink-0 font-body text-[12px] tabular-nums text-text-muted">Krok {step + 1} ze 3</span>
       </div>
 
       {step > 0 && (
@@ -334,7 +334,7 @@ export default function LeadForm() {
           <motion.div key={`${step}-${wantsUrl}`} initial={{ opacity: 0, x: shift }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -shift }}
             transition={{ duration: 0.2, ease: "easeOut" }}>
             <StepFocus onMount={focusStep} />
-            <h3 ref={headingRef} tabIndex={-1} className="mb-5 font-cormorant font-light text-[30px] md:text-[34px] leading-tight text-[#f0ece6] outline-none">
+            <h3 ref={headingRef} tabIndex={-1} className="mb-5 font-display font-light text-[30px] md:text-[34px] leading-tight text-[#f0ece6] outline-none">
               {heading}
             </h3>
 
@@ -373,11 +373,11 @@ export default function LeadForm() {
                     aria-invalid={!!urlError} aria-describedby={urlError ? "lead-url-error" : undefined}
                     className={`${inputClass} sm:flex-1`} placeholder="vasefirma.cz" />
                   <button type="submit"
-                    className="font-inter font-medium text-[13px] tracking-[0.1em] uppercase text-[#080808] bg-[#c9a84c] px-6 py-3 hover:bg-[#d4b968] transition-colors">
+                    className="font-body font-medium text-[13px] tracking-[0.1em] uppercase text-[#080808] bg-[#c9a84c] px-6 py-3 hover:bg-[#d4b968] transition-colors">
                     Pokračovat →
                   </button>
                 </div>
-                {urlError && <p id="lead-url-error" role="alert" className="mt-1 font-inter text-[12px] text-red-400">{urlError}</p>}
+                {urlError && <p id="lead-url-error" role="alert" className="mt-1 font-body text-[12px] text-red-400">{urlError}</p>}
               </div>
             )}
 
@@ -389,7 +389,7 @@ export default function LeadForm() {
                     <input id="name" type="text" autoComplete="name" aria-invalid={!!errors.name} {...register("name", rules.name)} className={inputClass} placeholder="Jan Novák" />
                     {valid("name") && <Check size={16} className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-[#c9a84c]" aria-hidden="true" />}
                   </div>
-                  {errors.name && <p role="alert" className="mt-1 font-inter text-[12px] text-red-400">{errors.name.message}</p>}
+                  {errors.name && <p role="alert" className="mt-1 font-body text-[12px] text-red-400">{errors.name.message}</p>}
                 </div>
                 <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-4">
                   <div>
@@ -400,7 +400,7 @@ export default function LeadForm() {
                         className={inputClass} placeholder="777 123 456" />
                       {valid("phone") && <Check size={16} className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-[#c9a84c]" aria-hidden="true" />}
                     </div>
-                    {errors.phone && <p role="alert" className="mt-1 font-inter text-[12px] text-red-400">{errors.phone.message}</p>}
+                    {errors.phone && <p role="alert" className="mt-1 font-body text-[12px] text-red-400">{errors.phone.message}</p>}
                   </div>
                   <div>
                     <label htmlFor="email" className={labelClass}>E-mail</label>
@@ -408,7 +408,7 @@ export default function LeadForm() {
                       <input id="email" type="email" autoComplete="email" aria-invalid={!!errors.email} {...register("email", rules.email)} className={inputClass} placeholder="jan@firma.cz" />
                       {valid("email") && <Check size={16} className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-[#c9a84c]" aria-hidden="true" />}
                     </div>
-                    {errors.email && <p role="alert" className="mt-1 font-inter text-[12px] text-red-400">{errors.email.message}</p>}
+                    {errors.email && <p role="alert" className="mt-1 font-body text-[12px] text-red-400">{errors.email.message}</p>}
                   </div>
                 </div>
                 {showNote ? (
@@ -418,7 +418,7 @@ export default function LeadForm() {
                   </div>
                 ) : (
                   <button type="button" onClick={() => setShowNote(true)}
-                    className="inline-flex min-h-[44px] items-center gap-1.5 font-inter text-[13px] text-text-secondary hover:text-[#f0ece6] transition-colors">
+                    className="inline-flex min-h-[44px] items-center gap-1.5 font-body text-[13px] text-text-secondary hover:text-[#f0ece6] transition-colors">
                     <Plus size={14} aria-hidden="true" /> Přidat poznámku
                   </button>
                 )}
@@ -430,12 +430,12 @@ export default function LeadForm() {
                 <div>
                   <Turnstile ref={turnstile} />
                   <button type="submit" disabled={sending}
-                    className="w-full flex items-center justify-center gap-2 font-inter font-medium text-[13px] tracking-[0.1em] uppercase text-[#080808] bg-[#c9a84c] px-6 py-4 hover:bg-[#d4b968] active:scale-[0.99] transition-[background-color,transform] duration-200 disabled:opacity-50 disabled:cursor-not-allowed">
+                    className="w-full flex items-center justify-center gap-2 font-body font-medium text-[13px] tracking-[0.1em] uppercase text-[#080808] bg-[#c9a84c] px-6 py-4 hover:bg-[#d4b968] active:scale-[0.99] transition-[background-color,transform] duration-200 disabled:opacity-50 disabled:cursor-not-allowed">
                     {sending ? <><Loader2 size={15} className="animate-spin" />Odesílání…</> : `${selected?.cta ?? DEFAULT_CTA} →`}
                   </button>
                   <div className="mt-4 flex items-center gap-3">
                     <Image src="/avatar.jpg" alt="" width={44} height={44} className="h-11 w-11 shrink-0 rounded-full object-cover object-top" />
-                    <p className="font-inter font-normal text-[13px] leading-snug text-text-secondary">
+                    <p className="font-body font-normal text-[13px] leading-snug text-text-secondary">
                       <span className="text-[#f0ece6]">Ozve se vám Kryštof osobně.</span>
                       <br />
                       <span className="text-[12px] text-text-muted">

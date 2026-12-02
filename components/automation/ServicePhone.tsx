@@ -236,7 +236,7 @@ export default function ServicePhone({ demo }: { demo: PhoneDemo }) {
       {/* Plovoucí štítek. Nese budoucí čas celé scény, viz hlavička. Na
           desktopu visí nad scénou v prostoru (translateZ), na mobilu je
           z něj obyčejný chip v toku — 3D se tam vypíná celé. */}
-      <span className="absolute right-0 top-0 z-10 rounded-sm border border-accent/35 bg-[#080808]/85 px-3 py-1.5 font-inter uppercase tracking-[0.1em] text-xs text-accent shadow-[0_18px_40px_-22px_rgba(0,0,0,0.55)] md:[transform:translateZ(96px)_rotate(-1.5deg)]">
+      <span className="absolute right-0 top-0 z-10 rounded-sm border border-accent/35 bg-[#080808]/85 px-3 py-1.5 font-body uppercase tracking-[0.1em] text-xs text-accent shadow-[0_18px_40px_-22px_rgba(0,0,0,0.55)] md:[transform:translateZ(96px)_rotate(-1.5deg)]">
         {demo.badge}
       </span>
 
@@ -282,7 +282,7 @@ export default function ServicePhone({ demo }: { demo: PhoneDemo }) {
 
                 <div className="rounded-[1.5rem] border border-white/[0.08] bg-[#080808]/70 px-4 py-5">
                   <p
-                    className={`text-center font-inter text-xs uppercase tracking-wide transition-colors ${
+                    className={`text-center font-body text-xs uppercase tracking-wide transition-colors ${
                       callLive ? "text-accent" : "text-text-secondary"
                     }`}
                   >
@@ -357,7 +357,7 @@ export default function ServicePhone({ demo }: { demo: PhoneDemo }) {
               </div>
 
               <div>
-                <p className="mb-2 font-inter text-xs uppercase tracking-[0.15em] text-text-secondary">
+                <p className="mb-2 font-body text-xs uppercase tracking-[0.15em] text-text-secondary">
                   {demo.labels.picker}
                 </p>
                 {/* Zalamování, ne vodorovný scroll. Třetí hovor je ten,
@@ -402,7 +402,7 @@ export default function ServicePhone({ demo }: { demo: PhoneDemo }) {
                           >
                             {call.title}
                           </span>
-                          <span className="block font-inter uppercase tracking-[0.1em] text-xs leading-snug text-text-secondary">
+                          <span className="block font-body uppercase tracking-[0.1em] text-xs leading-snug text-text-secondary">
                             {call.note}
                           </span>
                         </span>
@@ -418,11 +418,11 @@ export default function ServicePhone({ demo }: { demo: PhoneDemo }) {
               {/* Rozpoznaný záměr = druhý krok `how`. Řádek drží výšku
                   i prázdný, aby se scéna při rozsvícení štítku nehýbala. */}
               <div className="flex min-h-[1.75rem] items-center gap-2">
-                <p className="font-inter text-xs uppercase tracking-[0.15em] text-text-secondary">
+                <p className="font-body text-xs uppercase tracking-[0.15em] text-text-secondary">
                   {demo.labels.intent}
                 </p>
                 <span
-                  className={`inline-flex items-center gap-1.5 rounded-sm border border-accent/30 bg-accent/10 px-2 py-1 font-inter uppercase tracking-[0.1em] text-xs text-accent transition-[opacity,transform] duration-300 ${
+                  className={`inline-flex items-center gap-1.5 rounded-sm border border-accent/30 bg-accent/10 px-2 py-1 font-body uppercase tracking-[0.1em] text-xs text-accent transition-[opacity,transform] duration-300 ${
                     intentShown && activeCall
                       ? "translate-y-0 opacity-100"
                       : "translate-y-1 opacity-0"
@@ -438,7 +438,7 @@ export default function ServicePhone({ demo }: { demo: PhoneDemo }) {
                   <p className="text-sm font-medium text-[#f0ece6]">
                     {demo.labels.transcript}
                   </p>
-                  <p className="font-inter uppercase tracking-[0.1em] text-xs text-text-secondary">
+                  <p className="font-body uppercase tracking-[0.1em] text-xs text-text-secondary">
                     {demo.actor}
                   </p>
                 </div>
@@ -462,7 +462,7 @@ export default function ServicePhone({ demo }: { demo: PhoneDemo }) {
                                 : "self-end rounded-br-sm border-white/[0.12] bg-[#161616]/80"
                             }`}
                           >
-                            <span className="mb-0.5 block font-inter text-xs uppercase tracking-[0.12em] text-text-secondary">
+                            <span className="mb-0.5 block font-body text-xs uppercase tracking-[0.12em] text-text-secondary">
                               {isAgent ? demo.actor : "Volající"}
                             </span>
                             {current ? typed : line.text}
@@ -483,7 +483,7 @@ export default function ServicePhone({ demo }: { demo: PhoneDemo }) {
                       {activeCall.handoff ? (
                         <span
                           role="status"
-                          className={`inline-flex items-center gap-1.5 self-start rounded-sm border border-white/[0.12] bg-[#161616]/70 px-2 py-1 font-inter uppercase tracking-[0.1em] text-xs text-text-secondary transition-[opacity,transform] duration-300 ${
+                          className={`inline-flex items-center gap-1.5 self-start rounded-sm border border-white/[0.12] bg-[#161616]/70 px-2 py-1 font-body uppercase tracking-[0.1em] text-xs text-text-secondary transition-[opacity,transform] duration-300 ${
                             resultShown
                               ? "translate-y-0 opacity-100"
                               : "translate-y-1 opacity-0"
@@ -515,7 +515,7 @@ export default function ServicePhone({ demo }: { demo: PhoneDemo }) {
                     : "border-white/[0.08] bg-[#0e0e0e]/85"
                 }`}
               >
-                <p className="font-inter text-xs uppercase tracking-[0.15em] text-text-secondary">
+                <p className="font-body text-xs uppercase tracking-[0.15em] text-text-secondary">
                   {demo.labels.result}
                 </p>
 
@@ -537,7 +537,7 @@ export default function ServicePhone({ demo }: { demo: PhoneDemo }) {
                     {activeCall?.result.tags.map((tag) => (
                       <span
                         key={tag}
-                        className="rounded-sm border border-white/[0.08] bg-[#080808]/60 px-2 py-0.5 font-inter uppercase tracking-[0.1em] text-xs text-text-secondary"
+                        className="rounded-sm border border-white/[0.08] bg-[#080808]/60 px-2 py-0.5 font-body uppercase tracking-[0.1em] text-xs text-text-secondary"
                       >
                         {tag}
                       </span>

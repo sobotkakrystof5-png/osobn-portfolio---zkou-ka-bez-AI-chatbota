@@ -51,7 +51,7 @@ const components = {
   ),
   table: (p: ComponentProps<"table">) => (
     <div className="-mx-4 overflow-x-auto px-4">
-      <table className="w-full min-w-[520px] border-collapse font-inter text-[14px] md:text-[15px]" {...p} />
+      <table className="w-full min-w-[520px] border-collapse font-body text-[14px] md:text-[15px]" {...p} />
     </div>
   ),
   th: (p: ComponentProps<"th">) => (

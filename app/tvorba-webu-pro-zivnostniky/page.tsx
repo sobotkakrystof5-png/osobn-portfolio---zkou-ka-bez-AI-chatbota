@@ -200,13 +200,13 @@ export default function TvorbaWebuProZivnostnikyPage() {
             <span className="font-cormorant font-light text-[22px] tracking-widest text-[#f0ece6] group-hover:text-[#c9a84c] transition-colors duration-300">
               VIZEON
             </span>
-            <span className="font-inter font-normal text-[9px] uppercase tracking-[0.25em] text-text-muted">
+            <span className="font-body font-normal text-[9px] uppercase tracking-[0.25em] text-text-muted">
               Vize. Vývoj. Výsledky.
             </span>
           </Link>
           <Link
             href="/"
-            className="font-inter font-normal text-[12px] tracking-[0.08em] uppercase text-text-secondary hover:text-[#f0ece6] transition-colors duration-300"
+            className="font-body font-normal text-[12px] tracking-[0.08em] uppercase text-text-secondary hover:text-[#f0ece6] transition-colors duration-300"
           >
             ← Zpět na web
           </Link>
@@ -214,13 +214,13 @@ export default function TvorbaWebuProZivnostnikyPage() {
       </header>
 
       <main className="max-w-4xl mx-auto px-6 md:px-12 py-16 md:py-24">
-        <p className="font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c] mb-4">
+        <p className="font-mono font-normal text-[11px] uppercase tracking-[0.14em] text-[#c9a84c] mb-4">
           Web na míru pro živnostníky
         </p>
-        <h1 className="font-cormorant font-light text-[36px] md:text-[56px] leading-[1.1] text-[#f0ece6] mb-6 max-w-2xl">
+        <h1 className="font-display font-light text-[36px] md:text-[56px] leading-[1.1] text-[#f0ece6] mb-6 max-w-2xl">
           Tvorba webu pro živnostníky, který vám přivádí zákazníky
         </h1>
-        <p className="font-inter font-normal text-[16px] md:text-[18px] leading-[1.85] text-text-secondary max-w-2xl mb-16">
+        <p className="font-body font-normal text-[16px] md:text-[18px] leading-[1.85] text-text-secondary max-w-2xl mb-16">
           Řada živnostníků v Česku podniká bez webu, nebo s webem, který si před lety poskládali
           ve stavebnici a od té doby se ho nikdo nedotkl. Zákazník mezitím hledá řemeslníka,
           kadeřnici nebo účetní na mobilu, porovná tři nabídky za minutu a vybere tu, která
@@ -228,10 +228,10 @@ export default function TvorbaWebuProZivnostnikyPage() {
           Dělám ho rychle a srozumitelně, bez šablon, které vypadají jako stovky jiných stránek.
         </p>
 
-        <div className="space-y-14 font-inter font-normal text-[15px] text-text-secondary leading-[1.85]">
+        <div className="space-y-14 font-body font-normal text-[15px] text-text-secondary leading-[1.85]">
           {/* Šablona vs. na míru */}
           <section aria-labelledby="sablona">
-            <h2 id="sablona" className="font-cormorant font-light text-[26px] md:text-[36px] text-[#f0ece6] mb-4">
+            <h2 id="sablona" className="font-display font-light text-[26px] md:text-[36px] text-[#f0ece6] mb-4">
               Proč šablona nestačí a co znamená web na míru
             </h2>
             <p>
@@ -252,7 +252,7 @@ export default function TvorbaWebuProZivnostnikyPage() {
 
           {/* Proces */}
           <section aria-labelledby="proces">
-            <h2 id="proces" className="font-cormorant font-light text-[26px] md:text-[36px] text-[#f0ece6] mb-4">
+            <h2 id="proces" className="font-display font-light text-[26px] md:text-[36px] text-[#f0ece6] mb-4">
               Jak probíhá tvorba webu pro živnostníky
             </h2>
             <p className="mb-5">
@@ -274,13 +274,13 @@ export default function TvorbaWebuProZivnostnikyPage() {
 
           {/* Obory */}
           <section aria-labelledby="obory">
-            <h2 id="obory" className="font-cormorant font-light text-[26px] md:text-[36px] text-[#f0ece6] mb-6">
+            <h2 id="obory" className="font-display font-light text-[26px] md:text-[36px] text-[#f0ece6] mb-6">
               Web na míru podle vašeho oboru
             </h2>
             <div className="space-y-6">
               {obory.map((o) => (
                 <div key={o.title} className="border-l border-white/[0.06] pl-5">
-                  <h3 className="font-inter font-medium text-[14px] text-[#f0ece6] mb-1.5 tracking-[0.01em]">
+                  <h3 className="font-body font-medium text-[14px] text-[#f0ece6] mb-1.5 tracking-[0.01em]">
                     {o.title}
                   </h3>
                   <p>{o.text}</p>
@@ -291,7 +291,7 @@ export default function TvorbaWebuProZivnostnikyPage() {
 
           {/* Kompletní přehled všech 19 oborových stránek jedním kliknutím */}
           <section aria-labelledby="vsechny-obory">
-            <h2 id="vsechny-obory" className="font-cormorant font-light text-[26px] md:text-[36px] text-[#f0ece6] mb-3">
+            <h2 id="vsechny-obory" className="font-display font-light text-[26px] md:text-[36px] text-[#f0ece6] mb-3">
               Všechny obory, které řeším
             </h2>
             <p className="mb-8">
@@ -301,7 +301,7 @@ export default function TvorbaWebuProZivnostnikyPage() {
             <div className="space-y-8">
               {oboryGroups.map((group) => (
                 <div key={group.label}>
-                  <h3 className="font-inter font-medium text-[12px] uppercase tracking-[0.15em] text-[#5a5148] mb-3">
+                  <h3 className="font-body font-medium text-[12px] uppercase tracking-[0.15em] text-[#5a5148] mb-3">
                     {group.label}
                   </h3>
                   <div className="flex flex-wrap gap-x-6 gap-y-2">
@@ -312,7 +312,7 @@ export default function TvorbaWebuProZivnostnikyPage() {
                         <Link
                           key={slug}
                           href={`/${slug}`}
-                          className="font-inter font-normal text-[14px] text-text-secondary hover:text-[#c9a84c] transition-colors duration-300"
+                          className="font-body font-normal text-[14px] text-text-secondary hover:text-[#c9a84c] transition-colors duration-300"
                         >
                           {industry.name} →
                         </Link>
@@ -326,7 +326,7 @@ export default function TvorbaWebuProZivnostnikyPage() {
 
           {/* Ceník */}
           <section aria-labelledby="cena">
-            <h2 id="cena" className="font-cormorant font-light text-[26px] md:text-[36px] text-[#f0ece6] mb-4">
+            <h2 id="cena" className="font-display font-light text-[26px] md:text-[36px] text-[#f0ece6] mb-4">
               Kolik stojí web pro živnostníka
             </h2>
             <p>
@@ -342,13 +342,13 @@ export default function TvorbaWebuProZivnostnikyPage() {
 
           {/* FAQ */}
           <section aria-labelledby="faq-zivnostnici">
-            <h2 id="faq-zivnostnici" className="font-cormorant font-light text-[26px] md:text-[36px] text-[#f0ece6] mb-6">
+            <h2 id="faq-zivnostnici" className="font-display font-light text-[26px] md:text-[36px] text-[#f0ece6] mb-6">
               Časté otázky o tvorbě webu pro živnostníky
             </h2>
             <div className="space-y-6">
               {faqs.map((f) => (
                 <div key={f.q}>
-                  <h3 className="font-inter font-medium text-[14px] text-[#f0ece6] mb-1.5">{f.q}</h3>
+                  <h3 className="font-body font-medium text-[14px] text-[#f0ece6] mb-1.5">{f.q}</h3>
                   <p>{f.a}</p>
                 </div>
               ))}
@@ -366,7 +366,7 @@ export default function TvorbaWebuProZivnostnikyPage() {
         <div className="mt-14">
           <Link
             href="/"
-            className="font-inter font-normal text-[12px] tracking-[0.08em] uppercase text-text-secondary hover:text-[#f0ece6] transition-colors duration-300"
+            className="font-body font-normal text-[12px] tracking-[0.08em] uppercase text-text-secondary hover:text-[#f0ece6] transition-colors duration-300"
           >
             ← Zpět na hlavní stránku
           </Link>
@@ -376,20 +376,20 @@ export default function TvorbaWebuProZivnostnikyPage() {
       {/* Minimal footer */}
       <footer className="border-t border-white/[0.05]">
         <div className="max-w-4xl mx-auto px-6 md:px-12 py-8 flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p className="font-inter font-normal text-[12px] text-text-muted">
+          <p className="font-body font-normal text-[12px] text-text-muted">
             © 2026 <Vizeon />. Všechna práva vyhrazena.
           </p>
           <div className="flex items-center gap-4">
             <Link
               href="/gdpr"
-              className="font-inter font-normal text-[12px] text-text-muted hover:text-text-secondary transition-colors duration-300"
+              className="font-body font-normal text-[12px] text-text-muted hover:text-text-secondary transition-colors duration-300"
             >
               Ochrana osobních údajů
             </Link>
-            <span className="font-inter font-normal text-[12px] text-text-muted" aria-hidden="true">·</span>
+            <span className="font-body font-normal text-[12px] text-text-muted" aria-hidden="true">·</span>
             <Link
               href="/podminky"
-              className="font-inter font-normal text-[12px] text-text-muted hover:text-text-secondary transition-colors duration-300"
+              className="font-body font-normal text-[12px] text-text-muted hover:text-text-secondary transition-colors duration-300"
             >
               Obchodní podmínky
             </Link>

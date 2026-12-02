@@ -6,7 +6,8 @@ import AltenoLogo from "@/components/brand/AltenoLogo";
 // Kreslí se stejnou výtvarnou řečí jako hero na webu (components/Hero.tsx):
 // pozadí #080808, mřížka 64 px ve zlaté, dva glow orby (zlatý vlevo,
 // teplý hnědý vpravo), velký středový glow a tenká zlatá linka u spodní hrany.
-// Nadpis je Cormorant light krémový, podtitulek Inter v text-secondary.
+// Nadpis je Archivo Expanded light krémový, podtitulek Archivo v text-secondary,
+// logo VIZEON zůstává v Cormorantu.
 //
 // Fonty: satori (motor next/og) neumí woff2 ani `next/font`, potřebuje syrová
 // data TTF. Statické řezy z Google Fonts leží v `lib/fonts/` a čtou se z disku
@@ -22,8 +23,8 @@ const ACCENT = "#c9a84c";
 const TEXT_PRIMARY = "#f0ece6";
 const TEXT_SECONDARY = "#8a8070";
 
-/** Výška verzálek v em. Inter podle BrandName.tsx, Cormorant podle VizeonLogo.tsx. */
-const CAP_INTER = 0.727;
+/** Výška verzálek v em. Archivo podle BrandName.tsx, Cormorant podle VizeonLogo.tsx. */
+const CAP_INTER = 0.686;
 const CAP_CORMORANT = 0.625;
 /** Podíl výšky viewBoxu ALTENO loga, který zabírají verzálky (AltenoLogo.tsx). */
 const ALTENO_CAP_RATIO = 104.54 / 126;
@@ -37,10 +38,12 @@ export function loadFonts(): Promise<FontData[]> {
   // Jedno čtení na proces, ne na každý obrázek — při buildu se generuje 45+ OG.
   fontsPromise ??= Promise.all([
     readFile(new URL("./fonts/CormorantGaramond-Light.ttf", import.meta.url)),
-    readFile(new URL("./fonts/Inter-Regular.ttf", import.meta.url)),
-  ]).then(([cormorant, inter]): FontData[] => [
+    readFile(new URL("./fonts/Archivo-Regular.ttf", import.meta.url)),
+    readFile(new URL("./fonts/Archivo-ExpandedLight.ttf", import.meta.url)),
+  ]).then(([cormorant, archivo, archivoExpanded]): FontData[] => [
     { name: "Cormorant Garamond", data: cormorant, weight: 300, style: "normal" },
-    { name: "Inter", data: inter, weight: 400, style: "normal" },
+    { name: "Archivo", data: archivo, weight: 400, style: "normal" },
+    { name: "Archivo Expanded", data: archivoExpanded, weight: 300, style: "normal" },
   ]);
   return fontsPromise;
 }
@@ -184,7 +187,7 @@ function Subtitle({ text }: { text: string }) {
         justifyContent: "center",
         flexWrap: "wrap",
         maxWidth: 1000,
-        fontFamily: "Inter",
+        fontFamily: "Archivo",
         fontWeight: 400,
         fontSize,
         letterSpacing,
@@ -219,7 +222,7 @@ export async function buildOgImage(title: string, subtitle: string) {
   const fonts = await loadFonts();
 
   // Delší nadpis se sází menším stupněm, ať se vejde na dva řádky.
-  const titleSize = title.length <= 22 ? 78 : title.length <= 40 ? 66 : 58;
+  const titleSize = title.length <= 22 ? 64 : title.length <= 40 ? 54 : 46;
 
   return new ImageResponse(
     (
@@ -232,7 +235,7 @@ export async function buildOgImage(title: string, subtitle: string) {
           alignItems: "center",
           justifyContent: "center",
           backgroundColor: BG,
-          fontFamily: "Inter",
+          fontFamily: "Archivo",
           padding: "70px 90px",
         }}
       >
@@ -323,13 +326,14 @@ export async function buildOgImage(title: string, subtitle: string) {
           style={{
             display: "flex",
             marginTop: 40,
-            fontFamily: "Cormorant Garamond",
+            fontFamily: "Archivo Expanded",
             fontWeight: 300,
             fontSize: titleSize,
-            lineHeight: 1.14,
+            lineHeight: 1.16,
+            letterSpacing: -titleSize * 0.015,
             color: TEXT_PRIMARY,
             textAlign: "center",
-            maxWidth: 850,
+            maxWidth: 940,
           }}
         >
           {title}

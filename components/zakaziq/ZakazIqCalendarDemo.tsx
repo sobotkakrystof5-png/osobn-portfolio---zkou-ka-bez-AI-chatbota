@@ -57,7 +57,7 @@ export function ZakazIqCalendarDemo({ className }: { className?: string }) {
   const confirmed = step === 2;
 
   return (
-    <div ref={ref} className={cn(zq.frame, "overflow-hidden font-inter shadow-[0_40px_100px_-30px_rgba(0,0,0,0.9)]", className)}>
+    <div ref={ref} className={cn(zq.frame, "overflow-hidden font-body shadow-[0_40px_100px_-30px_rgba(0,0,0,0.9)]", className)}>
       {/* Hlavička okna */}
       <div className={cn("flex items-center gap-3 border-b px-4 py-3 sm:px-5", zq.line)}>
         <ZakazIqMark size="sm" />

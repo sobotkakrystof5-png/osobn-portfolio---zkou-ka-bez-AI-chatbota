@@ -24,7 +24,7 @@ export default function Contact({ headingLevel = "h1" }: { headingLevel?: "h1" |
 
       <div className="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
         <Heading variants={fadeUp} initial="hidden" whileInView="visible" viewport={viewport}
-          className="font-cormorant font-light text-[52px] md:text-[88px] leading-[1.0] text-[#f0ece6] mb-16">
+          className="font-display font-light text-[52px] md:text-[88px] leading-[1.0] text-[#f0ece6] mb-16">
           Pojďme <span className="italic">na to</span>.
         </Heading>
         <motion.div variants={stagger} initial="hidden" whileInView="visible" viewport={viewport}
@@ -41,15 +41,15 @@ export default function Contact({ headingLevel = "h1" }: { headingLevel?: "h1" |
               <div className="hidden md:block w-full h-[1px] mb-2" style={{ background: "rgba(201,168,76,0.2)" }} />
               <a href="mailto:info@vizeon.cz" className="flex items-center gap-3 group" aria-label="Email">
                 <Mail size={15} className="text-[#c9a84c] shrink-0" />
-                <span className="font-inter font-normal text-[14px] text-text-secondary group-hover:text-[#f0ece6] transition-colors duration-300 break-all">info@vizeon.cz</span>
+                <span className="font-body font-normal text-[14px] text-text-secondary group-hover:text-[#f0ece6] transition-colors duration-300 break-all">info@vizeon.cz</span>
               </a>
               <PhoneReveal iconSize={15} textSize={14} />
               <a href="https://www.instagram.com/vizeon_official/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 group" aria-label="Instagram">
                 <InstagramIcon size={15} className="text-[#c9a84c] shrink-0" />
-                <span className="font-inter font-normal text-[14px] text-text-secondary group-hover:text-[#f0ece6] transition-colors duration-300">Instagram</span>
+                <span className="font-body font-normal text-[14px] text-text-secondary group-hover:text-[#f0ece6] transition-colors duration-300">Instagram</span>
               </a>
               <div className="pt-4">
-                <p className="font-cormorant font-light text-[30px] leading-[1.25]">
+                <p className="font-display font-light text-[30px] leading-[1.25]">
                   <span className="italic">Odpovídáme do hodiny.</span>
                   <br />
                   <span className="text-text-secondary">Hovor navrhneme ve dvou termínech.</span>

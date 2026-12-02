@@ -37,10 +37,10 @@ export function EshopStickyCTA({ price, endId = "eshop-zaver" }: { price: string
           transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
           className="fixed inset-x-0 bottom-0 z-40 flex items-center justify-between gap-4 border-t border-[#c9a84c]/25 bg-[#0b0906]/95 px-5 pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 md:hidden"
         >
-          <span className="font-cormorant text-[26px] leading-none lining-nums text-[#f0ece6]">
+          <span className="font-display text-[26px] leading-none lining-nums text-[#f0ece6]">
             <PriceLabel price={price} />
           </span>
-          <CTAButton className="bg-[#c9a84c] px-5 py-3 font-inter font-medium text-[12px] uppercase tracking-[0.1em] text-[#080808]">
+          <CTAButton className="bg-[#c9a84c] px-5 py-3 font-body font-medium text-[12px] uppercase tracking-[0.1em] text-[#080808]">
             Chci cenu e-shopu
           </CTAButton>
         </motion.div>

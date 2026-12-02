@@ -28,15 +28,15 @@ export function PricingHighlight() {
           >
             <div>
               {tier.badge && (
-                <span className="font-inter font-medium text-[9px] uppercase tracking-[0.12em] text-[#c9a84c]">
+                <span className="font-body font-medium text-[9px] uppercase tracking-[0.12em] text-[#c9a84c]">
                   {tier.badge}
                 </span>
               )}
-              <p className="mt-1.5 font-inter font-medium text-[13px] leading-tight text-[#f0ece6]">
+              <p className="mt-1.5 font-body font-medium text-[13px] leading-tight text-[#f0ece6]">
                 {tier.name}
               </p>
             </div>
-            <p className="mt-3 font-cormorant font-light text-[22px] text-[#c9a84c]">
+            <p className="mt-3 font-display font-light text-[22px] text-[#c9a84c]">
               <PriceLabel price={tier.price} />
             </p>
           </div>
@@ -45,7 +45,7 @@ export function PricingHighlight() {
 
       <Link
         href="/cena-tvorby-webu"
-        className="group mt-4 inline-flex items-center gap-1.5 font-inter font-medium text-[12px] uppercase tracking-[0.08em] text-text-secondary transition-colors duration-300 hover:text-[#c9a84c]"
+        className="group mt-4 inline-flex items-center gap-1.5 font-body font-medium text-[12px] uppercase tracking-[0.08em] text-text-secondary transition-colors duration-300 hover:text-[#c9a84c]"
       >
         Zobrazit celý ceník <ArrowUpRight size={13} aria-hidden="true" />
       </Link>

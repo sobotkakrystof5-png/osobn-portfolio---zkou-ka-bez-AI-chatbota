@@ -92,7 +92,7 @@ export default function HomeFAQ() {
             initial="hidden"
             whileInView="visible"
             viewport={viewport}
-            className="font-cormorant font-light text-[40px] leading-[1.04] text-[#f0ece6] md:text-[60px]"
+            className="font-display font-light text-[40px] leading-[1.04] text-[#f0ece6] md:text-[60px]"
           >
             Ptáte se. <span className="italic">Odpovídáme.</span>
           </motion.h2>
@@ -151,13 +151,13 @@ export default function HomeFAQ() {
                   <span className="relative min-w-0 lg:flex-1">
                     <span
                       className={cn(
-                        "block font-inter font-medium text-[13px] transition-colors duration-300 md:text-[15px]",
+                        "block font-body font-medium text-[13px] transition-colors duration-300 md:text-[15px]",
                         isActive ? "text-[#f0ece6]" : "text-text-secondary group-hover:text-[#f0ece6]",
                       )}
                     >
                       {group.label}
                     </span>
-                    <span className="mt-0.5 hidden font-inter text-[12px] text-text-muted lg:block">{questionCount(group.items.length)}</span>
+                    <span className="mt-0.5 hidden font-body text-[12px] text-text-muted lg:block">{questionCount(group.items.length)}</span>
                   </span>
                   <ArrowRight
                     size={16}
@@ -215,12 +215,12 @@ export default function HomeFAQ() {
                             onClick={() => setOpenIndex(isOpen ? null : i)}
                             className="group flex min-h-[44px] w-full items-center gap-4 px-5 py-5 text-left focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-inset focus-visible:ring-[#c9a84c] md:gap-6 md:px-7"
                           >
-                            <span aria-hidden="true" className="w-6 shrink-0 font-inter text-[12px] tabular-nums tracking-[0.08em] text-[#c9a84c]/70">
+                            <span aria-hidden="true" className="w-6 shrink-0 font-body text-[12px] tabular-nums tracking-[0.08em] text-[#c9a84c]/70">
                               {String(i + 1).padStart(2, "0")}
                             </span>
                             <span
                               className={cn(
-                                "flex-1 font-inter font-medium text-[15px] transition-colors duration-300 md:text-[16px]",
+                                "flex-1 font-body font-medium text-[15px] transition-colors duration-300 md:text-[16px]",
                                 isOpen ? "text-[#f0ece6]" : "text-[#f0ece6]/85 group-hover:text-[#f0ece6]",
                               )}
                             >
@@ -254,17 +254,17 @@ export default function HomeFAQ() {
                 </motion.ul>
 
                 <div className="mt-6 flex flex-col gap-4 border border-white/[0.06] px-5 py-5 sm:flex-row sm:items-center sm:justify-between md:px-7">
-                  <p className="font-inter text-[15px] text-text-secondary">
+                  <p className="font-body text-[15px] text-text-secondary">
                     Nenašli jste odpověď? <span className="text-[#f0ece6]">Zeptejte se nás.</span>
                   </p>
                   <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
                     <Link
                       href={group.href}
-                      className="font-inter font-medium text-[12px] uppercase tracking-[0.1em] text-text-secondary transition-colors duration-300 hover:text-[#f0ece6]"
+                      className="font-body font-medium text-[12px] uppercase tracking-[0.1em] text-text-secondary transition-colors duration-300 hover:text-[#f0ece6]"
                     >
                       {META[group.id].more} →
                     </Link>
-                    <CTAButton className="bg-[#c9a84c] px-6 py-3 font-inter font-medium text-[12px] uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968]">
+                    <CTAButton className="bg-[#c9a84c] px-6 py-3 font-body font-medium text-[12px] uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968]">
                       Prověřit můj web zdarma →
                     </CTAButton>
                   </div>

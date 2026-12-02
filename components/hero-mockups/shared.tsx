@@ -30,7 +30,7 @@ export const HERO_LEAD =
 // váhu ve velkém stupni, zbytek věty je druhý stupeň pod ním.
 export function SplitHeadline({ size }: { size: "half" | "wide" }) {
   return (
-    <h1 className="font-cormorant font-light text-[#f0ece6]">
+    <h1 className="font-display font-light text-[#f0ece6]">
       <motion.span
         {...rise(0.05)}
         className={cn(
@@ -51,13 +51,13 @@ export function SplitHeadline({ size }: { size: "half" | "wide" }) {
 export function HeroCtas({ className, secondary = true }: { className?: string; secondary?: boolean }) {
   return (
     <div className={cn("flex flex-col gap-3 sm:flex-row", className)}>
-      <CTAButton className="flex justify-center whitespace-nowrap bg-[#c9a84c] px-5 sm:px-8 py-4 font-inter font-medium text-[13px] uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968]">
+      <CTAButton className="flex justify-center whitespace-nowrap bg-[#c9a84c] px-5 sm:px-8 py-4 font-body font-medium text-[13px] uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968]">
         Nezávazná konzultace zdarma →
       </CTAButton>
       {secondary && (
       <Link
         href="/ukazky-webu"
-        className="flex justify-center whitespace-nowrap border border-white/10 px-8 py-4 font-inter font-medium text-[13px] uppercase tracking-[0.1em] text-[#f0ece6] transition-all duration-300 hover:border-white/20 hover:bg-white/5"
+        className="flex justify-center whitespace-nowrap border border-white/10 px-8 py-4 font-body font-medium text-[13px] uppercase tracking-[0.1em] text-[#f0ece6] transition-all duration-300 hover:border-white/20 hover:bg-white/5"
       >
         Ukázky webů
       </Link>
@@ -71,7 +71,7 @@ export function LockupLine({ className }: { className?: string }) {
   return (
     <div className={cn("flex flex-wrap items-center gap-x-4 gap-y-2", className)}>
       <BrandLockup size="sm" />
-      <p className="font-inter text-[13px] text-text-secondary">
+      <p className="font-body text-[13px] text-text-secondary">
         Weby a automatizace pod jednou střechou ·{" "}
         <Link href="/automatizace" className="whitespace-nowrap text-[#c9a84c] hover:underline">
           Automatizace →
@@ -116,7 +116,7 @@ export function BrowserChrome({ domain }: { domain?: string }) {
         <span className="h-2 w-2 rounded-full bg-white/[0.14]" />
       </span>
       {domain && (
-        <span className="min-w-0 flex-1 truncate bg-white/[0.04] px-3 py-1 text-center font-inter text-[12px] text-text-muted">
+        <span className="min-w-0 flex-1 truncate bg-white/[0.04] px-3 py-1 text-center font-body text-[12px] text-text-muted">
           {domain}
         </span>
       )}

@@ -195,7 +195,7 @@ export default function ServiceChat({ demo }: { demo: ChatDemo }) {
       {/* Plovoucí štítek. Na desktopu visí nad scénou v prostoru
           (translateZ), na mobilu je z něj obyčejný chip v toku — 3D se
           tam vypíná celé, viz níž. */}
-      <span className="absolute right-0 top-0 z-10 rounded-sm border border-accent/35 bg-[#080808]/85 px-3 py-1.5 font-inter uppercase tracking-[0.1em] text-xs text-accent shadow-[0_18px_40px_-22px_rgba(0,0,0,0.55)] md:[transform:translateZ(96px)_rotate(-1.5deg)]">
+      <span className="absolute right-0 top-0 z-10 rounded-sm border border-accent/35 bg-[#080808]/85 px-3 py-1.5 font-body uppercase tracking-[0.1em] text-xs text-accent shadow-[0_18px_40px_-22px_rgba(0,0,0,0.55)] md:[transform:translateZ(96px)_rotate(-1.5deg)]">
         {demo.badge}
       </span>
 
@@ -241,7 +241,7 @@ export default function ServiceChat({ demo }: { demo: ChatDemo }) {
                       {demo.actor}
                     </p>
                     <p
-                      className={`font-inter text-xs uppercase tracking-wide ${
+                      className={`font-body text-xs uppercase tracking-wide ${
                         isSearching || isAnswering
                           ? "text-accent"
                           : "text-text-secondary"
@@ -313,7 +313,7 @@ export default function ServiceChat({ demo }: { demo: ChatDemo }) {
                         }`}
                       >
                         {activeSource ? (
-                          <span className="inline-flex items-center gap-1.5 rounded-sm border border-accent/30 bg-accent/10 px-2 py-1 font-inter uppercase tracking-[0.1em] text-xs text-accent">
+                          <span className="inline-flex items-center gap-1.5 rounded-sm border border-accent/30 bg-accent/10 px-2 py-1 font-body uppercase tracking-[0.1em] text-xs text-accent">
                             <DEMO_ICONS.document
                               aria-hidden
                               className="h-3 w-3 shrink-0"
@@ -322,7 +322,7 @@ export default function ServiceChat({ demo }: { demo: ChatDemo }) {
                           </span>
                         ) : null}
                         {activeTurn.handoff ? (
-                          <span className="inline-flex items-center gap-1.5 rounded-sm border border-white/[0.12] bg-[#161616]/70 px-2 py-1 font-inter uppercase tracking-[0.1em] text-xs text-text-secondary">
+                          <span className="inline-flex items-center gap-1.5 rounded-sm border border-white/[0.12] bg-[#161616]/70 px-2 py-1 font-body uppercase tracking-[0.1em] text-xs text-text-secondary">
                             <PersonIcon
                               aria-hidden
                               className="h-3 w-3 shrink-0 text-accent"
@@ -340,7 +340,7 @@ export default function ServiceChat({ demo }: { demo: ChatDemo }) {
                 </div>
 
                 <div className="border-t border-white/[0.08] pt-3">
-                  <p className="mb-2 font-inter text-xs uppercase tracking-[0.15em] text-text-secondary">
+                  <p className="mb-2 font-body text-xs uppercase tracking-[0.15em] text-text-secondary">
                     {demo.labels.picker}
                   </p>
                   {/* Zalamování, ne vodorovný scroll. Třetí dotaz je ten,
@@ -397,11 +397,11 @@ export default function ServiceChat({ demo }: { demo: ChatDemo }) {
               className="flex min-w-0 flex-col md:[transform:translateZ(14px)]"
             >
               <div className="mb-2.5 flex items-baseline justify-between gap-2">
-                <p className="font-inter text-xs uppercase tracking-[0.15em] text-text-secondary">
+                <p className="font-body text-xs uppercase tracking-[0.15em] text-text-secondary">
                   {demo.labels.base}
                 </p>
                 <p
-                  className={`font-inter uppercase tracking-[0.1em] text-xs transition-colors ${
+                  className={`font-body uppercase tracking-[0.1em] text-xs transition-colors ${
                     missed
                       ? "text-text-secondary"
                       : isSearching
@@ -440,7 +440,7 @@ export default function ServiceChat({ demo }: { demo: ChatDemo }) {
                         <span className="min-w-0 flex-1 truncate text-sm font-medium text-[#f0ece6]">
                           {source.title}
                         </span>
-                        <span className="shrink-0 font-inter uppercase tracking-[0.1em] text-xs text-text-secondary">
+                        <span className="shrink-0 font-body uppercase tracking-[0.1em] text-xs text-text-secondary">
                           {source.note}
                         </span>
                       </div>
