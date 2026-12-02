@@ -85,8 +85,8 @@ export default function Hero() {
 
   // Hlavní části (Weby a e-shopy / a řešení na míru) světle, vedlejší věty
   // „které…“ tlumeně kurzívou. Nedělitelné mezery: spojka „a“ nesmí viset na konci
-  // řádku a „čas.“ nesmí zůstat na řádku sám.
-  const words = ["Weby", "a\u00a0e-shopy,", "které", "přivádějí", "více", "zákazníků,", "a\u00a0řešení", "na", "míru,", "které", "vaší", "firmě", "šetří\u00a0čas."];
+  // řádku a „čas a peníze.“ drží pohromadě.
+  const words = ["Weby", "a\u00a0e-shopy,", "které", "přivádějí", "více", "zákazníků,", "a\u00a0řešení", "na", "míru,", "které", "vaší", "firmě", "šetří", "čas\u00a0a\u00a0peníze."];
   const muted = (i: number) => (i >= 2 && i <= 5) || i >= 9;
 
   return (
@@ -107,7 +107,7 @@ export default function Hero() {
             (LCP 5–7 s). Proto i kratší zpoždění než dřív (podtitulek míval 0,8 s). */}
         <h1
           className="font-display font-light leading-[1.12] text-[34px] sm:text-[44px] md:text-[54px] lg:text-[64px] text-[#f0ece6] mb-5 md:mb-6"
-          aria-label="Weby a e-shopy, které přivádějí více zákazníků, a řešení na míru, které vaší firmě šetří čas.">
+          aria-label="Weby a e-shopy, které přivádějí více zákazníků, a řešení na míru, které vaší firmě šetří čas a peníze.">
           {words.map((word, i) => (
             <Fragment key={i}>
               <span style={heroIn(i * 50, 45)}
