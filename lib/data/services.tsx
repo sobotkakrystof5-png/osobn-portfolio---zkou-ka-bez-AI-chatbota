@@ -107,7 +107,14 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
       </>
     ),
     pricing: ["Řešení na míru"],
-    links: [{ label: "Rezervační systémy", href: "/sluzby/systemy-na-miru" }],
+    links: [
+      { label: "CRM na míru", href: "/reseni-na-miru/crm-na-miru" },
+      { label: "Aplikace na míru", href: "/reseni-na-miru/aplikace-na-miru" },
+      { label: "Dashboardy", href: "/reseni-na-miru/dashboardy-a-reporty" },
+      { label: "Rezervační systémy", href: "/reseni-na-miru/rezervacni-system-na-miru" },
+      { label: "Automatizace procesů", href: "/reseni-na-miru/automatizace-procesu" },
+      { label: "Propojení systémů", href: "/reseni-na-miru/propojeni-systemu" },
+    ],
     href: "/reseni-na-miru",
   },
   {
@@ -183,7 +190,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
     ),
     pricing: ["Systémy na míru"],
     links: [{ label: "Rezervační systém ZakazIQ", href: "/zakaziq/rezervacni-system" }],
-    href: "/sluzby/systemy-na-miru",
+    href: "/reseni-na-miru/rezervacni-system-na-miru",
   },
   {
     id: "grafika",

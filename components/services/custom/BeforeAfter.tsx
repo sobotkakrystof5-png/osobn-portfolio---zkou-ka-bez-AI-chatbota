@@ -42,7 +42,13 @@ const ROWS: Row[] = [
 
 const EASE: [number, number, number, number] = [0.22, 1, 0.36, 1];
 
-export function BeforeAfter() {
+export function BeforeAfter({
+  rows = ROWS,
+  autoLabel = "Všechno je v jednom systému",
+}: {
+  rows?: Row[];
+  autoLabel?: string;
+} = {}) {
   const reduced = usePrefersReducedMotion();
   const rootRef = useRef<HTMLDivElement>(null);
   const inView = useInView(rootRef, { once: true, margin: "-25% 0px" });
@@ -86,7 +92,7 @@ export function BeforeAfter() {
               transition={{ duration: 0.3 }}
               className="font-body text-[15px] font-medium text-[#f0ece6]"
             >
-              {auto ? "Všechno je v jednom systému" : "5 věcí čeká na vás"}
+              {auto ? autoLabel : `${rows.length} ${rows.length < 5 ? "věci čekají" : "věcí čeká"} na vás`}
             </motion.p>
           </AnimatePresence>
         </div>
@@ -112,7 +118,7 @@ export function BeforeAfter() {
       </div>
 
       <ul>
-        {ROWS.map((row, index) => {
+        {rows.map((row, index) => {
           return (
             <li
               key={row.moment}

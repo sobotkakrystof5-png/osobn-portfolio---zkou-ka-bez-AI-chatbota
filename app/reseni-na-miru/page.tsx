@@ -15,6 +15,7 @@ import { CustomSteps } from "@/components/services/custom/CustomSteps";
 import { SolutionGrid } from "@/components/services/custom/SolutionGrid";
 import { BeforeAfter } from "@/components/services/custom/BeforeAfter";
 import { CUSTOM_SOLUTIONS_FAQ } from "@/lib/data/custom-solutions";
+import { SOLUTION_PAGES, solutionHref } from "@/lib/data/solution-pages";
 import { ZAKAZIQ_OWN_RESULT } from "@/lib/data/zakaziq";
 import { heroIn } from "@/lib/animations";
 import { t } from "@/lib/ui";
@@ -62,14 +63,12 @@ const jsonLd = {
         "@type": "OfferCatalog",
         name: "Řešení na míru",
         itemListElement: [
-          "Analýza firemních procesů",
-          "CRM na míru",
-          "Interní aplikace a klientské portály",
-          "Dashboardy a reporty",
-          "Rezervační systémy",
-          "Automatizace procesů",
-          "Propojení systémů",
-        ].map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })),
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Analýza firemních procesů" } },
+          ...SOLUTION_PAGES.map((p) => ({
+            "@type": "Offer",
+            itemOffered: { "@type": "Service", name: p.name, url: `https://vizeon.cz${solutionHref(p.slug)}` },
+          })),
+        ],
       },
     },
     {

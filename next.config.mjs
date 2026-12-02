@@ -48,7 +48,20 @@ const nextConfig = {
       },
       {
         source: "/sluzby/systemy",
-        destination: "/sluzby/systemy-na-miru",
+        destination: "/reseni-na-miru/rezervacni-system-na-miru",
+        permanent: true,
+      },
+      // 12/2026: služby Řešení na míru mají vlastní podstránky
+      // (/reseni-na-miru/<slug>). Starší stránky se stejným tématem na ně vedou,
+      // ať si dvě URL nekonkurují ve vyhledávání.
+      {
+        source: "/sluzby/systemy-na-miru",
+        destination: "/reseni-na-miru/rezervacni-system-na-miru",
+        permanent: true,
+      },
+      {
+        source: "/automatizace/automatizace-procesu",
+        destination: "/reseni-na-miru/automatizace-procesu",
         permanent: true,
       },
       // 12/2026: hub Automatizace nahradila stránka Řešení na míru.

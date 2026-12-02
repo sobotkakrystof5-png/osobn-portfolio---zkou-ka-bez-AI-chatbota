@@ -1,7 +1,8 @@
 import { getSortedPosts } from "@/lib/blog";
 import { postToMarkdown } from "@/lib/blog-markdown";
 import { INDUSTRIES } from "@/lib/data/industries";
-import { automationPages } from "@/lib/data/automation-pages";
+import { indexedAutomationPages } from "@/lib/data/automation-pages";
+import { SOLUTION_PAGES, solutionHref } from "@/lib/data/solution-pages";
 import { projects } from "@/lib/data/portfolio";
 import { PRICING_CATEGORIES } from "@/lib/data/pricing";
 import { ZAKAZIQ_PRICE } from "@/lib/data/zakaziq";
@@ -18,7 +19,7 @@ const CATEGORY_URL: Record<string, string> = {
   "E-shopy": "/sluzby/tvorba-e-shopu",
   Design: "/sluzby/graficke-designy",
   "AI Chatbot": "/sluzby/ai-chatbot",
-  "Systémy na míru": "/sluzby/systemy-na-miru",
+  "Systémy na míru": "/reseni-na-miru/rezervacni-system-na-miru",
   "Technické služby": "/sluzby/technicke-sluzby",
   "SEO optimalizace": "/sluzby/seo-optimalizace",
   "Řešení na míru": "/reseni-na-miru",
@@ -70,7 +71,8 @@ export function buildLlmsTxt(): string {
     "",
     "## Řešení na míru",
     link("Řešení na míru", "/reseni-na-miru", "analýza firmy zdarma, potom CRM, aplikace, dashboardy, rezervace nebo automatizace procesů (n8n, Python)"),
-    ...automationPages.map((p) => link(p.title, `/automatizace/${p.slug}`, p.lead)),
+    ...SOLUTION_PAGES.map((p) => link(p.name, solutionHref(p.slug), p.description)),
+    ...indexedAutomationPages().map((p) => link(p.title, `/automatizace/${p.slug}`, p.lead)),
     "",
     "## ZakazIQ",
     link(

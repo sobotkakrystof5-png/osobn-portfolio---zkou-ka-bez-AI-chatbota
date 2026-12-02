@@ -1,24 +1,28 @@
 import Link from "next/link";
+import { getSolutionPage, solutionHref } from "@/lib/data/solution-pages";
 import { ArrowUpRight, CalendarCheck, Cable, LayoutDashboard, PanelsTopLeft, Users, Workflow } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
 // Co z analýzy může vzejít. Každá dlaždice říká výsledek pro klienta,
 // technologie je jen drobný štítek pod ním.
-type Solution = { icon: LucideIcon; title: string; text: string; tech: string; href?: string };
+type Solution = { icon: LucideIcon; slug: string };
 
 const SOLUTIONS: Solution[] = [
-  { icon: Users, title: "CRM na míru", text: "Všechny zakázky, zákazníci a úkoly na jednom místě.", tech: "Webová aplikace" },
-  { icon: PanelsTopLeft, title: "Interní aplikace a portály", text: "Nástroj přesně podle toho, jak u vás práce probíhá.", tech: "Webová aplikace · Klientský portál" },
-  { icon: LayoutDashboard, title: "Dashboardy a reporty", text: "Čísla pro rozhodnutí se plní sama, každé pondělí ve schránce.", tech: "Dashboard · Napojení dat" },
-  { icon: CalendarCheck, title: "Rezervační systémy", text: "Zákazníci si termín vyberou sami, vy jen potvrdíte.", tech: "Online rezervace", href: "/sluzby/systemy-na-miru" },
-  { icon: Workflow, title: "Automatizace procesů", text: "Opakovaná práce, která se udělá sama na pozadí.", tech: "n8n · Python" },
-  { icon: Cable, title: "Propojení systémů", text: "Fakturace, e-mail, sklad i tabulky si předávají data samy.", tech: "API · Integrace" },
+  { icon: Users, slug: "crm-na-miru" },
+  { icon: PanelsTopLeft, slug: "aplikace-na-miru" },
+  { icon: LayoutDashboard, slug: "dashboardy-a-reporty" },
+  { icon: CalendarCheck, slug: "rezervacni-system-na-miru" },
+  { icon: Workflow, slug: "automatizace-procesu" },
+  { icon: Cable, slug: "propojeni-systemu" },
 ];
 
 export function SolutionGrid() {
   return (
     <ul className="grid gap-px bg-white/[0.06] sm:grid-cols-2 lg:grid-cols-3">
-      {SOLUTIONS.map(({ icon: Icon, title, text, tech, href }) => {
+      {SOLUTIONS.map(({ icon: Icon, slug }) => {
+        const page = getSolutionPage(slug)!;
+        const { name: title, card: text, tech } = page;
+        const href = solutionHref(slug);
         const body = (
           <>
             <div className="flex items-start justify-between gap-4">

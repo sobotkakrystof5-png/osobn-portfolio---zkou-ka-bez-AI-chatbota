@@ -563,6 +563,12 @@ export const automationPages: Service[] = [
   },
 ];
 
+/** Podstránky, které nahradila podstránka Řešení na míru (301 v next.config.mjs). */
+export const REDIRECTED_AUTOMATION_SLUGS = new Set(["automatizace-procesu"]);
+
+/** Podstránky, které dál patří do sitemapy a llms.txt. */
+export const indexedAutomationPages = () => automationPages.filter((p) => !REDIRECTED_AUTOMATION_SLUGS.has(p.slug));
+
 export function getAutomationPage(slug: string) {
   return automationPages.find((service) => service.slug === slug);
 }

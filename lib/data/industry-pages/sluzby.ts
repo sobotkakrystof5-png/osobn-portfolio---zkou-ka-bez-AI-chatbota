@@ -32,8 +32,8 @@ import type { IndustryPage } from "./types";
 // rezervace, proto doporučujeme Pro Web (systémy na míru jsou jeho součástí).
 
 const LOCAL_SEO = { label: "Lokální SEO: buďte vidět ve svém okolí", href: "/sluzby/seo-optimalizace/lokalni-seo" };
-const BOOKING = { label: "Rezervační systémy a systémy na míru", href: "/sluzby/systemy-na-miru" };
-const AUTOMATION = { label: "Automatizace poptávek a připomínek", href: "/automatizace/automatizace-procesu" };
+const BOOKING = { label: "Rezervační systémy a systémy na míru", href: "/reseni-na-miru/rezervacni-system-na-miru" };
+const AUTOMATION = { label: "Automatizace poptávek a připomínek", href: "/reseni-na-miru/automatizace-procesu" };
 
 const RESERVATION_COST = { label: "Kolik stojí rezervační systém v roce 2026", href: "/blog/kolik-stoji-rezervacni-system" };
 const BOOKING_SHIFTS_HEADING = "Kde dnes přicházíte o klientky";
