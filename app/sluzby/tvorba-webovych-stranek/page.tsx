@@ -5,6 +5,9 @@ import { PageShell } from "@/components/layout/PageShell";
 import { ClosingCTA } from "@/components/layout/ClosingCTA";
 import AnalyticsTracker from "@/components/AnalyticsTracker";
 import { ArrowUpRight } from "lucide-react";
+import { CTAButton } from "@/components/CTAButton";
+import { pill, PillInner } from "@/components/PillButton";
+import { WebHeroVisual } from "@/components/services/WebHeroVisual";
 import { WebPackages, WEB_PACKAGES } from "@/components/services/WebPackages";
 import { WebComparison } from "@/components/services/WebComparison";
 import { WebGuaranteeBand } from "@/components/services/WebGuarantees";
@@ -89,14 +92,25 @@ export default function TvorbaWebovychStranekPage() {
       <div className={cn(t.container.wide, "pt-16 md:pt-24")}>
         {/* Vzhled jako PageHeader, ale H1 nese hledanou frázi (dřív byla jen
             v eyebrow) a motto je velký odstavec. Na obrazovce se nic nemění. */}
+        <div className="mb-16 grid items-center gap-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-12">
         <div>
           <h1 className={cn(t.eyebrow, "mb-4")}>Tvorba webových stránek na míru</h1>
           <p className={cn(t.h1, "mb-6 max-w-2xl")}>
             Nekupujete si web. Kupujete si <span className="italic">výsledky.</span>
           </p>
-          <p className={cn(t.lead, "max-w-2xl mb-16")}>
+          <p className={cn(t.lead, "max-w-2xl")}>
             Web, který vám přivádí zákazníky, ne jen existuje. Na míru vašemu oboru, s cenou i termínem předem.
           </p>
+          <div className="mt-9 flex flex-col gap-3 sm:flex-row">
+            <CTAButton location="web-hero" className={pill.primary}>
+              <PillInner>Chci plán a cenu webu</PillInner>
+            </CTAButton>
+            <Link href="/ukazky-webu" className={pill.secondary}>
+              <PillInner variant="secondary">Ukázky našich webů</PillInner>
+            </Link>
+          </div>
+        </div>
+          <WebHeroVisual />
         </div>
 
         <section aria-labelledby="varianty">

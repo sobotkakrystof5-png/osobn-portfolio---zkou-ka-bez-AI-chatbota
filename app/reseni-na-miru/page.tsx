@@ -7,6 +7,7 @@ import AnalyticsTracker from "@/components/AnalyticsTracker";
 import LegacyAutomationAnchor from "@/components/LegacyAutomationAnchor";
 import AutomationFAQ from "@/components/AutomationFAQ";
 import { CTAButton } from "@/components/CTAButton";
+import { pill, PillInner } from "@/components/PillButton";
 import { SectionHead } from "@/components/services/SectionHead";
 import { CustomHeroVisual } from "@/components/services/custom/CustomHeroVisual";
 import { PainGrid } from "@/components/services/custom/PainGrid";
@@ -107,17 +108,11 @@ export default function ReseniNaMiruPage() {
               CRM, aplikaci, dashboard nebo automatizaci.
             </p>
             <div className="hero-in mt-9 flex flex-col gap-3 sm:flex-row" style={heroIn(220)}>
-              <CTAButton
-                location="reseni-hero"
-                className="flex justify-center bg-[#c9a84c] px-8 py-4 font-body font-medium text-[13px] uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968]"
-              >
-                {CTA_LABEL}
+              <CTAButton location="reseni-hero" className={pill.primary}>
+                <PillInner>Domluvit analýzu zdarma</PillInner>
               </CTAButton>
-              <a
-                href="#postup"
-                className="flex justify-center border border-white/10 px-8 py-4 font-body font-medium text-[13px] uppercase tracking-[0.1em] text-[#f0ece6] transition-all duration-300 hover:border-white/20 hover:bg-white/5"
-              >
-                Jak to probíhá ↓
+              <a href="#postup" className={pill.secondary}>
+                <PillInner variant="secondary" down>Jak to probíhá</PillInner>
               </a>
             </div>
             <p className="hero-in mt-5 font-body text-[13px] text-text-muted" style={heroIn(260)}>
