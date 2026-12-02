@@ -73,10 +73,10 @@ function pad(n: number) {
 }
 
 const sectionGap = "mt-24 md:mt-32";
-const indexLabel = "font-inter text-[11px] tracking-[0.1em] tabular-nums text-text-secondary";
-const panelLabel = "font-inter text-[11px] uppercase tracking-[0.15em] text-text-secondary";
+const indexLabel = "font-body text-[11px] tracking-[0.1em] tabular-nums text-text-secondary";
+const panelLabel = "font-body text-[11px] uppercase tracking-[0.15em] text-text-secondary";
 const chip =
-  "inline-flex min-h-9 items-center gap-1.5 border px-3.5 py-1.5 font-inter text-[13px]";
+  "inline-flex min-h-9 items-center gap-1.5 border px-3.5 py-1.5 font-body text-[13px]";
 
 /** Odkazový čip v panelu „Pro koho". Výška 36 px kvůli dotyku. */
 function LinkChip({ href, children }: { href: string; children: ReactNode }) {
@@ -203,7 +203,7 @@ export default async function AutomationServicePage({ params }: Props) {
               <div className="flex flex-wrap items-center gap-3">
                 <p className={t.eyebrow}>Automatizace a AI</p>
                 {page.comingSoon ? (
-                  <span className="font-inter font-medium text-[10px] tracking-[0.1em] uppercase px-2.5 py-[3px] text-[#c9a84c] border border-[rgba(201,168,76,0.4)]">
+                  <span className="font-body font-medium text-[10px] tracking-[0.1em] uppercase px-2.5 py-[3px] text-[#c9a84c] border border-[rgba(201,168,76,0.4)]">
                     Připravujeme
                   </span>
                 ) : null}
@@ -215,18 +215,18 @@ export default async function AutomationServicePage({ params }: Props) {
               />
             </div>
 
-            <h1 className="max-w-2xl font-cormorant font-light text-[44px] leading-[1.04] text-[#f0ece6] md:text-[68px]">
+            <h1 className="max-w-2xl font-display font-light text-[44px] leading-[1.04] text-[#f0ece6] md:text-[68px]">
               {page.title}
             </h1>
             <p className={cn(t.lead, "mt-7 max-w-xl")}>{page.lead}</p>
 
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-              <CTAButton className="flex justify-center bg-[#c9a84c] px-8 py-4 font-inter font-medium text-[13px] uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968]">
+              <CTAButton className="flex justify-center bg-[#c9a84c] px-8 py-4 font-body font-medium text-[13px] uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968]">
                 Najít, co jde zautomatizovat →
               </CTAButton>
               <a
                 href={`#${sceneId}`}
-                className="flex justify-center border border-white/10 px-8 py-4 font-inter font-medium text-[13px] uppercase tracking-[0.1em] text-[#f0ece6] transition-all duration-300 hover:border-white/20 hover:bg-white/5"
+                className="flex justify-center border border-white/10 px-8 py-4 font-body font-medium text-[13px] uppercase tracking-[0.1em] text-[#f0ece6] transition-all duration-300 hover:border-white/20 hover:bg-white/5"
               >
                 {demo ? "Vyzkoušet ukázku ↓" : "Jak to funguje ↓"}
               </a>
@@ -256,7 +256,7 @@ export default async function AutomationServicePage({ params }: Props) {
                     <span aria-hidden className={indexLabel}>
                       {pad(i + 1)}
                     </span>
-                    <p className="font-inter text-[15px] leading-snug text-[#f0ece6] sm:text-[17px]">
+                    <p className="font-body text-[15px] leading-snug text-[#f0ece6] sm:text-[17px]">
                       {item.text}
                     </p>
                   </div>
@@ -313,12 +313,12 @@ export default async function AutomationServicePage({ params }: Props) {
                       <UseCaseArtwork id={`uc-${page.slug}-${i}`} glyph={useCase.glyph} />
                     </div>
                     <div className="flex items-baseline justify-between gap-3">
-                      <h3 className="font-inter font-medium text-[17px] text-[#f0ece6]">{useCase.title}</h3>
+                      <h3 className="font-body font-medium text-[17px] text-[#f0ece6]">{useCase.title}</h3>
                       <span aria-hidden className={indexLabel}>
                         {pad(i + 1)}
                       </span>
                     </div>
-                    <p className="mt-3 font-inter text-[15px] leading-[1.6] text-text-secondary">
+                    <p className="mt-3 font-body text-[15px] leading-[1.6] text-text-secondary">
                       {firstSentence(useCase.text)}
                     </p>
                   </div>
@@ -369,8 +369,8 @@ export default async function AutomationServicePage({ params }: Props) {
                       <p
                         className={
                           featured
-                            ? "font-cormorant font-light text-[24px] leading-[1.25] text-[#f0ece6] lg:text-[30px]"
-                            : "font-inter text-[15px] leading-snug text-[#f0ece6]"
+                            ? "font-display font-light text-[24px] leading-[1.25] text-[#f0ece6] lg:text-[30px]"
+                            : "font-body text-[15px] leading-snug text-[#f0ece6]"
                         }
                       >
                         {benefit.text}
@@ -394,7 +394,7 @@ export default async function AutomationServicePage({ params }: Props) {
               aria-labelledby="pro-koho"
               className="flex h-full flex-col border border-white/[0.07] bg-[#0b0b0b] p-6 sm:p-8"
             >
-              <h2 id="pro-koho" className="font-cormorant font-light text-[30px] leading-[1.1] text-[#f0ece6] md:text-[36px]">
+              <h2 id="pro-koho" className="font-display font-light text-[30px] leading-[1.1] text-[#f0ece6] md:text-[36px]">
                 Pro koho to dává smysl
               </h2>
               <p className={cn(t.body, "mt-3")}>{firstSentence(page.whoItsFor.text)}</p>
@@ -418,7 +418,7 @@ export default async function AutomationServicePage({ params }: Props) {
               aria-labelledby="co-propojime"
               className="flex h-full flex-col border border-white/[0.07] bg-[#0b0b0b] p-6 sm:p-8"
             >
-              <h2 id="co-propojime" className="font-cormorant font-light text-[30px] leading-[1.1] text-[#f0ece6] md:text-[36px]">
+              <h2 id="co-propojime" className="font-display font-light text-[30px] leading-[1.1] text-[#f0ece6] md:text-[36px]">
                 Co s tím propojíme
               </h2>
               <p className={cn(t.body, "mt-3")}>{firstSentence(page.whatWeConnect.text)}</p>
@@ -441,7 +441,7 @@ export default async function AutomationServicePage({ params }: Props) {
         <section aria-labelledby="caste-otazky" className={cn(sectionGap, "grid gap-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-16")}>
           <div>
             <p className={cn(t.eyebrow, "mb-4")}>Otázky</p>
-            <h2 id="caste-otazky" className="font-cormorant font-light text-[34px] leading-[1.08] text-[#f0ece6] md:text-[52px]">
+            <h2 id="caste-otazky" className="font-display font-light text-[34px] leading-[1.08] text-[#f0ece6] md:text-[52px]">
               Časté otázky
             </h2>
           </div>

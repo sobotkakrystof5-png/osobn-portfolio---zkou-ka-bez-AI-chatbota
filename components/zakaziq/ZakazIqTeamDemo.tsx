@@ -59,7 +59,7 @@ export function ZakazIqTeamDemo({ className }: { className?: string }) {
   };
 
   return (
-    <div ref={ref} className={cn("font-inter", className)}>
+    <div ref={ref} className={cn("font-body", className)}>
       <div className="grid grid-cols-1 items-stretch gap-3 xl:grid-cols-[minmax(0,1fr)_40px_minmax(0,1fr)]">
         {/* ─── Admin ─── */}
         <div className={cn(zq.frame, "overflow-hidden shadow-[0_40px_100px_-30px_rgba(0,0,0,0.9)]")}>

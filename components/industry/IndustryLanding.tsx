@@ -158,7 +158,7 @@ function jsonLdFor(page: IndustryPage, faqs: { q: string; a: string }[]) {
   };
 }
 
-const h2 = "font-cormorant font-light text-[34px] leading-[1.08] text-[#f0ece6] md:text-[46px]";
+const h2 = "font-display font-light text-[34px] leading-[1.08] text-[#f0ece6] md:text-[46px]";
 const sectionY = "py-24 md:py-36";
 
 export function IndustryLanding({ page }: { page: IndustryPage }) {
@@ -195,7 +195,7 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
           <div>
             <div className="hero-in" style={heroIn(40)}>
               <nav aria-label="Drobečková navigace" className="mb-8">
-                <ol className="flex flex-wrap items-center gap-1.5 font-inter text-[14px] text-text-muted">
+                <ol className="flex flex-wrap items-center gap-1.5 font-body text-[14px] text-text-muted">
                   <li>
                     <Link href="/" className="transition-colors duration-300 hover:text-[#f0ece6]">Domů</Link>
                   </li>
@@ -211,7 +211,7 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
             <div className="hero-in" style={heroIn(120)}>
               <h1
                 id="hero-h1"
-                className="max-w-[17ch] font-cormorant font-light text-[40px] leading-[1.04] tracking-[-0.01em] text-[#f0ece6] sm:text-[52px] lg:text-[60px] xl:text-[66px]"
+                className="max-w-[17ch] font-display font-light text-[40px] leading-[1.04] tracking-[-0.01em] text-[#f0ece6] sm:text-[52px] lg:text-[60px] xl:text-[66px]"
               >
                 {page.h1.lead} <span className="italic">{page.h1.accent}</span>
               </h1>
@@ -220,19 +220,19 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
               <p className={cn(t.lead, "mt-7 max-w-xl text-[#d6cebf]")}>{page.intro}</p>
             </div>
             <div className="hero-in mt-10 flex flex-col gap-3 sm:flex-row" style={heroIn(280)}>
-              <CTAButton className="inline-flex items-center justify-center gap-2 bg-[#c9a84c] px-8 py-4 font-inter text-[14px] font-semibold uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968] active:scale-[0.98]">
+              <CTAButton className="inline-flex items-center justify-center gap-2 bg-[#c9a84c] px-8 py-4 font-body text-[14px] font-semibold uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968] active:scale-[0.98]">
                 Chci plán a cenu webu
                 <ArrowRight size={16} strokeWidth={2.2} aria-hidden="true" />
               </CTAButton>
               <a
                 href="#cena"
-                className="inline-flex items-center justify-center border border-white/15 px-8 py-4 font-inter text-[14px] font-medium uppercase tracking-[0.1em] text-[#f0ece6] transition-colors duration-300 hover:border-[#c9a84c]/50 hover:bg-white/[0.04]"
+                className="inline-flex items-center justify-center border border-white/15 px-8 py-4 font-body text-[14px] font-medium uppercase tracking-[0.1em] text-[#f0ece6] transition-colors duration-300 hover:border-[#c9a84c]/50 hover:bg-white/[0.04]"
               >
                 Kolik to stojí
               </a>
             </div>
             <div className="hero-in" style={heroIn(360)}>
-              <ul className="mt-10 flex flex-wrap gap-x-7 gap-y-3 font-inter text-[15px] text-text-secondary">
+              <ul className="mt-10 flex flex-wrap gap-x-7 gap-y-3 font-body text-[15px] text-text-secondary">
                 {[`${plan.name} ${PRICE_BY_NAME[plan.name]}`, plan.delivery, "Na Googlu i Seznamu"].map((fact) => (
                   <li key={fact} className="flex items-center gap-2">
                     <Check size={16} strokeWidth={2.6} className="text-[#c9a84c]" aria-hidden="true" />
@@ -284,14 +284,14 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
               className="mb-6 grid gap-10 border border-[#c9a84c]/30 bg-[#14110a] p-8 md:col-span-2 md:grid-cols-2 md:gap-12 lg:p-10"
             >
               <div>
-                <h3 className="font-cormorant text-[34px] font-normal leading-[1.1] text-[#f6f2ea]">{lead.title}</h3>
-                <p className="mt-3 font-inter text-[17px] leading-[1.65] text-[#d6cebf]">{lead.text}</p>
+                <h3 className="font-display text-[34px] font-normal leading-[1.1] text-[#f6f2ea]">{lead.title}</h3>
+                <p className="mt-3 font-body text-[17px] leading-[1.65] text-[#d6cebf]">{lead.text}</p>
               </div>
               <div>
-                <p className="font-inter text-[13px] font-medium uppercase tracking-[0.14em] text-[#e3c878]">Vždy v ceně</p>
+                <p className="font-body text-[13px] font-medium uppercase tracking-[0.14em] text-[#e3c878]">Vždy v ceně</p>
                 <ul className="mt-4 space-y-2.5">
                   {ALWAYS_INCLUDED.map((item) => (
-                    <li key={item} className="flex items-center gap-2.5 font-inter text-[15px] text-[#e8e1d4]">
+                    <li key={item} className="flex items-center gap-2.5 font-body text-[15px] text-[#e8e1d4]">
                       <Check size={15} strokeWidth={2.8} className="shrink-0 text-[#c9a84c]" aria-hidden="true" />
                       {item}
                     </li>
@@ -306,8 +306,8 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
                 as="li"
                 className="border-t border-white/[0.08] py-6"
               >
-                <h3 className="font-inter text-[18px] font-semibold leading-snug text-[#f6f2ea] md:text-[19px]">{feature.title}</h3>
-                <p className="mt-1.5 font-inter text-[16px] leading-[1.6] text-text-secondary md:mt-2">{feature.text}</p>
+                <h3 className="font-body text-[18px] font-semibold leading-snug text-[#f6f2ea] md:text-[19px]">{feature.title}</h3>
+                <p className="mt-1.5 font-body text-[16px] leading-[1.6] text-text-secondary md:mt-2">{feature.text}</p>
               </RevealItem>
             ))}
           </RevealGroup>
@@ -332,9 +332,9 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
                   href={craft.href}
                   className="group flex h-full flex-col border border-white/[0.07] bg-[#0e0e0e] p-5 transition-colors duration-300 hover:border-[#c9a84c]/40"
                 >
-                  <span className="font-inter text-[16px] font-semibold text-[#f0ece6]">{craft.name}</span>
-                  <span className="mt-1.5 font-inter text-[14px] leading-[1.55] text-text-secondary">{craft.text}</span>
-                  <span className="mt-auto flex items-center gap-1.5 pt-4 font-inter text-[13px] text-[#c9a84c]">
+                  <span className="font-body text-[16px] font-semibold text-[#f0ece6]">{craft.name}</span>
+                  <span className="mt-1.5 font-body text-[14px] leading-[1.55] text-text-secondary">{craft.text}</span>
+                  <span className="mt-auto flex items-center gap-1.5 pt-4 font-body text-[13px] text-[#c9a84c]">
                     {craft.anchor}
                     <ArrowRight size={14} className="transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true" />
                   </span>
@@ -366,7 +366,7 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
                   "Rychlé načítání, které vyhledávače odměňují",
                   "Připraveno na lokální hledání a mapy",
                 ].map((item) => (
-                  <li key={item} className="flex items-start gap-3 font-inter text-[17px] text-[#e8e1d4]">
+                  <li key={item} className="flex items-start gap-3 font-body text-[17px] text-[#e8e1d4]">
                     <Check size={18} strokeWidth={2.6} className="mt-0.5 shrink-0 text-[#c9a84c]" aria-hidden="true" />
                     {item}
                   </li>
@@ -380,7 +380,7 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
                     <li key={link.href}>
                       <Link
                         href={link.href}
-                        className="group inline-flex items-center gap-1.5 font-inter text-[15px] text-[#c9a84c] transition-colors duration-300 hover:text-[#e3c878]"
+                        className="group inline-flex items-center gap-1.5 font-body text-[15px] text-[#c9a84c] transition-colors duration-300 hover:text-[#e3c878]"
                       >
                         {link.label}
                         <ArrowUpRight size={15} className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true" />
@@ -405,7 +405,7 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
           <div className={cn(t.container.wide, "grid items-center gap-14 lg:grid-cols-[1.2fr_1fr] lg:gap-16")}>
             <RevealGroup className="group lg:order-2">
               <RevealItem>
-                <p className="font-inter text-[15px] text-[#e3c878]">
+                <p className="font-body text-[15px] text-[#e3c878]">
                   {page.project.fit === "same" ? "Web z vašeho oboru" : "Web z příbuzného oboru"}
                 </p>
               </RevealItem>
@@ -418,7 +418,7 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
               <RevealItem>
                 <ul className="mt-7 space-y-2.5">
                   {project.highlights.slice(0, 3).map((item) => (
-                    <li key={item} className="flex items-start gap-3 font-inter text-[16px] leading-[1.55] text-[#e8e1d4]">
+                    <li key={item} className="flex items-start gap-3 font-body text-[16px] leading-[1.55] text-[#e8e1d4]">
                       <Check size={17} strokeWidth={2.6} className="mt-0.5 shrink-0 text-[#c9a84c]" aria-hidden="true" />
                       {item.replace(" — ", ": ")}
                     </li>
@@ -428,24 +428,24 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
               {testimonial && (
                 <RevealItem>
                   <figure className="mt-9 border-l-2 border-[#c9a84c] pl-6">
-                    <blockquote className="font-cormorant text-[22px] leading-[1.4] text-[#f0ece6] md:text-[24px]">
-                      „{brandText(testimonial.excerpt ?? testimonial.quote, "cormorant")}“
+                    <blockquote className="font-display text-[22px] leading-[1.4] text-[#f0ece6] md:text-[24px]">
+                      „{brandText(testimonial.excerpt ?? testimonial.quote, "display")}“
                     </blockquote>
-                    <figcaption className="mt-3 font-inter text-[14px] text-text-secondary">{testimonial.name}</figcaption>
+                    <figcaption className="mt-3 font-body text-[14px] text-text-secondary">{testimonial.name}</figcaption>
                   </figure>
                 </RevealItem>
               )}
               <RevealItem className="mt-9 flex flex-wrap gap-x-7 gap-y-3">
                 <Link
                   href={`/ukazky-webu/${project.slug}`}
-                  className="group inline-flex items-center gap-2 font-inter text-[14px] font-semibold uppercase tracking-[0.1em] text-[#c9a84c] transition-colors duration-300 hover:text-[#e3c878]"
+                  className="group inline-flex items-center gap-2 font-body text-[14px] font-semibold uppercase tracking-[0.1em] text-[#c9a84c] transition-colors duration-300 hover:text-[#e3c878]"
                 >
                   Celá ukázka projektu
                   <ArrowRight size={16} className="transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true" />
                 </Link>
                 <Link
                   href="/ukazky-webu"
-                  className="font-inter text-[14px] font-medium uppercase tracking-[0.1em] text-text-secondary transition-colors duration-300 hover:text-[#f0ece6]"
+                  className="font-body text-[14px] font-medium uppercase tracking-[0.1em] text-text-secondary transition-colors duration-300 hover:text-[#f0ece6]"
                 >
                   Všechny projekty
                 </Link>
@@ -469,7 +469,7 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
                     )
                   }
                 />
-                <p className="mt-3 font-inter text-[13px] text-text-muted">Najeďte myší na obrazovku a projeďte celý web.</p>
+                <p className="mt-3 font-body text-[13px] text-text-muted">Najeďte myší na obrazovku a projeďte celý web.</p>
               </RevealItem>
             </RevealGroup>
           </div>
@@ -502,14 +502,14 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
                 )}
               >
                 {featured && (
-                  <span className="absolute left-7 top-0 -translate-y-1/2 bg-[#c9a84c] px-3.5 py-1.5 font-inter text-[12px] font-semibold uppercase tracking-[0.12em] text-[#080808] md:left-9">
+                  <span className="absolute left-7 top-0 -translate-y-1/2 bg-[#c9a84c] px-3.5 py-1.5 font-body text-[12px] font-semibold uppercase tracking-[0.12em] text-[#080808] md:left-9">
                     Doporučujeme pro {page.forWhom}
                   </span>
                 )}
                 <div className="flex items-start justify-between gap-6">
                   <div>
-                    <p className="font-inter text-[13px] font-medium uppercase tracking-[0.14em] text-[#c9a84c]">{pkg.kind}</p>
-                    <h3 className="mt-3 font-cormorant text-[38px] font-light leading-none text-[#f0ece6]">{pkg.name}</h3>
+                    <p className="font-body text-[13px] font-medium uppercase tracking-[0.14em] text-[#c9a84c]">{pkg.kind}</p>
+                    <h3 className="mt-3 font-display text-[38px] font-light leading-none text-[#f0ece6]">{pkg.name}</h3>
                   </div>
                   <span className="relative block w-[92px] shrink-0" aria-hidden="true">
                     <WebIllustration
@@ -518,23 +518,23 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
                     />
                   </span>
                 </div>
-                <p className="mt-5 font-inter text-[16px] leading-[1.7] text-text-secondary">{pkg.desc}</p>
+                <p className="mt-5 font-body text-[16px] leading-[1.7] text-text-secondary">{pkg.desc}</p>
                 <ul className="mt-6 space-y-2" aria-label={`Co obsahuje ${pkg.name}`}>
                   {pkg.tags.map((tag) => (
-                    <li key={tag} className="flex items-center gap-2.5 font-inter text-[15px] text-[#e8e1d4]">
+                    <li key={tag} className="flex items-center gap-2.5 font-body text-[15px] text-[#e8e1d4]">
                       <Check size={15} strokeWidth={2.8} className="shrink-0 text-[#c9a84c]" aria-hidden="true" />
                       {tag}
                     </li>
                   ))}
                 </ul>
                 <div className="mt-auto pt-9">
-                  <p className="font-cormorant text-[44px] font-light leading-none lining-nums text-[#f0ece6]">
+                  <p className="font-display text-[44px] font-light leading-none lining-nums text-[#f0ece6]">
                     <PriceLabel price={PRICE_BY_NAME[pkg.name]} />
                   </p>
-                  <p className="mt-2 font-inter text-[13px] uppercase tracking-[0.12em] text-text-muted">{pkg.delivery}</p>
+                  <p className="mt-2 font-body text-[13px] uppercase tracking-[0.12em] text-text-muted">{pkg.delivery}</p>
                   <CTAButton
                     className={cn(
-                      "mt-7 flex w-full items-center justify-center gap-2 px-6 py-4 font-inter text-[14px] font-semibold uppercase tracking-[0.1em] transition-colors duration-300",
+                      "mt-7 flex w-full items-center justify-center gap-2 px-6 py-4 font-body text-[14px] font-semibold uppercase tracking-[0.1em] transition-colors duration-300",
                       featured
                         ? "bg-[#c9a84c] text-[#080808] hover:bg-[#d4b968]"
                         : "border border-white/15 text-[#f0ece6] hover:border-[#c9a84c]/50 hover:bg-white/[0.04]"
@@ -554,8 +554,8 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
             <RevealItem as="li" key={g.title} className="flex items-start gap-3">
               <g.icon size={20} strokeWidth={1.7} className="mt-0.5 shrink-0 text-[#c9a84c]" aria-hidden="true" />
               <span>
-                <span className="block font-inter text-[15px] font-semibold text-[#f0ece6]">{g.title}</span>
-                <span className="mt-0.5 block font-inter text-[14px] leading-snug text-text-secondary">{g.text}</span>
+                <span className="block font-body text-[15px] font-semibold text-[#f0ece6]">{g.title}</span>
+                <span className="mt-0.5 block font-body text-[14px] leading-snug text-text-secondary">{g.text}</span>
               </span>
             </RevealItem>
           ))}
@@ -578,7 +578,7 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
             <RevealItem>
               <Link
                 href="/spoluprace"
-                className="group inline-flex items-center gap-1.5 font-inter text-[15px] text-[#c9a84c] transition-colors duration-300 hover:text-[#e3c878]"
+                className="group inline-flex items-center gap-1.5 font-body text-[15px] text-[#c9a84c] transition-colors duration-300 hover:text-[#e3c878]"
               >
                 Spolupráce podrobně
                 <ArrowRight size={15} className="transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true" />
@@ -593,11 +593,11 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
                 className="relative border-t-2 border-white/[0.08] pt-7"
               >
                 <span className="flex items-baseline gap-3">
-                  <span aria-hidden="true" className="font-cormorant text-[34px] font-light leading-none lining-nums text-[#c9a84c]/70">{String(i + 1).padStart(2, "0")}</span>
-                  <span className="font-inter text-[13px] text-text-muted">{i === STEPS.length - 1 ? days : null}</span>
+                  <span aria-hidden="true" className="font-display text-[34px] font-light leading-none lining-nums text-[#c9a84c]/70">{String(i + 1).padStart(2, "0")}</span>
+                  <span className="font-body text-[13px] text-text-muted">{i === STEPS.length - 1 ? days : null}</span>
                 </span>
-                <h3 className="mt-6 font-inter text-[19px] font-semibold text-[#f6f2ea]">{step.title}</h3>
-                <p className="mt-2 font-inter text-[16px] leading-[1.6] text-text-secondary">{step.text}</p>
+                <h3 className="mt-6 font-body text-[19px] font-semibold text-[#f6f2ea]">{step.title}</h3>
+                <p className="mt-2 font-body text-[16px] leading-[1.6] text-text-secondary">{step.text}</p>
               </RevealItem>
             ))}
           </RevealGroup>
@@ -625,7 +625,7 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
               </p>
             </RevealItem>
             <RevealItem>
-              <CTAButton className="mt-7 inline-flex items-center gap-2 border border-white/15 px-6 py-3.5 font-inter text-[13px] font-medium uppercase tracking-[0.1em] text-[#f0ece6] transition-colors duration-300 hover:border-[#c9a84c]/50 hover:bg-white/[0.04]">
+              <CTAButton className="mt-7 inline-flex items-center gap-2 border border-white/15 px-6 py-3.5 font-body text-[13px] font-medium uppercase tracking-[0.1em] text-[#f0ece6] transition-colors duration-300 hover:border-[#c9a84c]/50 hover:bg-white/[0.04]">
                 Zeptat se nás
                 <ArrowRight size={15} aria-hidden="true" />
               </CTAButton>
@@ -635,13 +635,13 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
             {faqs.map((faq, i) => (
               <RevealItem key={faq.q}>
                 <details open={i === 0} className="group border-b border-white/[0.08]">
-                  <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-6 font-inter text-[18px] font-medium leading-snug text-[#f0ece6] transition-colors duration-300 hover:text-[#e3c878] md:text-[19px] [&::-webkit-details-marker]:hidden">
+                  <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-6 font-body text-[18px] font-medium leading-snug text-[#f0ece6] transition-colors duration-300 hover:text-[#e3c878] md:text-[19px] [&::-webkit-details-marker]:hidden">
                     {faq.q}
                     <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/15 text-[#c9a84c] transition-[transform,background-color] duration-300 group-open:rotate-45 group-open:bg-[#c9a84c]/10">
                       <Plus size={17} aria-hidden="true" />
                     </span>
                   </summary>
-                  <p className="max-w-2xl pb-7 pr-12 font-inter text-[16px] leading-[1.75] text-text-secondary md:text-[17px]">{faq.a}</p>
+                  <p className="max-w-2xl pb-7 pr-12 font-body text-[16px] leading-[1.75] text-text-secondary md:text-[17px]">{faq.a}</p>
                 </details>
               </RevealItem>
             ))}
@@ -653,23 +653,23 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
       <section aria-labelledby="zaver" className={cn(t.container.wide, "pb-24 md:pb-32")}>
         <RevealGroup className="relative overflow-hidden border border-[#c9a84c]/30 bg-[#100d08] px-6 py-16 text-center md:px-16 md:py-24">
           <RevealItem>
-            <h2 id="zaver" className="relative mx-auto max-w-3xl font-cormorant text-[36px] font-light leading-[1.08] text-[#f6f2ea] md:text-[54px]">
+            <h2 id="zaver" className="relative mx-auto max-w-3xl font-display text-[36px] font-light leading-[1.08] text-[#f6f2ea] md:text-[54px]">
               Web pro {page.forWhom} může být hotový {days}.
             </h2>
           </RevealItem>
           <RevealItem>
-            <p className="relative mx-auto mt-5 max-w-xl font-inter text-[17px] leading-[1.7] text-[#d6cebf]">
+            <p className="relative mx-auto mt-5 max-w-xl font-body text-[17px] leading-[1.7] text-[#d6cebf]">
               Ozveme se do hodiny a navrhneme dva termíny hovoru.
             </p>
           </RevealItem>
           <RevealItem className="relative mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <CTAButton className="inline-flex items-center gap-2 bg-[#c9a84c] px-9 py-4 font-inter text-[14px] font-semibold uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968] active:scale-[0.98]">
+            <CTAButton className="inline-flex items-center gap-2 bg-[#c9a84c] px-9 py-4 font-body text-[14px] font-semibold uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968] active:scale-[0.98]">
               Chci plán a cenu webu
               <ArrowRight size={16} strokeWidth={2.2} aria-hidden="true" />
             </CTAButton>
             <Link
               href="/ukazky-webu"
-              className="inline-flex items-center border border-white/15 px-9 py-4 font-inter text-[14px] font-medium uppercase tracking-[0.1em] text-[#f0ece6] transition-colors duration-300 hover:border-[#c9a84c]/50 hover:bg-white/[0.04]"
+              className="inline-flex items-center border border-white/15 px-9 py-4 font-body text-[14px] font-medium uppercase tracking-[0.1em] text-[#f0ece6] transition-colors duration-300 hover:border-[#c9a84c]/50 hover:bg-white/[0.04]"
             >
               Ukázky webů
             </Link>
@@ -677,13 +677,13 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
         </RevealGroup>
 
         <nav aria-labelledby="obory" className="mt-20">
-          <h2 id="obory" className="font-inter text-[17px] font-semibold text-[#f0ece6]">Weby pro další obory</h2>
+          <h2 id="obory" className="font-body text-[17px] font-semibold text-[#f0ece6]">Weby pro další obory</h2>
           <ul className="mt-5 flex flex-wrap gap-2">
             {others.map((other) => (
               <li key={other.slug}>
                 <Link
                   href={`/${other.slug}`}
-                  className="group inline-flex items-center gap-1.5 border border-white/[0.08] px-3.5 py-2 font-inter text-[14px] text-text-secondary transition-colors duration-300 hover:border-[#c9a84c]/40 hover:text-[#f0ece6]"
+                  className="group inline-flex items-center gap-1.5 border border-white/[0.08] px-3.5 py-2 font-body text-[14px] text-text-secondary transition-colors duration-300 hover:border-[#c9a84c]/40 hover:text-[#f0ece6]"
                 >
                   Web pro {other.forWhom}
                   <ArrowUpRight size={13} strokeWidth={1.6} className="text-text-muted transition-colors duration-300 group-hover:text-[#c9a84c]" aria-hidden="true" />

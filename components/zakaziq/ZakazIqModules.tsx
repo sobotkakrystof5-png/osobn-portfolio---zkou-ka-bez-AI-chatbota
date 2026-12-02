@@ -210,12 +210,12 @@ export function ZakazIqModules() {
           )}
         >
           <div className="flex items-baseline gap-3">
-            <span aria-hidden="true" className="font-cormorant text-[26px] font-light leading-none lining-nums text-[#8aaee3]">
+            <span aria-hidden="true" className="font-display text-[26px] font-light leading-none lining-nums text-[#8aaee3]">
               {pad(i + 1)}
             </span>
-            <h3 className="font-inter text-[17px] font-medium text-[#f0ece6]">{m.title}</h3>
+            <h3 className="font-body text-[17px] font-medium text-[#f0ece6]">{m.title}</h3>
           </div>
-          <p className="mt-2 font-inter text-[15px] leading-[1.6] text-text-secondary">{m.text}</p>
+          <p className="mt-2 font-body text-[15px] leading-[1.6] text-text-secondary">{m.text}</p>
           {m.preview}
         </li>
       ))}

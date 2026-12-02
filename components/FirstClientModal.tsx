@@ -14,7 +14,7 @@ const services = PRICING_CATEGORIES.map((category) => ({
 })).filter((group) => group.items.length > 0);
 
 const inputCls =
-  "w-full bg-[#0e0e0e] border border-white/[0.07] text-[#f0ece6] font-inter font-normal text-base md:text-[14px] px-4 py-3 outline-none focus:border-[rgba(201,168,76,0.4)] transition-colors placeholder-text-muted";
+  "w-full bg-[#0e0e0e] border border-white/[0.07] text-[#f0ece6] font-body font-normal text-base md:text-[14px] px-4 py-3 outline-none focus:border-[rgba(201,168,76,0.4)] transition-colors placeholder-text-muted";
 
 const stepVariants = {
   enter:  { opacity: 0, x: 40  },
@@ -135,21 +135,21 @@ export default function FirstClientModal({ open, onClose }: Props) {
               transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
             >
               <div className="mb-8">
-                <h2 className="font-cormorant font-light text-[36px] md:text-[44px] text-[#f0ece6] leading-tight mb-2">
+                <h2 className="font-display font-light text-[36px] md:text-[44px] text-[#f0ece6] leading-tight mb-2">
                   Pojďme do toho společně.
                 </h2>
-                <p className="font-inter font-normal text-[14px] text-text-secondary">
+                <p className="font-body font-normal text-[14px] text-text-secondary">
                   Vyberte si službu, o kterou máte zájem, a pošlete mi poptávku.
                 </p>
               </div>
 
-              <p className="font-inter font-normal text-[11px] uppercase tracking-[0.15em] text-text-secondary mb-4">
+              <p className="font-mono font-normal text-[11px] uppercase tracking-[0.15em] text-text-secondary mb-4">
                 Vyber službu
               </p>
               <div className="space-y-5 mb-8">
                 {services.map((group) => (
                   <div key={group.group}>
-                    <p className="font-inter font-normal text-[10px] uppercase tracking-[0.12em] text-text-muted mb-2">
+                    <p className="font-body font-normal text-[10px] uppercase tracking-[0.12em] text-text-muted mb-2">
                       {group.group}
                     </p>
                     <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
@@ -169,8 +169,8 @@ export default function FirstClientModal({ open, onClose }: Props) {
                             {active && (
                               <span className="absolute top-2 right-2 w-2 h-2 rounded-full bg-[#c9a84c]" aria-hidden="true" />
                             )}
-                            <p className="font-inter font-medium text-[12px] text-[#f0ece6] mb-1">{item.name}</p>
-                            <p className="font-inter font-medium text-[13px] text-[#c9a84c]"><PriceLabel price={item.price} /></p>
+                            <p className="font-body font-medium text-[12px] text-[#f0ece6] mb-1">{item.name}</p>
+                            <p className="font-body font-medium text-[13px] text-[#c9a84c]"><PriceLabel price={item.price} /></p>
                           </button>
                         );
                       })}
@@ -181,7 +181,7 @@ export default function FirstClientModal({ open, onClose }: Props) {
 
               {needsVariant && (
                 <div className="mb-8">
-                  <p className="font-inter font-normal text-[11px] uppercase tracking-[0.15em] text-text-secondary mb-4">
+                  <p className="font-mono font-normal text-[11px] uppercase tracking-[0.15em] text-text-secondary mb-4">
                     Vyber variantu Micro Page
                   </p>
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
@@ -192,7 +192,7 @@ export default function FirstClientModal({ open, onClose }: Props) {
                           key={v}
                           type="button"
                           onClick={() => { setVariant(v); setError(null); }}
-                          className={`text-center p-3 border transition-all duration-200 font-inter text-[12px] font-medium ${
+                          className={`text-center p-3 border transition-all duration-200 font-body text-[12px] font-medium ${
                             active
                               ? "border-[#c9a84c] bg-[rgba(201,168,76,0.06)] text-[#c9a84c]"
                               : "border-white/[0.06] hover:border-white/[0.15] bg-[#0e0e0e] text-[#f0ece6]"
@@ -207,7 +207,7 @@ export default function FirstClientModal({ open, onClose }: Props) {
               )}
 
               {error && (
-                <p role="alert" className="font-inter text-[12px] text-red-400 mb-4">
+                <p role="alert" className="font-body text-[12px] text-red-400 mb-4">
                   {error}
                 </p>
               )}
@@ -215,7 +215,7 @@ export default function FirstClientModal({ open, onClose }: Props) {
               <button
                 type="button"
                 onClick={handleContinue}
-                className="w-full flex items-center justify-center gap-2 font-inter font-medium text-[13px] tracking-[0.1em] uppercase text-[#080808] bg-[#c9a84c] px-6 py-4 hover:bg-[#d4b968] transition-all duration-300"
+                className="w-full flex items-center justify-center gap-2 font-body font-medium text-[13px] tracking-[0.1em] uppercase text-[#080808] bg-[#c9a84c] px-6 py-4 hover:bg-[#d4b968] transition-all duration-300"
               >
                 Pokračovat <ArrowRight size={14} />
               </button>
@@ -245,14 +245,14 @@ export default function FirstClientModal({ open, onClose }: Props) {
                   aria-hidden="true"
                 />
                 <div className="flex-1">
-                  <p className="font-inter font-normal text-[10px] uppercase tracking-[0.15em] text-text-secondary mb-0.5">
+                  <p className="font-mono font-normal text-[10px] uppercase tracking-[0.15em] text-text-secondary mb-0.5">
                     Vybrána služba
                   </p>
-                  <p className="font-inter font-semibold text-[14px] text-[#f0ece6] mb-1">
+                  <p className="font-body font-semibold text-[14px] text-[#f0ece6] mb-1">
                     {selectedService?.name}{variant ? `: ${variant}` : ""}
                   </p>
                   <div className="flex items-center gap-3">
-                    <span className="font-inter font-medium text-[14px] text-[#c9a84c]">
+                    <span className="font-body font-medium text-[14px] text-[#c9a84c]">
                       {selectedService && <PriceLabel price={selectedService.price} />}
                     </span>
                   </div>
@@ -260,20 +260,20 @@ export default function FirstClientModal({ open, onClose }: Props) {
                 <button
                   type="button"
                   onClick={() => { setStep(0); setError(null); }}
-                  className="font-inter font-normal text-[11px] text-text-secondary hover:text-[#f0ece6] underline underline-offset-2 transition-colors shrink-0"
+                  className="font-body font-normal text-[11px] text-text-secondary hover:text-[#f0ece6] underline underline-offset-2 transition-colors shrink-0"
                 >
                   Změnit
                 </button>
               </motion.div>
 
               <form onSubmit={handleSubmit} noValidate>
-                <p className="font-inter font-normal text-[11px] uppercase tracking-[0.15em] text-text-secondary mb-4">
+                <p className="font-mono font-normal text-[11px] uppercase tracking-[0.15em] text-text-secondary mb-4">
                   Kontaktní údaje &amp; termín konzultace
                 </p>
                 <div className="space-y-3 mb-6">
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     <div>
-                      <label htmlFor="fc-date" className="block font-inter font-normal text-[11px] uppercase tracking-[0.1em] text-text-secondary mb-1.5 flex items-center gap-1.5">
+                      <label htmlFor="fc-date" className="block font-body font-normal text-[11px] uppercase tracking-[0.1em] text-text-secondary mb-1.5 flex items-center gap-1.5">
                         <Calendar size={11} className="text-[#c9a84c]" aria-hidden="true" />
                         Preferovaný datum
                       </label>
@@ -286,7 +286,7 @@ export default function FirstClientModal({ open, onClose }: Props) {
                       />
                     </div>
                     <div>
-                      <label htmlFor="fc-time" className="block font-inter font-normal text-[11px] uppercase tracking-[0.1em] text-text-secondary mb-1.5 flex items-center gap-1.5">
+                      <label htmlFor="fc-time" className="block font-body font-normal text-[11px] uppercase tracking-[0.1em] text-text-secondary mb-1.5 flex items-center gap-1.5">
                         <Clock size={11} className="text-[#c9a84c]" aria-hidden="true" />
                         Preferovaný čas
                       </label>
@@ -302,7 +302,7 @@ export default function FirstClientModal({ open, onClose }: Props) {
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     <div>
-                      <label htmlFor="fc-name" className="block font-inter font-normal text-[11px] uppercase tracking-[0.1em] text-text-secondary mb-1.5">
+                      <label htmlFor="fc-name" className="block font-body font-normal text-[11px] uppercase tracking-[0.1em] text-text-secondary mb-1.5">
                         Jméno *
                       </label>
                       <input
@@ -317,7 +317,7 @@ export default function FirstClientModal({ open, onClose }: Props) {
                       />
                     </div>
                     <div>
-                      <label htmlFor="fc-email" className="block font-inter font-normal text-[11px] uppercase tracking-[0.1em] text-text-secondary mb-1.5">
+                      <label htmlFor="fc-email" className="block font-body font-normal text-[11px] uppercase tracking-[0.1em] text-text-secondary mb-1.5">
                         Email *
                       </label>
                       <input
@@ -334,7 +334,7 @@ export default function FirstClientModal({ open, onClose }: Props) {
                   </div>
 
                   <div>
-                    <label htmlFor="fc-phone" className="block font-inter font-normal text-[11px] uppercase tracking-[0.1em] text-text-secondary mb-1.5">
+                    <label htmlFor="fc-phone" className="block font-body font-normal text-[11px] uppercase tracking-[0.1em] text-text-secondary mb-1.5">
                       Telefon <span className="normal-case text-text-muted">(volitelné)</span>
                     </label>
                     <input
@@ -350,7 +350,7 @@ export default function FirstClientModal({ open, onClose }: Props) {
                 </div>
 
                 {error && (
-                  <p role="alert" className="font-inter text-[12px] text-red-400 mb-4">
+                  <p role="alert" className="font-body text-[12px] text-red-400 mb-4">
                     {error}
                   </p>
                 )}
@@ -358,7 +358,7 @@ export default function FirstClientModal({ open, onClose }: Props) {
                 <button
                   type="submit"
                   disabled={sending}
-                  className="w-full flex items-center justify-center gap-2 font-inter font-medium text-[13px] tracking-[0.1em] uppercase text-[#080808] bg-[#c9a84c] px-6 py-4 hover:bg-[#d4b968] transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed"
+                  className="w-full flex items-center justify-center gap-2 font-body font-medium text-[13px] tracking-[0.1em] uppercase text-[#080808] bg-[#c9a84c] px-6 py-4 hover:bg-[#d4b968] transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed"
                 >
                   {sending ? (
                     <><Loader2 size={15} className="animate-spin" />Odesílám…</>
@@ -386,50 +386,50 @@ export default function FirstClientModal({ open, onClose }: Props) {
               >
                 <CheckCircle size={48} className="text-[#c9a84c]" />
               </motion.div>
-              <h2 className="font-cormorant font-light text-[36px] text-[#f0ece6]">
+              <h2 className="font-display font-light text-[36px] text-[#f0ece6]">
                 Poptávka odeslána!
               </h2>
 
               <div className="w-full border border-white/[0.06] bg-[#0e0e0e] p-4 text-left">
-                <p className="font-inter font-normal text-[10px] uppercase tracking-[0.15em] text-text-secondary mb-3">
+                <p className="font-mono font-normal text-[10px] uppercase tracking-[0.15em] text-text-secondary mb-3">
                   Souhrn poptávky
                 </p>
                 <div className="space-y-1.5">
                   <div className="flex justify-between">
-                    <span className="font-inter font-normal text-[12px] text-text-secondary">Služba</span>
-                    <span className="font-inter font-medium text-[12px] text-[#f0ece6]">{selectedService?.name}{variant ? `: ${variant}` : ""}</span>
+                    <span className="font-body font-normal text-[12px] text-text-secondary">Služba</span>
+                    <span className="font-body font-medium text-[12px] text-[#f0ece6]">{selectedService?.name}{variant ? `: ${variant}` : ""}</span>
                   </div>
                   <div className="flex justify-between">
-                    <span className="font-inter font-normal text-[12px] text-text-secondary">Cena</span>
-                    <span className="font-inter font-medium text-[12px] text-[#c9a84c]">{selectedService && <PriceLabel price={selectedService.price} />}</span>
+                    <span className="font-body font-normal text-[12px] text-text-secondary">Cena</span>
+                    <span className="font-body font-medium text-[12px] text-[#c9a84c]">{selectedService && <PriceLabel price={selectedService.price} />}</span>
                   </div>
                   {date && (
                     <div className="flex justify-between">
-                      <span className="font-inter font-normal text-[12px] text-text-secondary">Termín konzultace</span>
-                      <span className="font-inter font-medium text-[12px] text-[#f0ece6]">{date}{time ? ` v ${time}` : ""}</span>
+                      <span className="font-body font-normal text-[12px] text-text-secondary">Termín konzultace</span>
+                      <span className="font-body font-medium text-[12px] text-[#f0ece6]">{date}{time ? ` v ${time}` : ""}</span>
                     </div>
                   )}
                   <div className="flex justify-between">
-                    <span className="font-inter font-normal text-[12px] text-text-secondary">Kontakt</span>
-                    <span className="font-inter font-medium text-[12px] text-[#f0ece6]">{email}</span>
+                    <span className="font-body font-normal text-[12px] text-text-secondary">Kontakt</span>
+                    <span className="font-body font-medium text-[12px] text-[#f0ece6]">{email}</span>
                   </div>
                 </div>
               </div>
 
-              <p className="font-inter font-normal text-[15px] text-text-secondary max-w-sm leading-[1.75]">
+              <p className="font-body font-normal text-[15px] text-text-secondary max-w-sm leading-[1.75]">
                 Ozvu se ti do <span className="text-[#f0ece6]">hodiny</span> a navrhnu dva termíny hovoru. Těším se na spolupráci.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
                 <button
                   onClick={handleScrollToContact}
-                  className="flex items-center justify-center gap-2 font-inter font-medium text-[13px] tracking-[0.1em] uppercase text-[#080808] bg-[#c9a84c] px-6 py-3 hover:bg-[#d4b968] transition-all duration-300"
+                  className="flex items-center justify-center gap-2 font-body font-medium text-[13px] tracking-[0.1em] uppercase text-[#080808] bg-[#c9a84c] px-6 py-3 hover:bg-[#d4b968] transition-all duration-300"
                 >
                   Přejít na kontakt →
                 </button>
                 <button
                   onClick={handleClose}
-                  className="font-inter font-medium text-[13px] tracking-[0.1em] uppercase text-text-secondary border border-white/[0.1] px-6 py-3 hover:border-white/[0.25] hover:text-[#f0ece6] transition-all duration-300"
+                  className="font-body font-medium text-[13px] tracking-[0.1em] uppercase text-text-secondary border border-white/[0.1] px-6 py-3 hover:border-white/[0.25] hover:text-[#f0ece6] transition-all duration-300"
                 >
                   Zavřít
                 </button>

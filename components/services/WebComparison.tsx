@@ -100,7 +100,7 @@ export function WebComparison() {
         className="relative -my-6 hidden border border-[#c9a84c]/50 bg-[#120f09] md:col-start-3 md:block md:[grid-row:1/-1]"
       >
         <span className="absolute inset-x-0 top-0 h-[3px] bg-[#c9a84c]" />
-        <span className="absolute left-1/2 top-0 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap bg-[#c9a84c] px-4 py-1.5 font-inter text-[12px] font-semibold uppercase tracking-[0.14em] text-[#080808] shadow-[0_0_30px_-4px_rgba(201,168,76,0.7)]">
+        <span className="absolute left-1/2 top-0 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap bg-[#c9a84c] px-4 py-1.5 font-body text-[12px] font-semibold uppercase tracking-[0.14em] text-[#080808] shadow-[0_0_30px_-4px_rgba(201,168,76,0.7)]">
           Doporučujeme
         </span>
       </div>
@@ -108,21 +108,21 @@ export function WebComparison() {
       {/* Hlavička sloupců (jen desktop), na mobilu nese každá buňka vlastní popisek. */}
       <p
         style={at(1)}
-        className={cn(cell, "hidden items-end pb-8 font-inter text-[14px] font-medium uppercase leading-relaxed tracking-[0.14em] text-text-secondary md:col-start-1 md:flex")}
+        className={cn(cell, "hidden items-end pb-8 font-body text-[14px] font-medium uppercase leading-relaxed tracking-[0.14em] text-text-secondary md:col-start-1 md:flex")}
       >
         Co musí mít
         <br />
         každý web
       </p>
       <div style={at(1)} className={cn(cell, "hidden px-8 pb-8 pt-10 md:col-start-2 md:block")}>
-        <p className="font-cormorant text-[34px] font-normal leading-none text-[#d8d1c5]">Sami s AI</p>
-        <p className="mt-3 font-inter text-[16px] text-text-secondary">Levný start, nejistý výsledek.</p>
+        <p className="font-display text-[34px] font-normal leading-none text-[#d8d1c5]">Sami s AI</p>
+        <p className="mt-3 font-body text-[16px] text-text-secondary">Levný start, nejistý výsledek.</p>
       </div>
       <div style={at(1)} className={cn(cell, "hidden px-8 pb-8 pt-12 md:col-start-3 md:block")}>
         <p className="text-[42px] leading-none">
-          <Vizeon font="cormorant" />
+          <Vizeon font="display" />
         </p>
-        <p className="mt-4 font-inter text-[17px] font-medium text-[#e3c878]">Web, který pro vás vydělává.</p>
+        <p className="mt-4 font-body text-[17px] font-medium text-[#e3c878]">Web, který pro vás vydělává.</p>
       </div>
 
       {ROWS.map((row, index) => {
@@ -132,8 +132,8 @@ export function WebComparison() {
         return (
           <Fragment key={row.topic}>
             <div style={r} className={cn(cell, "border-t border-white/[0.1] pb-4 pt-10 md:col-start-1 md:py-8 md:pr-4")}>
-              <p className="font-inter text-[14px] font-medium tabular-nums text-[#c9a84c]">{String(index + 1).padStart(2, "0")}</p>
-              <h3 className="mt-1 font-cormorant text-[32px] font-normal leading-tight text-[#f0ece6] md:text-[34px]">{row.topic}</h3>
+              <p className="font-body text-[14px] font-medium tabular-nums text-[#c9a84c]">{String(index + 1).padStart(2, "0")}</p>
+              <h3 className="mt-1 font-display text-[32px] font-normal leading-tight text-[#f0ece6] md:text-[34px]">{row.topic}</h3>
             </div>
 
             <div
@@ -153,8 +153,8 @@ export function WebComparison() {
                 <DiyIcon size={17} strokeWidth={2.25} />
               </span>
               <div>
-                <p className="mb-1 font-inter text-[12px] font-medium uppercase tracking-[0.14em] text-text-secondary md:hidden">Sami s AI</p>
-                <p className="font-inter text-[17px] leading-[1.6] text-[#c9c1b3] md:text-[18px]">{row.diy}</p>
+                <p className="mb-1 font-body text-[12px] font-medium uppercase tracking-[0.14em] text-text-secondary md:hidden">Sami s AI</p>
+                <p className="font-body text-[17px] leading-[1.6] text-[#c9c1b3] md:text-[18px]">{row.diy}</p>
               </div>
             </div>
 
@@ -175,8 +175,8 @@ export function WebComparison() {
                 <p className="mb-1.5 text-[14px] md:hidden">
                   <Vizeon />
                 </p>
-                <p className="font-inter text-[19px] font-semibold leading-snug text-[#f6f2ea] md:text-[20px]">{row.title}</p>
-                <p className="mt-1.5 font-inter text-[16px] leading-[1.6] text-[#d6cebf] md:text-[17px]">{row.text}</p>
+                <p className="font-body text-[19px] font-semibold leading-snug text-[#f6f2ea] md:text-[20px]">{row.title}</p>
+                <p className="mt-1.5 font-body text-[16px] leading-[1.6] text-[#d6cebf] md:text-[17px]">{row.text}</p>
               </div>
             </div>
           </Fragment>
@@ -185,9 +185,9 @@ export function WebComparison() {
 
       {/* Patička: skóre obou variant, u nás navíc CTA. */}
       <div style={at(footerRow)} className={cn(cell, "hidden border-t border-white/[0.07] px-8 py-9 md:col-start-2 md:block")}>
-        <p className="font-inter text-[13px] font-medium uppercase tracking-[0.14em] text-text-secondary">Jistota výsledku</p>
+        <p className="font-body text-[13px] font-medium uppercase tracking-[0.14em] text-text-secondary">Jistota výsledku</p>
         <div className="mt-4 flex items-center gap-4">
-          <span className="font-cormorant text-[44px] leading-none lining-nums text-text-secondary">0 / {ROWS.length}</span>
+          <span className="font-display text-[44px] leading-none lining-nums text-text-secondary">0 / {ROWS.length}</span>
           <ScoreDots filled={0} />
         </div>
       </div>
@@ -198,12 +198,12 @@ export function WebComparison() {
           "mt-8 border border-[#c9a84c]/45 bg-[#100d08] p-6 md:col-start-3 md:mt-0 md:border-0 md:border-t md:border-[#c9a84c]/20 md:bg-transparent md:px-8 md:pb-10 md:pt-9"
         )}
       >
-        <p className="font-inter text-[13px] font-medium uppercase tracking-[0.14em] text-[#e3c878]">Jistota výsledku</p>
+        <p className="font-body text-[13px] font-medium uppercase tracking-[0.14em] text-[#e3c878]">Jistota výsledku</p>
         <div className="mt-4 flex items-center gap-4">
-          <span className="text-[#c9a84c] font-cormorant text-[44px] leading-none lining-nums">{ROWS.length} / {ROWS.length}</span>
+          <span className="text-[#c9a84c] font-display text-[44px] leading-none lining-nums">{ROWS.length} / {ROWS.length}</span>
           <ScoreDots filled={ROWS.length} />
         </div>
-        <CTAButton className="mt-7 flex w-full items-center justify-center bg-[#c9a84c] px-6 py-4 font-inter text-[14px] font-semibold uppercase tracking-[0.1em] text-[#080808] transition-all duration-300 hover:bg-[#d4b968]">
+        <CTAButton className="mt-7 flex w-full items-center justify-center bg-[#c9a84c] px-6 py-4 font-body text-[14px] font-semibold uppercase tracking-[0.1em] text-[#080808] transition-all duration-300 hover:bg-[#d4b968]">
           Chci web, který prodává →
         </CTAButton>
       </div>

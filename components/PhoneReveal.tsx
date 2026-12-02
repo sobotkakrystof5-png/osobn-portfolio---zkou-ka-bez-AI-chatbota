@@ -27,7 +27,7 @@ export default function PhoneReveal({ iconSize = 13, textSize = 13 }: { iconSize
     }
   };
 
-  const textClass = `font-inter font-normal ${textSize === 14 ? "text-[14px]" : "text-[13px]"} text-text-secondary group-hover:text-[#f0ece6] transition-colors duration-300`;
+  const textClass = `font-body font-normal ${textSize === 14 ? "text-[14px]" : "text-[13px]"} text-text-secondary group-hover:text-[#f0ece6] transition-colors duration-300`;
 
   if (phone) {
     return (

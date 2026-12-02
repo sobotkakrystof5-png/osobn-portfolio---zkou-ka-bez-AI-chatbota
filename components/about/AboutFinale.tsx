@@ -43,19 +43,19 @@ export default function AboutFinale() {
           viewport={viewport}
           className="lg:col-span-7"
         >
-          <motion.h2 variants={reveal} id="u-toho-nadpis" className="font-cormorant text-[46px] font-light leading-[1] text-[#f0ece6] md:text-[76px]">
+          <motion.h2 variants={reveal} id="u-toho-nadpis" className="font-display text-[46px] font-light leading-[1] text-[#f0ece6] md:text-[76px]">
             Chcete být u toho?
           </motion.h2>
-          <motion.p variants={reveal} className="mt-7 max-w-xl font-inter text-[17px] leading-[1.7] text-[#f0ece6]/90 md:text-[19px]">
+          <motion.p variants={reveal} className="mt-7 max-w-xl font-body text-[17px] leading-[1.7] text-[#f0ece6]/90 md:text-[19px]">
             Hledáte web, který vám přivede zákazníky, nebo místo v týmu, který teprve roste? Napište, odpovídám do hodiny.
           </motion.p>
           <motion.div variants={reveal} className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-5">
-            <CTAButton className="inline-flex bg-[#c9a84c] px-8 py-4 font-inter text-[14px] font-medium text-[#080808] transition-colors duration-300 hover:bg-[#d4b968]">
+            <CTAButton className="inline-flex bg-[#c9a84c] px-8 py-4 font-body text-[14px] font-medium text-[#080808] transition-colors duration-300 hover:bg-[#d4b968]">
               Chci plán a cenu →
             </CTAButton>
             <Link
               href="/kontakt"
-              className="group inline-flex items-center gap-2 font-inter text-[15px] font-medium text-[#f0ece6] transition-colors duration-300 hover:text-[#c9a84c]"
+              className="group inline-flex items-center gap-2 font-body text-[15px] font-medium text-[#f0ece6] transition-colors duration-300 hover:text-[#c9a84c]"
             >
               Chci do týmu
               <ArrowRight size={16} aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1" />
@@ -64,7 +64,7 @@ export default function AboutFinale() {
         </motion.div>
 
         <motion.div variants={reveal} initial="hidden" whileInView="visible" viewport={viewport} className="bg-[#0f0d0a] p-8 md:p-10 lg:col-span-5">
-          <p className="font-cormorant text-[34px] font-light leading-none text-[#f0ece6]">Kryštof</p>
+          <p className="font-display text-[34px] font-light leading-none text-[#f0ece6]">Kryštof</p>
           <svg viewBox="0 0 220 36" fill="none" aria-hidden="true" className="mt-1 h-8 w-52 text-[#c9a84c]">
             <motion.path
               variants={reduced ? flourishStill : flourish}
@@ -77,10 +77,10 @@ export default function AboutFinale() {
               strokeLinecap="round"
             />
           </svg>
-          <p className="mt-2 font-inter text-[14px] text-text-secondary">
+          <p className="mt-2 font-body text-[14px] text-text-secondary">
             zakladatel <Vizeon /> a <Alteno />
           </p>
-          <p className="mt-8 font-inter text-[15px] leading-[1.7] text-[#f0ece6]/85">
+          <p className="mt-8 font-body text-[15px] leading-[1.7] text-[#f0ece6]/85">
             Automatizaci a umělou inteligenci pro firmy řeší{" "}
             <a href={altenoUrl("/", "o-mne")} target="_blank" rel="noopener" className={t.link}>
               <Alteno /> ↗

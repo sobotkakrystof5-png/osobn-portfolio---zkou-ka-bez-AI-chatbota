@@ -122,7 +122,7 @@ export default function NavDropdown({ label, href, items }: NavGroup) {
       <Link
         href={href}
         onClick={() => setOpen(false)}
-        className={`font-inter font-normal text-[12px] tracking-[0.08em] hover:text-[#f0ece6] transition-colors duration-300 uppercase whitespace-nowrap ${
+        className={`font-body font-normal text-[12px] tracking-[0.08em] hover:text-[#f0ece6] transition-colors duration-300 uppercase whitespace-nowrap ${
           open ? "text-[#f0ece6]" : "text-text-secondary"
         }`}
       >
@@ -166,7 +166,7 @@ export default function NavDropdown({ label, href, items }: NavGroup) {
                 <Link
                   href={item.href}
                   onClick={() => setOpen(false)}
-                  className="flex items-center gap-2 px-3 py-2 font-inter font-normal text-[12px] uppercase tracking-[0.08em] whitespace-nowrap text-text-secondary transition-colors duration-300 hover:text-[#f0ece6] hover:bg-white/[0.04] focus-visible:text-[#f0ece6] focus-visible:bg-white/[0.04]"
+                  className="flex items-center gap-2 px-3 py-2 font-body font-normal text-[12px] uppercase tracking-[0.08em] whitespace-nowrap text-text-secondary transition-colors duration-300 hover:text-[#f0ece6] hover:bg-white/[0.04] focus-visible:text-[#f0ece6] focus-visible:bg-white/[0.04]"
                 >
                   {item.label}
                   {item.comingSoon ? (

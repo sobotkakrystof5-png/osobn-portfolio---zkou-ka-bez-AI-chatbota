@@ -58,7 +58,7 @@ export default function HeroA() {
           <div className="grid w-full grid-cols-[minmax(0,1fr)] items-center gap-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-20">
             <div>
               <SplitHeadline size="half" />
-              <motion.p {...rise(0.3)} className="mt-7 max-w-xl font-inter text-[17px] leading-[1.75] text-text-secondary md:text-[18px]">
+              <motion.p {...rise(0.3)} className="mt-7 max-w-xl font-body text-[17px] leading-[1.75] text-text-secondary md:text-[18px]">
                 {HERO_LEAD}
               </motion.p>
               <motion.div {...rise(0.4)}>
@@ -131,7 +131,7 @@ export default function HeroA() {
                     >
                       <span
                         className={cn(
-                          "font-inter text-[13px] transition-colors duration-300",
+                          "font-body text-[13px] transition-colors duration-300",
                           isActive ? "text-[#f0ece6]" : "text-text-muted group-hover:text-[#f0ece6]"
                         )}
                       >
@@ -159,8 +159,8 @@ export default function HeroA() {
                 className="relative mt-8 border border-[#c9a84c]/30 bg-[#0d0c09] md:absolute md:-left-10 md:bottom-[92px] md:mt-0 md:w-[300px] md:shadow-[0_30px_70px_-20px_rgba(0,0,0,0.95)]"
               >
                 <div className="flex items-center justify-between border-b border-white/[0.06] px-4 py-3">
-                  <span className="font-inter text-[13px] text-[#f0ece6]">Mezitím na webu</span>
-                  <span className="flex items-center gap-2 font-inter text-[12px] text-text-muted">
+                  <span className="font-body text-[13px] text-[#f0ece6]">Mezitím na webu</span>
+                  <span className="flex items-center gap-2 font-body text-[12px] text-text-muted">
                     <span className="relative flex h-2 w-2">
                       <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#c9a84c] opacity-60 motion-reduce:animate-none" />
                       <span className="relative inline-flex h-2 w-2 rounded-full bg-[#c9a84c]" />
@@ -189,8 +189,8 @@ export default function HeroA() {
                           <Icon size={14} strokeWidth={2} />
                         </span>
                         <span className="min-w-0">
-                          <span className="block truncate font-inter text-[13.5px] text-[#f0ece6]">{event.title}</span>
-                          <span className="block truncate font-inter text-[12px] text-text-muted">{event.sub}</span>
+                          <span className="block truncate font-body text-[13.5px] text-[#f0ece6]">{event.title}</span>
+                          <span className="block truncate font-body text-[12px] text-text-muted">{event.sub}</span>
                         </span>
                       </motion.li>
                     );

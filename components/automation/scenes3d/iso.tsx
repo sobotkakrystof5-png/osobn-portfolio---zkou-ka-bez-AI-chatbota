@@ -213,12 +213,12 @@ export function Tag({
         fontSize={size}
         fontWeight={500}
         fill={style.text}
-        className="font-inter"
+        className="font-body"
       >
         {label}
       </text>
       {sub ? (
-        <text x={left + 11 + iconSpace} y={top + size * 2.35 + 6} fontSize={subSize} fill={style.text} opacity={0.72} className="font-inter">
+        <text x={left + 11 + iconSpace} y={top + size * 2.35 + 6} fontSize={subSize} fill={style.text} opacity={0.72} className="font-body">
           {sub}
         </text>
       ) : null}

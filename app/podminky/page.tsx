@@ -20,13 +20,13 @@ export default function PodminkyPage() {
             <span className="font-cormorant font-light text-[22px] tracking-widest text-[#f0ece6] group-hover:text-[#c9a84c] transition-colors duration-300">
               VIZEON
             </span>
-            <span className="font-inter font-normal text-[9px] uppercase tracking-[0.25em] text-text-muted">
+            <span className="font-body font-normal text-[9px] uppercase tracking-[0.25em] text-text-muted">
               Vize. Vývoj. Výsledky.
             </span>
           </Link>
           <Link
             href="/"
-            className="font-inter font-normal text-[12px] tracking-[0.08em] uppercase text-text-secondary hover:text-[#f0ece6] transition-colors duration-300"
+            className="font-body font-normal text-[12px] tracking-[0.08em] uppercase text-text-secondary hover:text-[#f0ece6] transition-colors duration-300"
           >
             ← Zpět na web
           </Link>
@@ -36,21 +36,21 @@ export default function PodminkyPage() {
       {/* Content */}
       <main className="max-w-4xl mx-auto px-6 md:px-12 py-16 md:py-24">
         {/* Page label */}
-        <p className="font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c] mb-4">
+        <p className="font-mono font-normal text-[11px] uppercase tracking-[0.14em] text-[#c9a84c] mb-4">
           Právní dokumenty
         </p>
-        <h1 className="font-cormorant font-light text-[36px] md:text-[56px] leading-[1.1] text-[#f0ece6] mb-3">
+        <h1 className="font-display font-light text-[36px] md:text-[56px] leading-[1.1] text-[#f0ece6] mb-3">
           Obchodní podmínky
         </h1>
-        <p className="font-inter font-normal text-[13px] text-text-muted mb-14">
+        <p className="font-body font-normal text-[13px] text-text-muted mb-14">
           Platnost od 1. 1. 2026 · Tyto obchodní podmínky upravují vztahy mezi poskytovatelem a klientem.
         </p>
 
-        <div className="space-y-12 font-inter font-normal text-[14px] text-text-secondary leading-[1.85]">
+        <div className="space-y-12 font-body font-normal text-[14px] text-text-secondary leading-[1.85]">
 
           {/* Section 1 */}
           <section aria-labelledby="poskytovatel">
-            <h2 id="poskytovatel" className="font-cormorant font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
+            <h2 id="poskytovatel" className="font-display font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
               1. Identifikace poskytovatele
             </h2>
             <p>
@@ -76,7 +76,7 @@ export default function PodminkyPage() {
 
           {/* Section 2 */}
           <section aria-labelledby="predmet">
-            <h2 id="predmet" className="font-cormorant font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
+            <h2 id="predmet" className="font-display font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
               2. Předmět smlouvy a rozsah služeb
             </h2>
             <p>
@@ -98,7 +98,7 @@ export default function PodminkyPage() {
 
           {/* Section 3 */}
           <section aria-labelledby="vznik-smlouvy">
-            <h2 id="vznik-smlouvy" className="font-cormorant font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
+            <h2 id="vznik-smlouvy" className="font-display font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
               3. Vznik smluvního vztahu
             </h2>
             <p>
@@ -120,7 +120,7 @@ export default function PodminkyPage() {
 
           {/* Section 4 */}
           <section aria-labelledby="platebni">
-            <h2 id="platebni" className="font-cormorant font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
+            <h2 id="platebni" className="font-display font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
               4. Platební podmínky
             </h2>
             <p>Cena za Služby je splatná ve dvou splátkách:</p>
@@ -149,7 +149,7 @@ export default function PodminkyPage() {
 
           {/* Section 5 */}
           <section aria-labelledby="terminy">
-            <h2 id="terminy" className="font-cormorant font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
+            <h2 id="terminy" className="font-display font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
               5. Termíny dodání
             </h2>
             <p>
@@ -167,7 +167,7 @@ export default function PodminkyPage() {
 
           {/* Section 6 */}
           <section aria-labelledby="autorska-prava">
-            <h2 id="autorska-prava" className="font-cormorant font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
+            <h2 id="autorska-prava" className="font-display font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
               6. Autorská práva a licence
             </h2>
             <p>
@@ -200,7 +200,7 @@ export default function PodminkyPage() {
 
           {/* Section 7 */}
           <section aria-labelledby="reklamace">
-            <h2 id="reklamace" className="font-cormorant font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
+            <h2 id="reklamace" className="font-display font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
               7. Reklamace a záruky
             </h2>
             <p>
@@ -234,7 +234,7 @@ export default function PodminkyPage() {
 
           {/* Section 8 */}
           <section aria-labelledby="odstoupeni">
-            <h2 id="odstoupeni" className="font-cormorant font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
+            <h2 id="odstoupeni" className="font-display font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
               8. Odstoupení od smlouvy
             </h2>
             <p>
@@ -265,7 +265,7 @@ export default function PodminkyPage() {
 
           {/* Section 9 */}
           <section aria-labelledby="hosting-sprava">
-            <h2 id="hosting-sprava" className="font-cormorant font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
+            <h2 id="hosting-sprava" className="font-display font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
               9. Hosting a technická správa
             </h2>
             <p>
@@ -328,7 +328,7 @@ export default function PodminkyPage() {
 
           {/* Section 10 */}
           <section aria-labelledby="spory">
-            <h2 id="spory" className="font-cormorant font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
+            <h2 id="spory" className="font-display font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
               10. Řešení sporů
             </h2>
             <p>
@@ -344,7 +344,7 @@ export default function PodminkyPage() {
 
           {/* Section 11 */}
           <section aria-labelledby="zaverecna">
-            <h2 id="zaverecna" className="font-cormorant font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
+            <h2 id="zaverecna" className="font-display font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
               11. Závěrečná ustanovení
             </h2>
             <p>
@@ -379,7 +379,7 @@ export default function PodminkyPage() {
         <div className="mt-16 pt-8 border-t border-white/[0.05]">
           <Link
             href="/"
-            className="font-inter font-normal text-[12px] tracking-[0.08em] uppercase text-text-secondary hover:text-[#f0ece6] transition-colors duration-300"
+            className="font-body font-normal text-[12px] tracking-[0.08em] uppercase text-text-secondary hover:text-[#f0ece6] transition-colors duration-300"
           >
             ← Zpět na úvodní stránku
           </Link>
@@ -389,20 +389,20 @@ export default function PodminkyPage() {
       {/* Minimal footer */}
       <footer className="border-t border-white/[0.05]">
         <div className="max-w-4xl mx-auto px-6 md:px-12 py-8 flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p className="font-inter font-normal text-[12px] text-text-muted">
+          <p className="font-body font-normal text-[12px] text-text-muted">
             © 2026 <Vizeon />, Kryštof. Všechna práva vyhrazena.
           </p>
           <div className="flex items-center gap-4">
             <Link
               href="/gdpr"
-              className="font-inter font-normal text-[12px] text-text-muted hover:text-text-secondary transition-colors duration-300"
+              className="font-body font-normal text-[12px] text-text-muted hover:text-text-secondary transition-colors duration-300"
             >
               Ochrana osobních údajů
             </Link>
-            <span className="font-inter font-normal text-[12px] text-text-muted" aria-hidden="true">·</span>
+            <span className="font-body font-normal text-[12px] text-text-muted" aria-hidden="true">·</span>
             <Link
               href="/podminky"
-              className="font-inter font-normal text-[12px] text-[#c9a84c]"
+              className="font-body font-normal text-[12px] text-[#c9a84c]"
               aria-current="page"
             >
               Obchodní podmínky

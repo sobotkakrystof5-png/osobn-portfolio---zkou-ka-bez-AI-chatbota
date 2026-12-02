@@ -84,7 +84,7 @@ export function ManualVsAuto() {
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -6 }}
               transition={{ duration: 0.3 }}
-              className="font-inter text-[15px] font-medium text-[#f0ece6]"
+              className="font-body text-[15px] font-medium text-[#f0ece6]"
             >
               {auto ? "Všechno běží samo" : "5 věcí čeká na vás"}
             </motion.p>
@@ -101,7 +101,7 @@ export function ManualVsAuto() {
               aria-pressed={auto === option.value}
               onClick={() => choose(option.value)}
               className={cn(
-                "px-3.5 py-2 font-inter text-[13px] transition-colors duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a84c]/60",
+                "px-3.5 py-2 font-body text-[13px] transition-colors duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a84c]/60",
                 auto === option.value ? "bg-[#c9a84c] text-[#080808]" : "text-text-secondary hover:text-[#f0ece6]"
               )}
             >
@@ -118,7 +118,7 @@ export function ManualVsAuto() {
               key={row.moment}
               className="grid gap-3 border-b border-white/[0.05] px-5 py-5 last:border-b-0 sm:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] sm:items-center sm:gap-6 md:px-8"
             >
-              <span className="font-inter text-[15px] text-text-secondary">{row.moment}</span>
+              <span className="font-body text-[15px] text-text-secondary">{row.moment}</span>
 
               <div className="relative min-h-[28px] pl-14 sm:pl-0">
                 <AnimatePresence mode="wait" initial={false}>
@@ -128,7 +128,7 @@ export function ManualVsAuto() {
                     animate={{ opacity: 1, x: 0 }}
                     exit={reduced ? { opacity: 0, transition: { duration: 0 } } : { opacity: 0, x: auto ? -14 : 14 }}
                     transition={{ duration: 0.35, delay: reduced ? 0 : index * 0.07, ease: EASE }}
-                    className="flex items-center gap-3 font-inter text-[15px] leading-snug"
+                    className="flex items-center gap-3 font-body text-[15px] leading-snug"
                   >
                     {auto ? (
                       <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#c9a84c]" aria-hidden="true">

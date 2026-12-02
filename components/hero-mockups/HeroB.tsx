@@ -26,7 +26,7 @@ export default function HeroB() {
               <SplitHeadline size="wide" />
             </div>
             <div className="lg:col-span-5 lg:pb-1">
-              <motion.p {...rise(0.3)} className="font-inter text-[17px] leading-[1.75] text-text-secondary">
+              <motion.p {...rise(0.3)} className="font-body text-[17px] leading-[1.75] text-text-secondary">
                 {HERO_LEAD}
               </motion.p>
               <motion.div {...rise(0.4)}>
@@ -65,10 +65,10 @@ export default function HeroB() {
                       </div>
                     </div>
                     <div className="mt-3.5 flex items-baseline justify-between gap-4">
-                      <span className="truncate font-inter text-[15px] text-[#f0ece6] transition-colors duration-300 group-hover/card:text-[#c9a84c]">
+                      <span className="truncate font-body text-[15px] text-[#f0ece6] transition-colors duration-300 group-hover/card:text-[#c9a84c]">
                         {brandText(item.title)}
                       </span>
-                      <span className="shrink-0 font-inter text-[13px] text-text-muted">{item.kind}</span>
+                      <span className="shrink-0 font-body text-[13px] text-text-muted">{item.kind}</span>
                     </div>
                   </Link>
                 </li>
@@ -84,7 +84,7 @@ export default function HeroB() {
           <motion.div {...rise(0.65)}>
             <Link
               href="/ukazky-webu"
-              className="inline-flex items-center gap-2 font-inter text-[14px] text-[#f0ece6] transition-colors duration-300 hover:text-[#c9a84c]"
+              className="inline-flex items-center gap-2 font-body text-[14px] text-[#f0ece6] transition-colors duration-300 hover:text-[#c9a84c]"
             >
               Všechny projekty <ArrowRight size={15} aria-hidden="true" />
             </Link>

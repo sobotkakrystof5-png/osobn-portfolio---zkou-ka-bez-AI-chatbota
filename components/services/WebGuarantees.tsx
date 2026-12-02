@@ -28,7 +28,7 @@ function GuaranteeSeal({ className }: { className?: string }) {
       <circle cx="100" cy="100" r="97" stroke="#c9a84c" strokeOpacity="0.35" />
       <circle cx="100" cy="100" r="64" stroke="#c9a84c" strokeOpacity="0.5" />
       <circle cx="100" cy="100" r="58" fill="#c9a84c" fillOpacity="0.1" />
-      <text fill="#c9a84c" fontSize="12" fontWeight="500" className="font-inter uppercase">
+      <text fill="#c9a84c" fontSize="12" fontWeight="500" className="font-body uppercase">
         <textPath href="#garance-pecet-kruh" textLength="490" lengthAdjust="spacing">
           Náš zákazník, náš pán · Garance výsledku ·
         </textPath>
@@ -50,13 +50,13 @@ export function WebGuaranteeBand() {
         <div>
           <GuaranteeSeal className="mb-10 w-[128px] md:w-[156px]" />
           <p className={cn(t.eyebrow, "mb-4")}>Co vám garantujeme</p>
-          <h2 id="garance" className="font-cormorant font-light text-[40px] leading-[1.05] text-[#f0ece6] md:text-[60px]">
+          <h2 id="garance" className="font-display font-light text-[40px] leading-[1.05] text-[#f0ece6] md:text-[60px]">
             Platíte za <span className="italic">výsledek,</span> ne za hodiny.
           </h2>
           <p className={cn(t.lead, "mt-6 max-w-md")}>
             Na projektu pracujeme do vaší úplné spokojenosti. Spokojenost zákazníků je pro nás zásadní.
           </p>
-          <CTAButton className="mt-9 inline-flex bg-[#c9a84c] px-8 py-4 font-inter font-medium text-[13px] uppercase tracking-[0.1em] text-[#080808] transition-all duration-300 hover:bg-[#d4b968]">
+          <CTAButton className="mt-9 inline-flex bg-[#c9a84c] px-8 py-4 font-body font-medium text-[13px] uppercase tracking-[0.1em] text-[#080808] transition-all duration-300 hover:bg-[#d4b968]">
             Chci plán a cenu webu →
           </CTAButton>
         </div>
@@ -68,8 +68,8 @@ export function WebGuaranteeBand() {
               className="border border-[#c9a84c]/20 bg-[#080808]/70 p-6"
             >
               <Check size={20} strokeWidth={2.25} className="mb-4 text-[#c9a84c]" aria-hidden="true" />
-              <h3 className="font-inter font-medium text-[17px] text-[#f0ece6]">{title}</h3>
-              <p className="mt-2 font-inter font-normal text-[14px] leading-[1.65] text-text-secondary">{text}</p>
+              <h3 className="font-body font-medium text-[17px] text-[#f0ece6]">{title}</h3>
+              <p className="mt-2 font-body font-normal text-[14px] leading-[1.65] text-text-secondary">{text}</p>
             </li>
           ))}
         </ul>

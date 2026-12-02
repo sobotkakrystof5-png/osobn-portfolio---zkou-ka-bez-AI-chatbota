@@ -12,21 +12,21 @@ export default function NotFound() {
   return (
     <div className="min-h-screen bg-[#080808] flex flex-col items-center justify-center px-6 text-center relative overflow-hidden">
 
-      <p className="font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c] mb-6 relative">
+      <p className="font-mono font-normal text-[11px] uppercase tracking-[0.14em] text-[#c9a84c] mb-6 relative">
         Chyba 404
       </p>
-      <h1 className="font-cormorant font-light text-[100px] md:text-[160px] leading-none text-[#f0ece6] mb-4 relative" style={{ opacity: 0.12 }}>
+      <h1 className="font-display font-light text-[100px] md:text-[160px] leading-none text-[#f0ece6] mb-4 relative" style={{ opacity: 0.12 }}>
         404
       </h1>
-      <h2 className="font-cormorant font-light text-[32px] md:text-[48px] leading-[1.1] text-[#f0ece6] mb-4 relative -mt-8 md:-mt-12">
+      <h2 className="font-display font-light text-[32px] md:text-[48px] leading-[1.1] text-[#f0ece6] mb-4 relative -mt-8 md:-mt-12">
         Stránka nenalezena.
       </h2>
-      <p className="font-inter font-normal text-[15px] text-text-secondary mb-10 max-w-sm relative leading-[1.75]">
+      <p className="font-body font-normal text-[15px] text-text-secondary mb-10 max-w-sm relative leading-[1.75]">
         Tato stránka neexistuje nebo byla přesunuta.
       </p>
       <Link
         href="/"
-        className="font-inter font-medium text-[13px] tracking-[0.1em] uppercase text-[#080808] bg-[#c9a84c] px-8 py-4 hover:bg-[#d4b968] transition-all duration-300 relative"
+        className="font-body font-medium text-[13px] tracking-[0.1em] uppercase text-[#080808] bg-[#c9a84c] px-8 py-4 hover:bg-[#d4b968] transition-all duration-300 relative"
       >
         ← Zpět na hlavní stránku
       </Link>

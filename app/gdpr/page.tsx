@@ -20,13 +20,13 @@ export default function GdprPage() {
             <span className="font-cormorant font-light text-[22px] tracking-widest text-[#f0ece6] group-hover:text-[#c9a84c] transition-colors duration-300">
               VIZEON
             </span>
-            <span className="font-inter font-normal text-[9px] uppercase tracking-[0.25em] text-text-muted">
+            <span className="font-body font-normal text-[9px] uppercase tracking-[0.25em] text-text-muted">
               Vize. Vývoj. Výsledky.
             </span>
           </Link>
           <Link
             href="/"
-            className="font-inter font-normal text-[12px] tracking-[0.08em] uppercase text-text-secondary hover:text-[#f0ece6] transition-colors duration-300"
+            className="font-body font-normal text-[12px] tracking-[0.08em] uppercase text-text-secondary hover:text-[#f0ece6] transition-colors duration-300"
           >
             ← Zpět na web
           </Link>
@@ -36,21 +36,21 @@ export default function GdprPage() {
       {/* Content */}
       <main className="max-w-4xl mx-auto px-6 md:px-12 py-16 md:py-24">
         {/* Page label */}
-        <p className="font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c] mb-4">
+        <p className="font-mono font-normal text-[11px] uppercase tracking-[0.14em] text-[#c9a84c] mb-4">
           Právní dokumenty
         </p>
-        <h1 className="font-cormorant font-light text-[36px] md:text-[56px] leading-[1.1] text-[#f0ece6] mb-3">
+        <h1 className="font-display font-light text-[36px] md:text-[56px] leading-[1.1] text-[#f0ece6] mb-3">
           Ochrana osobních údajů
         </h1>
-        <p className="font-inter font-normal text-[13px] text-text-muted mb-14">
+        <p className="font-body font-normal text-[13px] text-text-muted mb-14">
           Platnost od 1. 1. 2026 · Ve smyslu nařízení EU 2016/679 (GDPR) a zákona č. 110/2019 Sb.
         </p>
 
-        <div className="space-y-12 font-inter font-normal text-[14px] text-text-secondary leading-[1.85]">
+        <div className="space-y-12 font-body font-normal text-[14px] text-text-secondary leading-[1.85]">
 
           {/* Section 1 */}
           <section aria-labelledby="spravce">
-            <h2 id="spravce" className="font-cormorant font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
+            <h2 id="spravce" className="font-display font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
               1. Správce osobních údajů
             </h2>
             <p>
@@ -70,7 +70,7 @@ export default function GdprPage() {
 
           {/* Section 2 */}
           <section aria-labelledby="jake-udaje">
-            <h2 id="jake-udaje" className="font-cormorant font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
+            <h2 id="jake-udaje" className="font-display font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
               2. Jaké osobní údaje zpracováváme
             </h2>
             <p>
@@ -91,7 +91,7 @@ export default function GdprPage() {
 
           {/* Section 3 */}
           <section aria-labelledby="ucel">
-            <h2 id="ucel" className="font-cormorant font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
+            <h2 id="ucel" className="font-display font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
               3. Účel zpracování
             </h2>
             <p>
@@ -110,7 +110,7 @@ export default function GdprPage() {
 
           {/* Section 4 */}
           <section aria-labelledby="pravni-zaklad">
-            <h2 id="pravni-zaklad" className="font-cormorant font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
+            <h2 id="pravni-zaklad" className="font-display font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
               4. Právní základ zpracování
             </h2>
             <p>
@@ -132,7 +132,7 @@ export default function GdprPage() {
 
           {/* Section 5 */}
           <section aria-labelledby="doba-uchovani">
-            <h2 id="doba-uchovani" className="font-cormorant font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
+            <h2 id="doba-uchovani" className="font-display font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
               5. Doba uchování osobních údajů
             </h2>
             <p>
@@ -153,7 +153,7 @@ export default function GdprPage() {
 
           {/* Section 6 */}
           <section aria-labelledby="prijemci">
-            <h2 id="prijemci" className="font-cormorant font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
+            <h2 id="prijemci" className="font-display font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
               6. Příjemci osobních údajů
             </h2>
             <p>
@@ -183,7 +183,7 @@ export default function GdprPage() {
 
           {/* Section 7 */}
           <section aria-labelledby="prava">
-            <h2 id="prava" className="font-cormorant font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
+            <h2 id="prava" className="font-display font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
               7. Vaše práva jakožto subjektu údajů
             </h2>
             <p>V souladu s GDPR máte vůči nám následující práva:</p>
@@ -231,7 +231,7 @@ export default function GdprPage() {
 
           {/* Section 8 */}
           <section aria-labelledby="kontakt-prava">
-            <h2 id="kontakt-prava" className="font-cormorant font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
+            <h2 id="kontakt-prava" className="font-display font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
               8. Jak uplatnit svá práva
             </h2>
             <p>
@@ -259,7 +259,7 @@ export default function GdprPage() {
 
           {/* Section 9 */}
           <section aria-labelledby="cookies">
-            <h2 id="cookies" className="font-cormorant font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
+            <h2 id="cookies" className="font-display font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
               9. Cookies a analytika
             </h2>
             <p>
@@ -280,7 +280,7 @@ export default function GdprPage() {
 
           {/* Section 10 */}
           <section aria-labelledby="zmeny">
-            <h2 id="zmeny" className="font-cormorant font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
+            <h2 id="zmeny" className="font-display font-light text-[24px] md:text-[32px] text-[#f0ece6] mb-4">
               10. Změny dokumentu
             </h2>
             <p>
@@ -300,7 +300,7 @@ export default function GdprPage() {
         <div className="mt-16 pt-8 border-t border-white/[0.05]">
           <Link
             href="/"
-            className="font-inter font-normal text-[12px] tracking-[0.08em] uppercase text-text-secondary hover:text-[#f0ece6] transition-colors duration-300"
+            className="font-body font-normal text-[12px] tracking-[0.08em] uppercase text-text-secondary hover:text-[#f0ece6] transition-colors duration-300"
           >
             ← Zpět na úvodní stránku
           </Link>
@@ -310,21 +310,21 @@ export default function GdprPage() {
       {/* Minimal footer */}
       <footer className="border-t border-white/[0.05]">
         <div className="max-w-4xl mx-auto px-6 md:px-12 py-8 flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p className="font-inter font-normal text-[12px] text-text-muted">
+          <p className="font-body font-normal text-[12px] text-text-muted">
             © 2026 <Vizeon />, Kryštof. Všechna práva vyhrazena.
           </p>
           <div className="flex items-center gap-4">
             <Link
               href="/gdpr"
-              className="font-inter font-normal text-[12px] text-[#c9a84c]"
+              className="font-body font-normal text-[12px] text-[#c9a84c]"
               aria-current="page"
             >
               Ochrana osobních údajů
             </Link>
-            <span className="font-inter font-normal text-[12px] text-text-muted" aria-hidden="true">·</span>
+            <span className="font-body font-normal text-[12px] text-text-muted" aria-hidden="true">·</span>
             <Link
               href="/podminky"
-              className="font-inter font-normal text-[12px] text-text-muted hover:text-text-secondary transition-colors duration-300"
+              className="font-body font-normal text-[12px] text-text-muted hover:text-text-secondary transition-colors duration-300"
             >
               Obchodní podmínky
             </Link>

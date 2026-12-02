@@ -13,7 +13,7 @@ export function AnswerBox({ answer }: { answer: string }) {
   return (
     <aside aria-label="Stručná odpověď" className="glass-panel mb-10 p-5 md:p-7">
       <p className={cn(t.eyebrow, "mb-3")}>Stručná odpověď</p>
-      <p className="font-inter text-[16px] leading-[1.75] text-[#f0ece6] md:text-[17px]">
+      <p className="font-body text-[16px] leading-[1.75] text-[#f0ece6] md:text-[17px]">
         {brandText(answer)}
       </p>
     </aside>
@@ -61,16 +61,16 @@ export function AuthorNote() {
   return (
     <aside aria-label="Autor článku" className="glass-panel mt-14 flex items-start gap-4 p-5 md:p-6">
       <span
-        className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-[#c9a84c]/40 font-cormorant text-[18px] font-light text-[#c9a84c]"
+        className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-[#c9a84c]/40 font-display text-[18px] font-light text-[#c9a84c]"
         aria-hidden="true"
       >
         K
       </span>
       <div>
-        <p className="font-inter text-[14px] font-medium text-[#f0ece6]">
+        <p className="font-body text-[14px] font-medium text-[#f0ece6]">
           Kryštof, zakladatel <Vizeon /> a <Alteno />
         </p>
-        <p className="mt-1.5 font-inter text-[14px] leading-[1.7] text-text-secondary">
+        <p className="mt-1.5 font-body text-[14px] leading-[1.7] text-text-secondary">
           Programuje od 14 let a od května 2026 dokončil přes 15 projektů.{" "}
           <Link href="/o-mne" className={t.link}>
             Víc o mně
@@ -105,13 +105,13 @@ export function RelatedPosts({
             href={`/blog/${p.slug}`}
             className="group glass-panel glass-panel-hover flex flex-col p-5"
           >
-            <span className="font-inter text-[10px] font-medium uppercase tracking-[0.15em] text-[#c9a84c]">
+            <span className="font-body text-[10px] font-medium uppercase tracking-[0.15em] text-[#c9a84c]">
               {p.category}
             </span>
-            <span className="mt-3 flex-1 font-cormorant text-[20px] font-light leading-snug text-[#f0ece6]">
-              {brandText(p.title, "cormorant")}
+            <span className="mt-3 flex-1 font-display text-[20px] font-light leading-snug text-[#f0ece6]">
+              {brandText(p.title, "display")}
             </span>
-            <span className="mt-4 inline-flex items-center gap-1.5 font-inter text-[11px] font-medium uppercase tracking-[0.1em] text-text-secondary transition-colors duration-300 group-hover:text-[#c9a84c]">
+            <span className="mt-4 inline-flex items-center gap-1.5 font-body text-[11px] font-medium uppercase tracking-[0.1em] text-text-secondary transition-colors duration-300 group-hover:text-[#c9a84c]">
               {p.readingMinutes} min čtení <ArrowUpRight size={12} aria-hidden="true" />
             </span>
           </Link>

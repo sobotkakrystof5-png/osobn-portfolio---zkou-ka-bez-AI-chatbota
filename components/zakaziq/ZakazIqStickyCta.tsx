@@ -59,13 +59,13 @@ export function ZakazIqStickyCta() {
     >
       <div className="flex items-center gap-3 rounded-full border border-[#2b57a8] bg-[#0c1a36]/95 py-2 pl-3 pr-2 shadow-[0_20px_50px_-15px_rgba(0,0,0,0.9)] backdrop-blur-md">
         <ZakazIqMark size="sm" />
-        <p className="min-w-0 flex-1 font-inter text-[13px] leading-tight text-[#dce7f7] sm:flex-none">
+        <p className="min-w-0 flex-1 font-body text-[13px] leading-tight text-[#dce7f7] sm:flex-none">
           <span className="block font-semibold text-white">ZakazIQ</span>
           <span className="block text-[#b8ceef]">
             14 dní zdarma<span className="hidden sm:inline">, pak {ZAKAZIQ_PRICE} Kč/měs.</span>
           </span>
         </p>
-        <CTAButton className="inline-flex min-h-11 shrink-0 items-center gap-1.5 rounded-full bg-white px-4 font-inter text-[14px] font-semibold text-[#0c1a36] transition-colors hover:bg-[#dce7f7]">
+        <CTAButton className="inline-flex min-h-11 shrink-0 items-center gap-1.5 rounded-full bg-white px-4 font-body text-[14px] font-semibold text-[#0c1a36] transition-colors hover:bg-[#dce7f7]">
           Vyzkoušet
           <ArrowRight size={15} strokeWidth={2.2} aria-hidden="true" />
         </CTAButton>

@@ -202,7 +202,7 @@ export default function ServiceFlow({ demo }: { demo: FlowDemo }) {
       {/* Plovoucí štítek. Na desktopu visí nad scénou v prostoru
           (translateZ), na mobilu je z něj obyčejný chip v toku — 3D se
           tam vypíná celé, viz níž. */}
-      <span className="absolute right-0 top-0 z-10 rounded-sm border border-accent/35 bg-[#080808]/85 px-3 py-1.5 font-inter uppercase tracking-[0.1em] text-xs text-accent shadow-[0_18px_40px_-22px_rgba(0,0,0,0.55)] md:[transform:translateZ(96px)_rotate(-1.5deg)]">
+      <span className="absolute right-0 top-0 z-10 rounded-sm border border-accent/35 bg-[#080808]/85 px-3 py-1.5 font-body uppercase tracking-[0.1em] text-xs text-accent shadow-[0_18px_40px_-22px_rgba(0,0,0,0.55)] md:[transform:translateZ(96px)_rotate(-1.5deg)]">
         {demo.badge}
       </span>
 
@@ -235,7 +235,7 @@ export default function ServiceFlow({ demo }: { demo: FlowDemo }) {
                 nikdy neviděl — tady je třetí průběh ten, který končí
                 u člověka, tedy obchodně nejdůležitější. */}
             <div className="min-w-0">
-              <p className="mb-2 font-inter text-xs uppercase tracking-[0.15em] text-text-secondary">
+              <p className="mb-2 font-body text-xs uppercase tracking-[0.15em] text-text-secondary">
                 {demo.labels.picker}
               </p>
               <div className="flex flex-wrap gap-2">
@@ -294,7 +294,7 @@ export default function ServiceFlow({ demo }: { demo: FlowDemo }) {
                   mezi ně přijde tohle". Bez toho rámu je to jen čtyři
                   krabičky vedle sebe a argument se ztratí. */}
               <div className="relative min-w-0 rounded-sm border border-dashed border-accent/35 bg-accent/[0.04] p-3 pt-5 md:flex-[2.1] md:[transform:translateZ(38px)]">
-                <span className="absolute left-3 top-0 -translate-y-1/2 rounded-sm border border-accent/35 bg-[#080808] px-2 py-0.5 font-inter text-xs uppercase tracking-[0.15em] text-accent">
+                <span className="absolute left-3 top-0 -translate-y-1/2 rounded-sm border border-accent/35 bg-[#080808] px-2 py-0.5 font-body text-xs uppercase tracking-[0.15em] text-accent">
                   {demo.labels.ours}
                 </span>
                 <div className="flex min-w-0 flex-col md:flex-row md:items-stretch">
@@ -315,7 +315,7 @@ export default function ServiceFlow({ demo }: { demo: FlowDemo }) {
                 {/* Stav stojí hned za popiskem, ne u pravého okraje
                     sloupce. U okraje seděl těsně vedle popisku sousedního
                     panelu a obojí se četlo jako jeden řádek. */}
-                <p className="mb-2 flex items-baseline gap-2 font-inter text-xs uppercase tracking-[0.15em] text-text-secondary">
+                <p className="mb-2 flex items-baseline gap-2 font-body text-xs uppercase tracking-[0.15em] text-text-secondary">
                   {demo.labels.log}
                   <span
                     className={`transition-colors ${
@@ -337,7 +337,7 @@ export default function ServiceFlow({ demo }: { demo: FlowDemo }) {
                     return (
                       <li
                         key={step.id}
-                        className={`flex items-start gap-2.5 font-inter uppercase tracking-[0.1em] text-xs transition-[opacity,transform] duration-300 ${
+                        className={`flex items-start gap-2.5 font-body uppercase tracking-[0.1em] text-xs transition-[opacity,transform] duration-300 ${
                           shown
                             ? "translate-y-0 opacity-100"
                             : "translate-y-1 opacity-0"
@@ -363,7 +363,7 @@ export default function ServiceFlow({ demo }: { demo: FlowDemo }) {
               </div>
 
               <div className="flex min-w-0 flex-col">
-                <p className="mb-2 font-inter text-xs uppercase tracking-[0.15em] text-text-secondary">
+                <p className="mb-2 font-body text-xs uppercase tracking-[0.15em] text-text-secondary">
                   {demo.labels.result}
                 </p>
                 <div className="flex flex-1 flex-col gap-2.5 rounded-sm border border-white/[0.08] bg-[#0e0e0e]/85 p-3.5 md:[transform:translateZ(16px)]">
@@ -388,7 +388,7 @@ export default function ServiceFlow({ demo }: { demo: FlowDemo }) {
                           u konzole — bez něj řetěz slibuje automatizaci,
                           která zvládne všechno sama. */}
                       {run.handoff ? (
-                        <span className="inline-flex items-start gap-1.5 rounded-sm border border-white/[0.12] bg-[#161616]/70 px-2 py-1 font-inter uppercase tracking-[0.1em] text-xs leading-snug text-text-secondary">
+                        <span className="inline-flex items-start gap-1.5 rounded-sm border border-white/[0.12] bg-[#161616]/70 px-2 py-1 font-body uppercase tracking-[0.1em] text-xs leading-snug text-text-secondary">
                           <PersonIcon
                             aria-hidden
                             className="mt-px h-3 w-3 shrink-0 text-accent"
@@ -401,7 +401,7 @@ export default function ServiceFlow({ demo }: { demo: FlowDemo }) {
                         {run.result.tags.map((tag) => (
                           <span
                             key={tag}
-                            className="rounded-sm border border-accent/25 bg-accent/10 px-1.5 py-0.5 font-inter uppercase tracking-[0.1em] text-xs text-accent"
+                            className="rounded-sm border border-accent/25 bg-accent/10 px-1.5 py-0.5 font-body uppercase tracking-[0.1em] text-xs text-accent"
                           >
                             {tag}
                           </span>
@@ -525,7 +525,7 @@ function FlowNodeCard({
       {/* Číslo kroku váže uzel na číslovaný seznam „Jak to funguje" pod
           scénou. Scéna ukazuje tok obrazem, seznam ho popisuje slovy —
           bez čísla by si je návštěvník musel spárovat sám. */}
-      <p className="mb-1.5 flex items-baseline gap-1.5 font-inter text-xs uppercase tracking-[0.15em] md:min-h-[2.8rem]">
+      <p className="mb-1.5 flex items-baseline gap-1.5 font-body text-xs uppercase tracking-[0.15em] md:min-h-[2.8rem]">
         <span
           className={`shrink-0 transition-colors ${
             reached ? "text-accent" : "text-text-secondary"

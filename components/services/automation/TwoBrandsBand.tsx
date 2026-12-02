@@ -39,7 +39,7 @@ export function TwoBrandsBand() {
       <div className={cn(t.container.wide, "relative grid items-center gap-14 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-20")}>
         <div>
           <BrandLockup size="md" altenoHref={altenoUrl("/", "automatizace-rodina")} className="mb-8" />
-          <h2 id="dve-znacky" className="font-cormorant font-light text-[40px] leading-[1.05] text-[#f0ece6] md:text-[60px]">
+          <h2 id="dve-znacky" className="font-display font-light text-[40px] leading-[1.05] text-[#f0ece6] md:text-[60px]">
             Dvě značky. <span className="italic">Jeden</span> partner.
           </h2>
           <p className={cn(t.lead, "mt-6 max-w-md")}>
@@ -47,17 +47,17 @@ export function TwoBrandsBand() {
             komunikace a nic se nepřehazuje mezi dodavateli.
           </p>
           <div className="mt-9 flex flex-col items-start gap-5">
-            <CTAButton className="inline-flex justify-center bg-[#c9a84c] px-8 py-4 font-inter font-medium text-[13px] uppercase tracking-[0.1em] text-[#080808] transition-all duration-300 hover:bg-[#d4b968]">
+            <CTAButton className="inline-flex justify-center bg-[#c9a84c] px-8 py-4 font-body font-medium text-[13px] uppercase tracking-[0.1em] text-[#080808] transition-all duration-300 hover:bg-[#d4b968]">
               Probrat web i automatizaci →
             </CTAButton>
-            <Link href="/ukazky-webu/alteno" className="font-inter text-[14px] text-text-secondary transition-colors duration-300 hover:text-[#c9a84c]">
+            <Link href="/ukazky-webu/alteno" className="font-body text-[14px] text-text-secondary transition-colors duration-300 hover:text-[#c9a84c]">
               Web, který jsme postavili pro <Alteno /> →
             </Link>
           </div>
         </div>
 
         <div>
-          <p className="mb-5 font-inter text-[12px] uppercase tracking-[0.14em] text-[#c9a84c]">Když web teprve vzniká</p>
+          <p className="mb-5 font-body text-[12px] uppercase tracking-[0.14em] text-[#c9a84c]">Když web teprve vzniká</p>
           <ul className="space-y-4">
             {BUNDLES.map((bundle, index) => {
               const Icon = bundle.icon;
@@ -89,8 +89,8 @@ export function TwoBrandsBand() {
                     </span>
                   </div>
                   <div className="min-w-0">
-                    <h3 className="font-inter text-[17px] font-medium text-[#f0ece6]">{bundle.title}</h3>
-                    <p className="mt-1 font-inter text-[15px] leading-[1.55] text-text-secondary">{bundle.text}</p>
+                    <h3 className="font-body text-[17px] font-medium text-[#f0ece6]">{bundle.title}</h3>
+                    <p className="mt-1 font-body text-[15px] leading-[1.55] text-text-secondary">{bundle.text}</p>
                   </div>
                 </motion.li>
               );

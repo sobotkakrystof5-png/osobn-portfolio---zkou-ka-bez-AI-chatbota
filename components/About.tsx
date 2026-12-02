@@ -10,7 +10,7 @@ export default function About() {
     <section id="o-mne" className="py-28 md:py-40 bg-[#080808]" aria-label="O mně">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         <motion.blockquote variants={fadeIn} initial="hidden" whileInView="visible" viewport={viewport} className="mb-20 md:mb-28 overflow-hidden">
-          <p className="font-cormorant font-light italic text-[#f0ece6] text-[36px] md:text-[56px] lg:text-[68px] leading-[1.1] text-balance">
+          <p className="font-display font-light italic text-[#f0ece6] text-[36px] md:text-[56px] lg:text-[68px] leading-[1.1] text-balance">
             &ldquo;Výsledek&nbsp;
             <span className="italic">není náhoda.</span>&rdquo;
           </p>
@@ -26,33 +26,33 @@ export default function About() {
                 <Image src="/profil.jpg" alt="Kryštof, zakladatel VIZEON a tvůrce webů na míru pro živnostníky a malé firmy" fill className="object-cover object-top grayscale hover:grayscale-0 transition-all duration-700" sizes="(max-width: 768px) 100vw, 40vw" priority />
               </div>
             </div>
-            <p className="mt-4 font-inter font-medium text-[10px] tracking-[0.15em] text-[#c9a84c] uppercase">
+            <p className="mt-4 font-body font-medium text-[10px] tracking-[0.15em] text-[#c9a84c] uppercase">
               Kryštof · Zakladatel <Vizeon /> · Česká republika
             </p>
           </motion.div>
 
           {/* Text */}
           <motion.div variants={slideRight} className="md:col-span-3 space-y-6">
-            <p className="font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c]">O mně</p>
-            <h1 className="font-cormorant font-light text-[32px] md:text-[48px] leading-[1.1] text-[#f0ece6]">
+            <p className="font-mono font-normal text-[11px] uppercase tracking-[0.14em] text-[#c9a84c]">O mně</p>
+            <h1 className="font-display font-light text-[32px] md:text-[48px] leading-[1.1] text-[#f0ece6]">
               Za svou prací si stojím. Od začátku až do výsledku.
             </h1>
-            <p className="font-inter font-normal text-[15px] md:text-[17px] leading-[1.8] text-text-secondary">
+            <p className="font-body font-normal text-[15px] md:text-[17px] leading-[1.8] text-text-secondary">
               Jmenuji se Kryštof. Jsem mladý podnikatel studující v Německu a weby na míru stavím už několik let. Věřím, že technologie mají smysl tehdy, když lidem zefektivňují práci a pomáhají jim posouvat se dál.
             </p>
-            <p className="font-inter font-normal text-[15px] md:text-[17px] leading-[1.8] text-text-secondary">
+            <p className="font-body font-normal text-[15px] md:text-[17px] leading-[1.8] text-text-secondary">
               AI vnímám jako nástroj, ne jako náhradu za přemýšlení a kreativitu. Každý projekt proto řeším osobně od prvního nápadu až po poslední detail, s důrazem na funkčnost a skutečný přínos pro vaše podnikání.
             </p>
-            <p className="font-inter font-normal text-[15px] md:text-[17px] leading-[1.8] text-text-secondary">
+            <p className="font-body font-normal text-[15px] md:text-[17px] leading-[1.8] text-text-secondary">
               Weby stavím na moderním technickém základu, který zajišťuje rychlost i prostor pro detail v animacích: Next.js, React, TypeScript, Tailwind CSS a Framer Motion. Za tu dobu jsem takhle postavil několik reálných projektů pro klienty z různých oborů, od kovovýroby po wellness studia.
             </p>
-            <p className="font-inter font-normal text-[15px] md:text-[17px] leading-[1.8] text-text-secondary">
+            <p className="font-body font-normal text-[15px] md:text-[17px] leading-[1.8] text-text-secondary">
               Stejný přístup mě přivedl k automatizaci rutinních procesů a implementaci AI do firem. V současnosti pracuji na novém startupu v této oblasti.
             </p>
-            <p className="font-inter font-normal text-[15px] md:text-[17px] leading-[1.8] text-text-secondary">
+            <p className="font-body font-normal text-[15px] md:text-[17px] leading-[1.8] text-text-secondary">
               Studium v Německu ve mně posílilo důraz na preciznost, důslednost a kvalitu. Tyto hodnoty přenáším do každé své práce.
             </p>
-            <p className="font-inter font-medium text-[15px] md:text-[17px] leading-[1.8] text-[#f0ece6]">
+            <p className="font-body font-medium text-[15px] md:text-[17px] leading-[1.8] text-[#f0ece6]">
               Tvořím digitální řešení, která dávají smysl, šetří čas a posouvají podnikání dál.
             </p>
           </motion.div>

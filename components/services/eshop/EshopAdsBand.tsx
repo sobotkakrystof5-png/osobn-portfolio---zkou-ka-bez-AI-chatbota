@@ -48,7 +48,7 @@ export function EshopAdsBand() {
       <div className={cn(t.container.wide, "relative grid items-center gap-14 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-20")}>
         <div>
           <p className={cn(t.eyebrow, "mb-4")}>Po spuštění</p>
-          <h2 id="reklamy" className="font-cormorant font-light text-[40px] leading-[1.05] text-[#f0ece6] md:text-[60px]">
+          <h2 id="reklamy" className="font-display font-light text-[40px] leading-[1.05] text-[#f0ece6] md:text-[60px]">
             E-shop je základ. <span className="italic">Reklama</span> ho rozjede.
           </h2>
           <p className={cn(t.lead, "mt-6 max-w-md")}>
@@ -57,19 +57,19 @@ export function EshopAdsBand() {
           </p>
           <ul className="mt-7 flex flex-wrap gap-2">
             {CHANNELS.map((channel) => (
-              <li key={channel} className="border border-[#c9a84c]/25 bg-[#c9a84c]/[0.06] px-3 py-1.5 font-inter text-[13px] text-[#f0ece6]">
+              <li key={channel} className="border border-[#c9a84c]/25 bg-[#c9a84c]/[0.06] px-3 py-1.5 font-body text-[13px] text-[#f0ece6]">
                 {channel}
               </li>
             ))}
           </ul>
-          <CTAButton className="mt-9 inline-flex bg-[#c9a84c] px-8 py-4 font-inter font-medium text-[13px] uppercase tracking-[0.1em] text-[#080808] transition-all duration-300 hover:bg-[#d4b968]">
+          <CTAButton className="mt-9 inline-flex bg-[#c9a84c] px-8 py-4 font-body font-medium text-[13px] uppercase tracking-[0.1em] text-[#080808] transition-all duration-300 hover:bg-[#d4b968]">
             Probrat e-shop i reklamu →
           </CTAButton>
         </div>
 
         <div ref={chartRef} className="border border-[#c9a84c]/20 bg-[#080808]/70 p-6 md:p-8">
           <div className="flex flex-wrap items-center justify-between gap-4">
-            <p className="font-inter text-[15px] font-medium text-[#f0ece6]">Objednávky za 14 dní</p>
+            <p className="font-body text-[15px] font-medium text-[#f0ece6]">Objednávky za 14 dní</p>
             <div className="flex border border-white/[0.08] p-1" role="group" aria-label="Přepnout graf">
               {[
                 { value: false, label: "Bez reklamy" },
@@ -81,7 +81,7 @@ export function EshopAdsBand() {
                   aria-pressed={withAds === option.value}
                   onClick={() => choose(option.value)}
                   className={cn(
-                    "px-3.5 py-2 font-inter text-[13px] transition-colors duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a84c]/60",
+                    "px-3.5 py-2 font-body text-[13px] transition-colors duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a84c]/60",
                     withAds === option.value ? "bg-[#c9a84c] text-[#080808]" : "text-text-secondary hover:text-[#f0ece6]"
                   )}
                 >
@@ -100,7 +100,7 @@ export function EshopAdsBand() {
               animate={{ opacity: withAds ? 1 : 0 }}
               transition={{ duration: reduced ? 0 : 0.4 }}
             >
-              <span className="absolute -top-1 left-2 whitespace-nowrap font-inter text-[11px] uppercase tracking-[0.12em] text-[#c9a84c]">
+              <span className="absolute -top-1 left-2 whitespace-nowrap font-body text-[11px] uppercase tracking-[0.12em] text-[#c9a84c]">
                 Start kampaně
               </span>
             </motion.div>
@@ -121,7 +121,7 @@ export function EshopAdsBand() {
               ))}
             </div>
           </div>
-          <p className="mt-4 font-inter text-[13px] text-text-muted">Ilustrace. Skutečný výsledek záleží na oboru, rozpočtu a nabídce.</p>
+          <p className="mt-4 font-body text-[13px] text-text-muted">Ilustrace. Skutečný výsledek záleží na oboru, rozpočtu a nabídce.</p>
           <p className="sr-only">Ilustrační graf: bez reklamy jsou objednávky stále na stejné úrovni, po startu kampaně rostou.</p>
         </div>
       </div>

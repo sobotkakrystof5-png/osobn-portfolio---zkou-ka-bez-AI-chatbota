@@ -31,17 +31,17 @@ export function TestimonialCard({ quote, name, url, urlLabel, image }: Testimoni
         </a>
       ) : null}
       <div className="relative flex flex-col flex-1 p-8 md:p-10">
-        <span className="absolute top-4 left-7 md:left-9 text-[#c9a84c]/30 font-cormorant text-[72px] leading-none select-none" aria-hidden="true">&ldquo;</span>
-        <p className="font-inter font-normal text-[15px] md:text-[16px] text-[#c8c0b4] leading-[1.85] mt-8 mb-8">
+        <span className="absolute top-4 left-7 md:left-9 text-[#c9a84c]/30 font-display text-[72px] leading-none select-none" aria-hidden="true">&ldquo;</span>
+        <p className="font-body font-normal text-[15px] md:text-[16px] text-[#c8c0b4] leading-[1.85] mt-8 mb-8">
           {brandText(quote)}
         </p>
         <div className="mt-auto pt-4 border-t border-[#c9a84c]/10">
-          <p className="font-inter font-medium text-[14px] text-[#f0ece6] tracking-wide">{name}</p>
+          <p className="font-body font-medium text-[14px] text-[#f0ece6] tracking-wide">{name}</p>
           <a
             href={url}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1 font-inter font-normal text-[13px] text-[#c9a84c] hover:text-[#d4b968] transition-colors duration-200 tracking-[0.05em]"
+            className="inline-flex items-center gap-1 font-body font-normal text-[13px] text-[#c9a84c] hover:text-[#d4b968] transition-colors duration-200 tracking-[0.05em]"
           >
             {urlLabel}
             <ArrowUpRight size={12} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-200" aria-hidden="true" />

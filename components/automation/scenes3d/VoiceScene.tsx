@@ -159,7 +159,7 @@ export function VoiceScene() {
             {/* Dny po straně mřížky (kreslí se až po dlaždicích, ať je nezakryjí). */}
             <g transform={`${at(0, 0, 0)} ${FLOOR}`}>
               {DAYS.map((day, col) => (
-                <text key={day} x={CAL.x + col * (CAL.s + CAL.gap) + CAL.s / 2} y={CAL.y + CAL.rows * (CAL.s + CAL.gap) + 6} textAnchor="middle" dominantBaseline="hanging" fontSize={12} fontWeight={500} fill={day === DAYS[PICK.col] && booked ? "#e8cd80" : "#a39a8b"} className="font-inter">
+                <text key={day} x={CAL.x + col * (CAL.s + CAL.gap) + CAL.s / 2} y={CAL.y + CAL.rows * (CAL.s + CAL.gap) + 6} textAnchor="middle" dominantBaseline="hanging" fontSize={12} fontWeight={500} fill={day === DAYS[PICK.col] && booked ? "#e8cd80" : "#a39a8b"} className="font-body">
                   {day}
                 </text>
               ))}

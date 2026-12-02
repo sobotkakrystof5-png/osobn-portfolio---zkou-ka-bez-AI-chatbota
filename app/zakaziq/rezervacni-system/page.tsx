@@ -108,7 +108,7 @@ export default function RezervacniSystemPage() {
             <h2 id="umi" className={cn(t.h2Page, "mb-6")}>Co rezervace v ZakazIQ umí</h2>
             <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
               {FEATURES.map((f) => (
-                <li key={f} className="glass-panel flex items-start gap-3 px-5 py-4 font-inter text-[15px] leading-[1.55] text-[#f0ece6]">
+                <li key={f} className="glass-panel flex items-start gap-3 px-5 py-4 font-body text-[15px] leading-[1.55] text-[#f0ece6]">
                   <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-[6px] bg-[#c9a84c]/[0.12]">
                     <Check size={13} strokeWidth={2.2} className="text-[#c9a84c]" aria-hidden="true" />
                   </span>

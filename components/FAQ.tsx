@@ -17,7 +17,7 @@ function FAQItem({ faq, isOpen, onToggle, index }: { faq: typeof faqs[0]; isOpen
     <>
       <button id={`faq-btn-${index}`} aria-expanded={isOpen} aria-controls={`faq-panel-${index}`}
         onClick={onToggle} className="w-full flex items-center justify-between py-5 text-left group">
-        <span className={`font-inter font-medium text-[14px] pr-8 transition-colors duration-300 ${isOpen ? "text-[#c9a84c]" : "text-[#f0ece6] group-hover:text-[#c9a84c]"}`}>
+        <span className={`font-body font-medium text-[14px] pr-8 transition-colors duration-300 ${isOpen ? "text-[#c9a84c]" : "text-[#f0ece6] group-hover:text-[#c9a84c]"}`}>
           {faq.question}
         </span>
         <ChevronDown size={16} className={`shrink-0 text-[#c9a84c] transition-transform duration-300 ${isOpen ? "rotate-180" : ""}`} aria-hidden="true" />
@@ -38,7 +38,7 @@ function FAQItem({ faq, isOpen, onToggle, index }: { faq: typeof faqs[0]; isOpen
         style={{ gridTemplateRows: isOpen ? "1fr" : "0fr" }}
       >
         <div className="overflow-hidden">
-          <p className="font-inter font-normal text-[14px] text-text-secondary leading-[1.85] pb-5 pt-3">{faq.answer}</p>
+          <p className="font-body font-normal text-[14px] text-text-secondary leading-[1.85] pb-5 pt-3">{faq.answer}</p>
         </div>
       </div>
     </>
@@ -61,11 +61,11 @@ export default function FAQ() {
     <section id="faq" className="py-28 md:py-40 bg-[#080808]" aria-label="Časté dotazy">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         <p style={heroIn(0, 45)}
-          className="hero-in font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c] mb-4">
+          className="hero-in font-mono font-normal text-[11px] uppercase tracking-[0.14em] text-[#c9a84c] mb-4">
           Časté dotazy
         </p>
         <h1 style={heroIn(80, 45)}
-          className="hero-in font-cormorant font-light text-[32px] md:text-[56px] leading-[1.1] text-[#f0ece6] mb-14 max-w-2xl">
+          className="hero-in font-display font-light text-[32px] md:text-[56px] leading-[1.1] text-[#f0ece6] mb-14 max-w-2xl">
           Odpovědi na vaše otázky.
         </h1>
 

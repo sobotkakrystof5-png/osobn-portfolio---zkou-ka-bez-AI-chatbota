@@ -5,7 +5,7 @@
 nikdy jako obyčejné slovo v písmu okolního textu.
 
 - **V JSX** použij `<Vizeon />` / `<Alteno />` z `components/brand/BrandName.tsx`. Velikost se dědí
-  z okolního `font-size`. V nadpisech v Cormorantu přidej `font="cormorant"` (default je Inter),
+  z okolního `font-size`. V nadpisech (`.font-display`) přidej `font="display"` (default je `body`),
   jinak verzálky značky nesedí na verzálky okolního textu.
 - **Ve stringu z dat nebo props** obal render místo do `brandText(text)` (stejný soubor). Data
   zůstávají stringy, aby šla dál do metadat a JSON-LD.
@@ -60,7 +60,7 @@ doručí jen na e-mail majitele účtu Resend. Příjemce je `CONTACT_EMAIL`.
 Projektově nainstalovaný v `.claude/skills/design-taste-frontend/` ([Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill),
 MIT, viz `.claude/LICENSE-taste-skill`). Na webu VIZEON ho používej na kompozici, rytmus sekcí,
 anti-slop pravidla a kontrolu screenshotů, **ne** na výběr identity: `draw.mjs` nelosuj nové palety
-ani písma. Identita VIZEON (Cormorant + Inter, krémová `#f0ece6`, tmavé pozadí, pravidlo značek výše)
+ani písma. Identita VIZEON (Archivo + Chivo Mono, logo v Cormorantu, krémová `#f0ece6`, tmavé pozadí, pravidlo značek výše)
 je pevně daná. Fotky ze skillu (picsum, archivy) na produkční web jen se souhlasem.
 
 # n8n-MCP — instrukce pro tento projekt

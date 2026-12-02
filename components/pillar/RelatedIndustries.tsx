@@ -14,7 +14,7 @@ export function RelatedIndustries({ slugs }: { slugs: string[] }) {
 
   return (
     <div className="mb-14">
-      <p className="font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c] mb-4">
+      <p className="font-mono font-normal text-[11px] uppercase tracking-[0.14em] text-[#c9a84c] mb-4">
         Podobné obory
       </p>
       <div className="flex flex-wrap gap-x-6 gap-y-2">
@@ -22,7 +22,7 @@ export function RelatedIndustries({ slugs }: { slugs: string[] }) {
           <Link
             key={industry.slug}
             href={`/${industry.slug}`}
-            className="font-inter font-normal text-[13px] text-text-secondary hover:text-[#c9a84c] transition-colors duration-300"
+            className="font-body font-normal text-[13px] text-text-secondary hover:text-[#c9a84c] transition-colors duration-300"
           >
             {industry.name} →
           </Link>

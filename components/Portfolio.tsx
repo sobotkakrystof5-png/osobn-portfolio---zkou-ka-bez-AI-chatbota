@@ -37,7 +37,7 @@ const num = (i: number) => String(i + 1).padStart(2, "0");
 
 function Meta({ index, project }: { index: number; project: Project }) {
   return (
-    <p className="font-inter font-medium text-[11px] uppercase tracking-[0.16em] text-text-muted">
+    <p className="font-body font-medium text-[11px] uppercase tracking-[0.16em] text-text-muted">
       <span className="text-[#c9a84c]">{num(index)}</span>
       <span className="hidden sm:inline">
         <span className="mx-2.5 text-white/20">/</span>
@@ -51,7 +51,7 @@ function Meta({ index, project }: { index: number; project: Project }) {
 
 function Tags({ tags }: { tags: string[] }) {
   return (
-    <p className="font-inter font-normal text-[14px] leading-[1.7] text-text-secondary">
+    <p className="font-body font-normal text-[14px] leading-[1.7] text-text-secondary">
       {tags.map((tag, i) => (
         <Fragment key={tag}>
           {i > 0 && <span className="mx-2.5 text-[#c9a84c]/70" aria-hidden="true">//</span>}
@@ -81,9 +81,9 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
       <div className="mt-6 flex items-start justify-between gap-6">
         <div className="min-w-0">
           <Meta index={index} project={project} />
-          <h3 className="mt-3 mb-2.5 font-cormorant font-light text-[30px] md:text-[36px] leading-[1.05] text-[#f0ece6]">
+          <h3 className="mt-3 mb-2.5 font-display font-light text-[30px] md:text-[36px] leading-[1.05] text-[#f0ece6]">
             <Link href={href} className="transition-colors duration-300 hover:text-[#c9a84c]">
-              {brandText(project.title, "cormorant")}
+              {brandText(project.title, "display")}
             </Link>
           </h3>
           <Tags tags={project.tags} />
@@ -113,27 +113,27 @@ function ProjectFeature({ project, index, flip }: { project: Project; index: num
       </div>
       <div className="lg:col-span-4">
         <Meta index={index} project={project} />
-        <h3 className="mt-4 mb-4 font-cormorant font-light text-[38px] md:text-[52px] leading-[1.02] text-[#f0ece6]">
+        <h3 className="mt-4 mb-4 font-display font-light text-[38px] md:text-[52px] leading-[1.02] text-[#f0ece6]">
           <Link href={href} className="transition-colors duration-300 hover:text-[#c9a84c]">
-            {brandText(project.title, "cormorant")}
+            {brandText(project.title, "display")}
           </Link>
         </h3>
-        <p className="mb-6 font-inter font-normal text-[16px] leading-[1.7] text-text-secondary">{project.tagline}</p>
+        <p className="mb-6 font-body font-normal text-[16px] leading-[1.7] text-text-secondary">{project.tagline}</p>
         <ul className="mb-8 flex flex-wrap gap-2">
           {project.tags.map((tag) => (
-            <li key={tag} className="border border-white/10 px-3 py-1.5 font-inter text-[12px] text-[#c8c0b4]">
+            <li key={tag} className="border border-white/10 px-3 py-1.5 font-body text-[12px] text-[#c8c0b4]">
               {tag}
             </li>
           ))}
         </ul>
         {quote && (
           <figure className="mb-8">
-            <blockquote className="font-cormorant font-light italic text-[19px] leading-[1.45] text-[#d8d0c2] line-clamp-3">
+            <blockquote className="font-display font-light italic text-[19px] leading-[1.45] text-[#d8d0c2] line-clamp-3">
               <span className="mr-0.5 text-[#c9a84c]">„</span>
-              {brandText(quote.excerpt ?? quote.quote, "cormorant")}
+              {brandText(quote.excerpt ?? quote.quote, "display")}
               <span className="text-[#c9a84c]">“</span>
             </blockquote>
-            <figcaption className="mt-2.5 font-inter text-[12px] uppercase tracking-[0.12em] text-text-muted">
+            <figcaption className="mt-2.5 font-body text-[12px] uppercase tracking-[0.12em] text-text-muted">
               {quote.name}
             </figcaption>
           </figure>
@@ -141,7 +141,7 @@ function ProjectFeature({ project, index, flip }: { project: Project; index: num
         <div className="flex flex-wrap items-center gap-x-7 gap-y-4">
           <Link
             href={href}
-            className="inline-flex items-center gap-2 bg-[#c9a84c] px-6 py-3.5 font-inter font-medium text-[12px] uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968]"
+            className="inline-flex items-center gap-2 bg-[#c9a84c] px-6 py-3.5 font-body font-medium text-[12px] uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968]"
           >
             Detail projektu <ArrowRight size={14} aria-hidden="true" />
           </Link>
@@ -149,7 +149,7 @@ function ProjectFeature({ project, index, flip }: { project: Project; index: num
             href={project.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 border-b border-white/20 pb-1 font-inter font-medium text-[12px] uppercase tracking-[0.1em] text-[#f0ece6] transition-colors duration-300 hover:border-[#c9a84c] hover:text-[#c9a84c]"
+            className="inline-flex items-center gap-1.5 border-b border-white/20 pb-1 font-body font-medium text-[12px] uppercase tracking-[0.1em] text-[#f0ece6] transition-colors duration-300 hover:border-[#c9a84c] hover:text-[#c9a84c]"
           >
             Navštívit web <ArrowUpRight size={14} aria-hidden="true" />
           </a>
@@ -183,15 +183,15 @@ export default function Portfolio() {
             {/* Úvod stránky se animuje v CSS (.hero-in), ne přes whileInView: je nad
                 ohybem a s framer-motion by čekal na hydrataci JS (LCP na mobilu). */}
             <p style={heroIn(0, 45)}
-              className="hero-in font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c] mb-4">
+              className="hero-in font-mono font-normal text-[11px] uppercase tracking-[0.14em] text-[#c9a84c] mb-4">
               Projekty
             </p>
             <h1 style={heroIn(80, 45)}
-              className="hero-in font-cormorant font-light text-[40px] md:text-[64px] leading-[1.05] text-[#f0ece6] mb-5">
+              className="hero-in font-display font-light text-[40px] md:text-[64px] leading-[1.05] text-[#f0ece6] mb-5">
               Výsledky mluví za vše.
             </h1>
             <p style={heroIn(160, 45)}
-              className="hero-in font-inter font-normal text-[16px] md:text-[18px] text-text-secondary leading-[1.7] max-w-2xl">
+              className="hero-in font-body font-normal text-[16px] md:text-[18px] text-text-secondary leading-[1.7] max-w-2xl">
               Skutečné weby našich klientů i vlastní produkty. Na počítači i v mobilu, s detailem každého projektu.
             </p>
           </div>
@@ -210,7 +210,7 @@ export default function Portfolio() {
                       setFilterChanged(true);
                     }}
                     className={cn(
-                      "flex items-center gap-2.5 whitespace-nowrap px-4 py-3 font-inter font-medium text-[12px] uppercase tracking-[0.1em] transition-colors duration-300",
+                      "flex items-center gap-2.5 whitespace-nowrap px-4 py-3 font-body font-medium text-[12px] uppercase tracking-[0.1em] transition-colors duration-300",
                       active ? "bg-[#151515] text-[#f0ece6]" : "bg-[#080808] text-text-muted hover:text-[#f0ece6]",
                     )}
                   >
@@ -262,7 +262,7 @@ export default function Portfolio() {
           })}
         </motion.div>
 
-        <p className="font-inter font-normal text-[12px] text-[#5c574c] text-center mt-20">
+        <p className="font-body font-normal text-[12px] text-[#5c574c] text-center mt-20">
           Portfolio zahrnuje weby skutečných klientů i ukázkové projekty pro demonstraci designového stylu.
         </p>
       </div>

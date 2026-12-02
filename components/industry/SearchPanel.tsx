@@ -41,7 +41,7 @@ export function SearchPanel({ searches }: { searches: string[] }) {
     <div ref={ref} className="border border-white/[0.08] bg-[#0e0e0e] p-5 sm:p-7">
       <div className="flex items-center gap-3 bg-[#f5f0e8] px-4 py-3.5" aria-hidden="true">
         <Search size={18} className="shrink-0 text-[#6b6355]" />
-        <span className="min-w-0 truncate font-inter text-[16px] text-[#1d1b18]">
+        <span className="min-w-0 truncate font-body text-[16px] text-[#1d1b18]">
           {current.slice(0, typed)}
           <span className="ml-0.5 inline-block h-[18px] w-px translate-y-[3px] animate-pulse bg-[#1d1b18]" />
         </span>
@@ -53,7 +53,7 @@ export function SearchPanel({ searches }: { searches: string[] }) {
               type="button"
               onClick={() => setActive(i)}
               className={cn(
-                "flex w-full items-center gap-3 px-4 py-3 text-left font-inter text-[16px] transition-colors duration-300",
+                "flex w-full items-center gap-3 px-4 py-3 text-left font-body text-[16px] transition-colors duration-300",
                 i === active ? "bg-[#c9a84c]/[0.12] text-[#f6f2ea]" : "text-text-secondary hover:bg-white/[0.03] hover:text-[#f0ece6]"
               )}
             >

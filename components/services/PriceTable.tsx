@@ -8,7 +8,7 @@ export function ServiceBadge({ badge }: { badge: string }) {
   return (
     <span
       className={cn(
-        "inline-flex shrink-0 items-center font-inter font-medium text-[10px] uppercase tracking-[0.12em] px-2 py-[3px]",
+        "inline-flex shrink-0 items-center font-body font-medium text-[10px] uppercase tracking-[0.12em] px-2 py-[3px]",
         badge === "Nejoblíbenější"
           ? "bg-[#c9a84c] text-[#080808]"
           : "border border-[#c9a84c]/40 text-[#c9a84c]"
@@ -22,7 +22,7 @@ export function ServiceBadge({ badge }: { badge: string }) {
 /** Hlavička tabulky v dashboardu: popisek vlevo, druhý sloupec vpravo. */
 export function TableHead({ left, right }: { left: string; right: string }) {
   return (
-    <div className="flex items-center justify-between px-4 sm:px-5 py-3 border-b border-white/[0.07] bg-white/[0.02] font-inter font-medium text-[11px] uppercase tracking-[0.14em] text-text-muted">
+    <div className="flex items-center justify-between px-4 sm:px-5 py-3 border-b border-white/[0.07] bg-white/[0.02] font-body font-medium text-[11px] uppercase tracking-[0.14em] text-text-muted">
       <span>{left}</span>
       <span>{right}</span>
     </div>
@@ -41,7 +41,7 @@ export function PriceTable({ categories, className }: { categories: string[]; cl
       {groups.map((group) => (
         <div key={group.category}>
           {grouped && (
-            <p className="px-4 sm:px-5 pt-5 pb-1 font-inter font-medium text-[11px] uppercase tracking-[0.14em] text-[#c9a84c]">
+            <p className="px-4 sm:px-5 pt-5 pb-1 font-body font-medium text-[11px] uppercase tracking-[0.14em] text-[#c9a84c]">
               {brandText(group.category)}
             </p>
           )}
@@ -57,22 +57,22 @@ export function PriceTable({ categories, className }: { categories: string[]; cl
                 {item.featured && <span className="absolute inset-y-0 left-0 w-[2px] bg-[#c9a84c]" aria-hidden="true" />}
                 <div className="min-w-0">
                   <div className="flex flex-wrap items-center gap-2">
-                    <h3 className="font-inter font-medium text-[14px] text-[#f0ece6]">{item.name}</h3>
+                    <h3 className="font-body font-medium text-[14px] text-[#f0ece6]">{item.name}</h3>
                     {item.badge && <ServiceBadge badge={item.badge} />}
                   </div>
                   {item.subtitle && (
-                    <p className="mt-1 max-w-xl font-inter font-normal text-[13px] leading-[1.65] text-text-secondary">
+                    <p className="mt-1 max-w-xl font-body font-normal text-[13px] leading-[1.65] text-text-secondary">
                       {item.subtitle}
                     </p>
                   )}
                 </div>
                 {/* Na mobilu cena pod popisem, ať popis nemačká do úzkého sloupce. */}
                 <div className="shrink-0 sm:text-right">
-                  <p className="font-cormorant font-normal text-[22px] md:text-[24px] leading-none lining-nums text-[#f0ece6] whitespace-nowrap">
+                  <p className="font-display font-normal text-[22px] md:text-[24px] leading-none lining-nums text-[#f0ece6] whitespace-nowrap">
                     <PriceLabel price={item.price} />
                   </p>
                   {item.bonus && (
-                    <p className="mt-2 font-inter font-normal text-[11px] text-[#c9a84c] whitespace-nowrap">{item.bonus}</p>
+                    <p className="mt-2 font-body font-normal text-[11px] text-[#c9a84c] whitespace-nowrap">{item.bonus}</p>
                   )}
                 </div>
               </li>

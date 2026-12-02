@@ -103,7 +103,7 @@ export default function Hero() {
             jsou LCP prvky a s JS animací se na mobilu ukázaly až po hydrataci
             (LCP 5–7 s). Proto i kratší zpoždění než dřív (podtitulek míval 0,8 s). */}
         <h1
-          className="font-cormorant font-light leading-[1.12] text-[38px] sm:text-[48px] md:text-[62px] lg:text-[76px] text-[#f0ece6] mb-5 md:mb-6"
+          className="font-display font-light leading-[1.12] text-[38px] sm:text-[48px] md:text-[62px] lg:text-[76px] text-[#f0ece6] mb-5 md:mb-6"
           aria-label="Weby a e-shopy, které spojují moderní design, SEO a automatizaci procesů.">
           {words.map((word, i) => (
             <Fragment key={i}>
@@ -126,17 +126,17 @@ export default function Hero() {
         {/* Podtitulek je <p>, ne <h2>: celá věta jako nadpis rozbíjela osnovu
             stránky (audit on-page). Text a vzhled zůstávají stejné. */}
         <p style={heroIn(200, 0)}
-          className="hero-in font-inter font-normal text-[15px] md:text-[17px] leading-[1.7] text-text-secondary max-w-lg mx-auto mb-8 md:mb-10 text-left">
+          className="hero-in font-body font-normal text-[15px] md:text-[17px] leading-[1.7] text-text-secondary max-w-lg mx-auto mb-8 md:mb-10 text-left">
           Pro živnostníky a malé i střední firmy stavím komplexní řešení na míru: weby a e-shopy, automatizaci procesů a AI chatboty. Komunikujete přímo se mnou, od první konzultace až po spuštění.
         </p>
 
         <div style={heroIn(350, 0)}
           className="hero-in flex flex-col sm:flex-row items-center justify-center gap-4 mb-7">
-          <CTAButton className="font-inter font-medium text-[13px] tracking-[0.1em] uppercase text-[#080808] bg-[#c9a84c] px-8 py-4 hover:bg-[#d4b968] transition-all duration-300 w-full sm:w-auto text-center">
+          <CTAButton className="font-body font-medium text-[13px] tracking-[0.1em] uppercase text-[#080808] bg-[#c9a84c] px-8 py-4 hover:bg-[#d4b968] transition-all duration-300 w-full sm:w-auto text-center">
             Prověřit můj web zdarma →
           </CTAButton>
           <Link href="/ukazky-webu"
-            className="font-inter font-medium text-[13px] tracking-[0.1em] uppercase text-[#f0ece6] border border-white/10 px-8 py-4 hover:border-white/20 hover:bg-white/5 transition-all duration-300 w-full sm:w-auto text-center">
+            className="font-body font-medium text-[13px] tracking-[0.1em] uppercase text-[#f0ece6] border border-white/10 px-8 py-4 hover:border-white/20 hover:bg-white/5 transition-all duration-300 w-full sm:w-auto text-center">
             Ukázky webů
           </Link>
         </div>
@@ -147,7 +147,7 @@ export default function Hero() {
         <div style={heroIn(450, 0)}
           className="hero-in flex flex-col items-center gap-2.5">
           <BrandLockup size="sm" />
-          <p className="font-inter font-normal text-[12px] text-text-secondary">
+          <p className="font-body font-normal text-[12px] text-text-secondary">
             Weby a automatizace pod jednou střechou ·{" "}
             <Link href="/automatizace" className="text-[#c9a84c] hover:underline">
               Automatizace →

@@ -32,7 +32,7 @@ const ROWS = [
 export function PackageCompareTable({ caption, className }: { caption: string; className?: string }) {
   return (
     <div className={cn("overflow-x-auto border border-white/[0.07]", className)}>
-      <table className="w-full min-w-[560px] border-collapse text-left font-inter">
+      <table className="w-full min-w-[560px] border-collapse text-left font-body">
         <caption className="sr-only">{caption}</caption>
         <thead>
           <tr className="border-b border-white/[0.07] bg-white/[0.02] text-[11px] uppercase tracking-[0.14em] text-text-muted">

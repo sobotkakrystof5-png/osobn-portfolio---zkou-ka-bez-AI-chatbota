@@ -85,7 +85,7 @@ function ConsultScene({ run, instant }: SceneProps) {
   const p = usePhases(run, instant, CONSULT_TIMES);
 
   return (
-    <div className="flex h-full flex-col justify-center gap-2.5 px-4 py-4 font-inter">
+    <div className="flex h-full flex-col justify-center gap-2.5 px-4 py-4 font-body">
       <Appear
         show={p >= 1}
         instant={instant}
@@ -200,7 +200,7 @@ function DesignScene({ run, instant }: SceneProps) {
   const filled = p >= 2;
 
   return (
-    <div className="relative h-full p-4 font-inter">
+    <div className="relative h-full p-4 font-body">
       <div className="relative h-full overflow-hidden border border-white/[0.07] bg-black/30">
         {WIRE_BLOCKS.map((block, i) => (
           <WireBlock key={block.id} {...block} drawn={drawn} filled={filled} delay={i * 0.07} instant={instant} />
@@ -283,7 +283,7 @@ function BuildScene({ run, instant }: SceneProps) {
   const pct = Math.round(BUILD_PROGRESS[Math.min(p, 4)] * 100);
 
   return (
-    <div className="flex h-full flex-col gap-3 p-4 font-inter">
+    <div className="flex h-full flex-col gap-3 p-4 font-body">
       <div className="grid min-h-0 flex-1 grid-cols-[1.15fr_1fr] gap-2.5">
         <div className="overflow-hidden border border-white/[0.07] bg-black/40 px-2 py-2 font-mono text-[10.5px] leading-[1.85] text-white/45">
           <CodeLine n={1} show={p >= 1} typing={false} instant={instant}>
@@ -353,7 +353,7 @@ function LaunchScene({ run, instant }: SceneProps) {
   const p = usePhases(run, instant, LAUNCH_TIMES);
 
   return (
-    <div className="flex h-full flex-col gap-3 p-4 font-inter">
+    <div className="flex h-full flex-col gap-3 p-4 font-body">
       <div className="relative min-h-0 flex-1 overflow-hidden border border-white/[0.07] bg-black/40">
         <div className="relative flex h-7 items-center gap-2 border-b border-white/[0.06] px-2.5">
           <span className="flex gap-1">
@@ -510,7 +510,7 @@ export function StepStage({
       />
 
       <div className="relative flex h-9 items-center justify-between border-b border-white/[0.06] pl-3.5 pr-1.5">
-        <span className="flex items-center gap-2 font-inter text-[10px] uppercase tracking-[0.18em] text-text-secondary">
+        <span className="flex items-center gap-2 font-body text-[10px] uppercase tracking-[0.18em] text-text-secondary">
           <Icon size={12} strokeWidth={1.6} className="text-[#c9a84c]" aria-hidden="true" />
           {label}
         </span>

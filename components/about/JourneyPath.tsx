@@ -116,7 +116,7 @@ function Stop({ m, i, lit, nodeRef }: { m: Milestone; i: number; lit: boolean; n
         {/* Datum: na mobilu nad nadpisem, na desktopu v ohybu čáry vedle uzlu. */}
         <p
           className={cn(
-            "flex flex-wrap items-center gap-x-4 gap-y-1 font-cormorant text-[22px] font-light leading-[1.2] text-[#c9a84c]",
+            "flex flex-wrap items-center gap-x-4 gap-y-1 font-display text-[22px] font-light leading-[1.2] text-[#c9a84c]",
             !m.goal && "lg:absolute lg:top-[27px] lg:max-w-[24%] lg:-translate-y-1/2 lg:text-[30px] lg:leading-[1.1]",
             !m.goal && (left ? "lg:left-[calc(36%+40px)]" : "lg:right-[calc(36%+40px)] lg:flex-row-reverse lg:text-right"),
             m.goal && "lg:justify-center lg:text-[30px]",
@@ -124,7 +124,7 @@ function Stop({ m, i, lit, nodeRef }: { m: Milestone; i: number; lit: boolean; n
         >
           <span>{m.when}</span>
           {m.now && (
-            <span className="inline-flex items-center gap-2 font-inter text-[14px] font-medium text-[#f0ece6]">
+            <span className="inline-flex items-center gap-2 font-body text-[14px] font-medium text-[#f0ece6]">
               <span aria-hidden="true" className="h-2 w-2 rounded-full bg-[#c9a84c]" />
               Právě teď
             </span>
@@ -133,27 +133,27 @@ function Stop({ m, i, lit, nodeRef }: { m: Milestone; i: number; lit: boolean; n
 
         <h3
           className={cn(
-            "mt-2 font-cormorant font-light text-[#f0ece6] lg:mt-0",
+            "mt-2 font-display font-light text-[#f0ece6] lg:mt-0",
             m.goal ? "text-[44px] md:text-[64px] lg:mt-3 lg:text-[76px]" : "text-[32px] lg:text-[40px]",
             // Až za velikostí: tailwind-merge jinak řádkování zahodí.
             "leading-[1.05]",
           )}
         >
-          {brandText(m.title, "cormorant")}
+          {brandText(m.title, "display")}
         </h3>
-        <p className={cn("mt-4 max-w-[34rem] font-inter text-[16px] leading-[1.6] text-[#f0ece6]/80 md:text-[17px]", m.goal && "lg:mx-auto")}>
+        <p className={cn("mt-4 max-w-[34rem] font-body text-[16px] leading-[1.6] text-[#f0ece6]/80 md:text-[17px]", m.goal && "lg:mx-auto")}>
           {m.text}
         </p>
         {m.stat && (
           <p className="mt-5 flex items-baseline gap-3">
-            <span className="font-cormorant text-[52px] font-light leading-none text-[#c9a84c] lg:text-[60px]">{m.stat.value}</span>
-            <span className="font-inter text-[15px] text-text-secondary">{m.stat.label}</span>
+            <span className="font-display text-[52px] font-light leading-none text-[#c9a84c] lg:text-[60px]">{m.stat.value}</span>
+            <span className="font-body text-[15px] text-text-secondary">{m.stat.label}</span>
           </p>
         )}
         {m.link && (
           <Link
             href={m.link.href}
-            className="group mt-5 inline-flex items-center gap-2 font-inter text-[15px] font-medium text-[#c9a84c] transition-colors duration-300 hover:text-[#d4b968]"
+            className="group mt-5 inline-flex items-center gap-2 font-body text-[15px] font-medium text-[#c9a84c] transition-colors duration-300 hover:text-[#d4b968]"
           >
             {m.link.label}
             <ArrowRight size={16} aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1" />
@@ -230,7 +230,7 @@ export default function JourneyPath() {
   return (
     <section id="cesta" aria-labelledby="cesta-nadpis" className="overflow-clip bg-[#0b0906] py-28 md:py-40">
       <div className={t.container.wide}>
-        <h2 id="cesta-nadpis" className="font-cormorant text-[34px] font-light leading-[1.02] text-[#f0ece6] md:text-[52px]">
+        <h2 id="cesta-nadpis" className="font-display text-[34px] font-light leading-[1.02] text-[#f0ece6] md:text-[52px]">
           Od prvního kódu
           <br className="md:hidden" /> po vlastní firmu
         </h2>

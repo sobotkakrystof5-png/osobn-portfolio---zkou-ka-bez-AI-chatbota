@@ -61,7 +61,7 @@ function MobileNavGroup({ group, onNavigate }: { group: NavGroup; onNavigate: ()
     <motion.div variants={fadeIn} className="flex flex-col items-center">
       <div className="relative">
         <Link href={group.href} onClick={onNavigate}
-          className="font-cormorant font-light text-4xl xs:text-5xl text-[#f0ece6] hover:text-[#c9a84c] transition-colors duration-300">
+          className="font-display font-light text-4xl xs:text-5xl text-[#f0ece6] hover:text-[#c9a84c] transition-colors duration-300">
           {group.label}
         </Link>
         {/* 44×44 px dotykový terč, ikona uprostřed. */}
@@ -92,7 +92,7 @@ function MobileNavGroup({ group, onNavigate }: { group: NavGroup; onNavigate: ()
               {group.items.map((item) => (
                 <li key={`${item.href}-${item.label}`}>
                   <Link href={item.href} onClick={onNavigate}
-                    className="flex min-h-11 items-center gap-2 font-inter font-normal text-[13px] uppercase tracking-[0.1em] text-text-secondary hover:text-[#f0ece6] transition-colors duration-300">
+                    className="flex min-h-11 items-center gap-2 font-body font-normal text-[13px] uppercase tracking-[0.1em] text-text-secondary hover:text-[#f0ece6] transition-colors duration-300">
                     {item.label}
                     {item.comingSoon ? (
                       <span className="border border-accent/40 text-accent text-[10px] uppercase px-1.5 py-0.5 leading-none tracking-[0.08em]">
@@ -160,7 +160,7 @@ export default function Navbar() {
           {/* Logo */}
           <Link href="/" className="flex flex-col leading-none group shrink-0" aria-label="VIZEON">
             <span className="font-cormorant font-light text-[22px] tracking-widest text-[#f0ece6] group-hover:text-[#c9a84c] transition-colors duration-300">VIZEON</span>
-            <span className="font-inter font-normal text-[9px] uppercase tracking-[0.25em] text-text-secondary">Vize. Vývoj. Výsledky.</span>
+            <span className="font-body font-normal text-[9px] uppercase tracking-[0.25em] text-text-secondary">Vize. Vývoj. Výsledky.</span>
           </Link>
 
           {/* Desktop nav od xl (1280 px), pod tím hamburger. Lišta má od
@@ -174,7 +174,7 @@ export default function Navbar() {
                 <NavDropdown key={entry.href} {...entry} />
               ) : (
                 <Link key={entry.href} href={entry.href}
-                  className="font-inter font-normal text-[12px] tracking-[0.08em] text-text-secondary hover:text-[#f0ece6] transition-colors duration-300 uppercase whitespace-nowrap">
+                  className="font-body font-normal text-[12px] tracking-[0.08em] text-text-secondary hover:text-[#f0ece6] transition-colors duration-300 uppercase whitespace-nowrap">
                   {entry.label}
                 </Link>
               )
@@ -183,7 +183,7 @@ export default function Navbar() {
 
           {/* CTA je od xl v liště, pod ním v hamburger menu. Plná zlatá výplň, ať je to jasně hlavní CTA lišty;
               whitespace-nowrap, ať se text nikdy nezalomí. */}
-          <CTAButton location="lista" interest={cta.interest} className="hidden xl:inline-flex shrink-0 flex-col items-center gap-0.5 whitespace-nowrap font-inter text-[#080808] bg-[#c9a84c] px-6 py-2 hover:bg-[#d4b968] transition-all duration-300">
+          <CTAButton location="lista" interest={cta.interest} className="hidden xl:inline-flex shrink-0 flex-col items-center gap-0.5 whitespace-nowrap font-body text-[#080808] bg-[#c9a84c] px-6 py-2 hover:bg-[#d4b968] transition-all duration-300">
             <NavCtaContent label={cta.label} />
           </CTAButton>
 
@@ -214,13 +214,13 @@ export default function Navbar() {
                 ) : (
                   <MotionLink key={entry.href} href={entry.href} variants={fadeIn}
                     onClick={() => setMenuOpen(false)}
-                    className="font-cormorant font-light text-4xl xs:text-5xl text-[#f0ece6] hover:text-[#c9a84c] transition-colors duration-300">
+                    className="font-display font-light text-4xl xs:text-5xl text-[#f0ece6] hover:text-[#c9a84c] transition-colors duration-300">
                     {entry.label}
                   </MotionLink>
                 )
               )}
               <motion.div variants={fadeIn} className="mt-4 xs:mt-6">
-                <CTAButton location="mobilni-menu" interest={cta.interest} className="inline-flex flex-col items-center gap-0.5 whitespace-nowrap font-inter text-[#080808] bg-[#c9a84c] px-8 py-2.5 hover:bg-[#d4b968] transition-all duration-300">
+                <CTAButton location="mobilni-menu" interest={cta.interest} className="inline-flex flex-col items-center gap-0.5 whitespace-nowrap font-body text-[#080808] bg-[#c9a84c] px-8 py-2.5 hover:bg-[#d4b968] transition-all duration-300">
                   <NavCtaContent label={cta.label} />
                 </CTAButton>
               </motion.div>
