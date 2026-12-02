@@ -276,13 +276,13 @@
         "/blog/chatbot-na-web-cena"
       ],
       "facts": [
-        "Automatizace od 4 999 Kč, pevná cena předem, 14 dní podpory po spuštění zdarma (lib/data/pricing.ts, AUTOMATION_PACKAGE)",
+        "cenu automatizace v článku neuvádět: řešení na míru se oceňuje až v nabídce po konzultaci (pevná cena balíčku neplatí; ceny uvádět jen u nástrojů Make, Zapier, n8n)",
         "realizuje VIZEON jako řešení na míru (lib/data/pricing.ts, kategorie Řešení na míru)",
         "případy použití v lib/data/automation-pages.ts (automatizace-procesu, ai-agenti)",
         "ceny Make, Zapier, n8n jen z oficiálních ceníků s datem ověření; dotace pro MSP zmínit jen po ověření na oficiálním webu ministerstva"
       ],
       "publishAt": "2026-11-29T14:00:00+01:00",
-      "notes": "Vybráno 22. 11. 2026: „automatizace pro firmy“ v našeptávači, české zdroje řídké (vendor FlowHunt v USD, chybný výpočet návratnosti), mezera v příkladech z řemesel a služeb a v českých nástrojích (Fakturoid, iDoklad, Pohoda). Prodejní stránka s cenou od 4 999 Kč. Slovo „automatizace fakturace“ nechávám na samostatný článek."
+      "notes": "Vybráno 22. 11. 2026: „automatizace pro firmy“ v našeptávači, české zdroje řídké (vendor FlowHunt v USD, chybný výpočet návratnosti), mezera v příkladech z řemesel a služeb a v českých nástrojích (Fakturoid, iDoklad, Pohoda). Prodejní stránka /reseni-na-miru bez ceny (cena až v nabídce). Slovo „automatizace fakturace“ nechávám na samostatný článek."
     },
     {
       "slug": "chatbot-na-web-cena",

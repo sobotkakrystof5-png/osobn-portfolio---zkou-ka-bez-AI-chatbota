@@ -111,7 +111,7 @@ export function BeforeAfter() {
         </div>
       </div>
 
-      <ul aria-live="polite">
+      <ul>
         {ROWS.map((row, index) => {
           return (
             <li
