@@ -83,7 +83,7 @@ export default function Hero() {
     };
   }, []);
 
-  const words = ["Weby", "a", "e-shopy,", "které", "spojují", "moderní", "design,", "SEO", "a", "automatizaci", "procesů."];
+  const words = ["Weby,", "e-shopy", "a", "řešení", "na", "míru,", "které", "vaší", "firmě", "šetří\u00a0čas."]; // nedělitelná mezera: „čas.“ nesmí zůstat na řádku sám
 
   return (
     <section id="hero" className="relative min-h-screen flex items-center justify-center overflow-hidden bg-[#080808]" aria-label="Úvodní sekce">
@@ -103,11 +103,11 @@ export default function Hero() {
             (LCP 5–7 s). Proto i kratší zpoždění než dřív (podtitulek míval 0,8 s). */}
         <h1
           className="font-display font-light leading-[1.12] text-[38px] sm:text-[48px] md:text-[62px] lg:text-[76px] text-[#f0ece6] mb-5 md:mb-6"
-          aria-label="Weby a e-shopy, které spojují moderní design, SEO a automatizaci procesů.">
+          aria-label="Weby, e-shopy a řešení na míru, které vaší firmě šetří čas.">
           {words.map((word, i) => (
             <Fragment key={i}>
               <span style={heroIn(i * 50, 45)}
-                className={`hero-in inline-block ${i >= 7 ? "italic" : ""}`}>
+                className={`hero-in inline-block ${i >= 6 ? "italic" : ""}`}>
                 {word}
               </span>
               {/* Mezera jako reálný text uzel MIMO inline-block span (ne jen CSS
@@ -126,7 +126,7 @@ export default function Hero() {
             stránky (audit on-page). Text a vzhled zůstávají stejné. */}
         <p style={heroIn(200, 0)}
           className="hero-in font-body font-normal text-[15px] md:text-[17px] leading-[1.7] text-text-secondary max-w-lg mx-auto mb-8 md:mb-10 text-left">
-          Pro živnostníky a malé i střední firmy stavím komplexní řešení na míru: weby a e-shopy, automatizaci procesů a AI chatboty. Komunikujete přímo se mnou, od první konzultace až po spuštění.
+          Pro živnostníky a malé i střední firmy stavím weby a e-shopy. A když firma ztrácí čas, přijdu, najdu proč a postavím jí CRM, aplikaci nebo automatizaci na míru. Komunikujete přímo se mnou, od první konzultace až po spuštění.
         </p>
 
         <div style={heroIn(350, 0)}
@@ -143,7 +143,7 @@ export default function Hero() {
         {/* Třetí pilíř nabídky hned pod hlavními CTA, ještě nad ohybem. */}
         <div style={heroIn(450, 0)} className="hero-in flex flex-col items-center">
           <p className="font-body font-normal text-[12px] text-text-secondary">
-            Weby, e-shopy i systémy pro vaši firmu ·{" "}
+            Analýza vaší firmy zdarma ·{" "}
             <Link href="/reseni-na-miru" className="text-[#c9a84c] hover:underline">
               Řešení na míru →
             </Link>
