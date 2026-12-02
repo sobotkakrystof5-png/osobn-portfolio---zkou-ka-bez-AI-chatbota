@@ -49,7 +49,7 @@ export const REMESLA: IndustryPage[] = [
         "Tvorba webu pro řemeslníky: galerie realizací, poptávka s fotkou z mobilu a nalezení na Googlu i Seznamu. Promo Page od 9 999 Kč, hotovo do 10 pracovních dní.",
     },
     serviceType: "Tvorba webových stránek pro řemeslníky",
-    h1: { lead: "Web pro řemeslníky,", accent: "který prodává vaši práci." },
+    h1: { lead: "Web pro řemeslníky", accent: "s galerií realizací a poptávkou s fotkou." },
     intro:
       "Tvoříme webové stránky pro řemeslníky. Zákazník uvidí vaše realizace, pochopí, co děláte, a pošle poptávku dřív, než zavolá konkurenci.",
     scene: {
@@ -105,6 +105,14 @@ export const REMESLA: IndustryPage[] = [
         q: "Pomůže mi web i u zákazníků z okolí?",
         a: "Ano. Základ SEO je v ceně každého webu, nadpisy a texty stavíme na místních dotazech. Když chcete být vidět i v mapách, pomůžeme s lokálním SEO.",
       },
+      {
+        q: "Můžu mít na webu ceník, když je každá zakázka jiná?",
+        a: "Můžete. Většině řemeslníků stačí cena od u běžných prací, zbytek se domluví nad poptávkou. Komu cena nesedí, ozve se jinam a vy nejedete na zbytečnou obhlídku.",
+      },
+      {
+        q: "Jak na webu ukázat recenze zákazníků?",
+        a: "Dáme je přímo k realizacím, ke kterým patří. Na hodnocení z Googlu vede odkaz na váš profil, protože tam se lidé dívají nejdřív.",
+      },
     ],
     related: ["web-pro-zamecniky", "web-pro-truhlare", "web-pro-malire", "web-pro-elektrikare"],
     links: [
@@ -136,7 +144,7 @@ export const REMESLA: IndustryPage[] = [
         "Web pro zámečnictví s nonstop tlačítkem na odemčení, ceníkem úkonů, galerií kovovýroby a poptávkou z mobilu. Od 9 999 Kč, hotovo do 10 pracovních dní.",
     },
     serviceType: "Tvorba webových stránek pro zámečníky a zámečnictví",
-    h1: { lead: "Web pro zámečníky,", accent: "který otevře dveře zakázkám." },
+    h1: { lead: "Web pro zámečníky a zámečnictví", accent: "s nonstop tlačítkem volání a ceníkem." },
     intro:
       "Děláme webové stránky pro zámečníky a zámečnictví. Nonstop kontakt pro zabouchnuté dveře, jasný ceník a galerie kovovýroby, která přivede i větší zakázky.",
     scene: {
@@ -186,6 +194,14 @@ export const REMESLA: IndustryPage[] = [
         q: "Dá se na web přidat i kovovýroba, nejen zámečnické práce?",
         a: "Ano. Kovovýroba dostane vlastní galerii a poptávku, aby přiváděla větší zakázky než jen odemykání.",
       },
+      {
+        q: "Najdou mě lidé, kteří hledají zámečníka ve svém městě?",
+        a: "Když web jasně říká, kam jezdíte, tak ano. Lidé píšou třeba „zámečník Brno ceník“, takže město i ceník patří do textu. Kvůli mapám web propojíme s vaším profilem na Googlu.",
+      },
+      {
+        q: "Pomůžete mi i s logem?",
+        a: "Ano, za 699 Kč. Dostanete ho v SVG, PNG i PDF a použijete ho na webu i na polepu dodávky.",
+      },
     ],
     related: ["web-pro-kovare", "web-pro-instalatery", "web-pro-elektrikare", "web-pro-remeslniky"],
     links: [LOCAL_SEO],
@@ -201,7 +217,7 @@ export const REMESLA: IndustryPage[] = [
         "Tvorba webu pro kováře a umělecké kovářství: velké fotky detailů, zakázková výroba, restaurování a poptávka s rozměry. Od 9 999 Kč, hotovo do 10 pracovních dní.",
     },
     serviceType: "Tvorba webových stránek pro kováře a umělecké kovářství",
-    h1: { lead: "Web pro kováře,", accent: "kde vynikne každý úder kladiva." },
+    h1: { lead: "Web pro kováře a kovářství", accent: "s galerií výrobků a poptávkou podle rozměrů." },
     intro:
       "Stavíme webové stránky pro kováře a umělecká kovářství. Velké fotky ukážou detail práce a poptávka s rozměry přivede zakázky na brány, zábradlí i restaurování.",
     scene: {
@@ -253,6 +269,14 @@ export const REMESLA: IndustryPage[] = [
         q: "Můžu nabízet i restaurování a opravy?",
         a: "Ano, jako samostatnou službu s vlastní galerií. Pro obce a majitele památek bývá hlavním důvodem poptávky.",
       },
+      {
+        q: "Jak uvést ceny, když je každý kus originál?",
+        a: "Napište cenu od u věcí, které děláte často, třeba u metru zábradlí nebo u brány. Na zbytek je poptávka s rozměry. Zákazník aspoň tuší, v jakém pásmu se pohybuje.",
+      },
+      {
+        q: "Najdou mě zákazníci i z jiných krajů?",
+        a: "Ano. Kované zábradlí nebo bránu lidé hledají podle výrobku a za dobrým kovářem klidně pojedou přes půl republiky. Texty proto stavíme na výrobcích, ne na městě.",
+      },
     ],
     related: ["web-pro-zamecniky", "web-pro-rezbare", "web-pro-truhlare", "web-pro-remeslniky"],
     links: [LOCAL_SEO],
@@ -268,7 +292,7 @@ export const REMESLA: IndustryPage[] = [
         "Web pro řezbáře: galerie podle stylu a materiálu, příběh každé práce a poptávka podle inspirace zákazníka. Od 9 999 Kč, hotovo do 10 pracovních dní.",
     },
     serviceType: "Tvorba webových stránek pro řezbáře",
-    h1: { lead: "Web pro řezbáře,", accent: "kde má každá řezba příběh." },
+    h1: { lead: "Web pro řezbáře a řezbářství", accent: "s galerií a poptávkou podle předlohy." },
     intro:
       "Tvoříme webové stránky pro řezbáře, na kterých vynikne ruční práce. Galerie podle stylu, příběhy realizací a poptávka, do které zákazník přiloží svou inspiraci.",
     scene: {
@@ -320,6 +344,14 @@ export const REMESLA: IndustryPage[] = [
         q: "Můžu nabízet i opravy a restaurování starších řezeb?",
         a: "Ano, jako samostatnou službu s ukázkami před a po.",
       },
+      {
+        q: "Jak uvést ceny u zakázkové řezby?",
+        a: "U typických prací stačí cena od. Zbytek vyřeší poptávka, ke které zákazník přiloží fotku nebo nákres toho, co chce.",
+      },
+      {
+        q: "Můžu přes web přijímat zakázky z celé republiky?",
+        a: "Můžete. Řezbu nikdo nehledá podle města, lidé píšou třeba „vyřezávaná cedule“ nebo „dřevěná socha na zakázku“. Na takové dotazy web postavíme.",
+      },
     ],
     related: ["web-pro-kovare", "web-pro-truhlare", "web-pro-remeslniky", "web-pro-fotografy"],
   },
@@ -334,7 +366,7 @@ export const REMESLA: IndustryPage[] = [
         "Web pro studnaře: typy studní a povolení srozumitelně, oblast působnosti, reference a poptávka s lokalitou pozemku. Od 9 999 Kč, hotovo do 10 dní.",
     },
     serviceType: "Tvorba webových stránek pro studnaře a studnařské firmy",
-    h1: { lead: "Web pro studnaře,", accent: "který ukáže práci pod zemí." },
+    h1: { lead: "Web pro studnaře a vrtání studní", accent: "s poptávkou podle lokality." },
     intro:
       "Tvoříme webové stránky pro studnaře a studnařské firmy. Srozumitelně vysvětlí typy studní a povolení, ukážou reference a zákazník pošle poptávku rovnou s lokalitou.",
     scene: {
@@ -389,6 +421,14 @@ export const REMESLA: IndustryPage[] = [
         q: "Jak vysvětlit odborný postup, aby to neznělo jako reklama?",
         a: "Krátce a věcně: co zjistíte na místě, jak dlouho práce trvá a co zákazník dostane na konci. Texty připravíme spolu s vámi.",
       },
+      {
+        q: "Můžu na webu uvést orientační cenu vrtání?",
+        a: "Měli byste. „Vrtání studny cena za metr“ patří k nejčastějším dotazům v oboru. Cena za metr a výčet toho, co v ní je, dá zákazníkovi představu ještě před telefonátem.",
+      },
+      {
+        q: "Najdou mě lidé z okolí, kde vrtám?",
+        a: "Ano. Na web dáme obce a okresy, kam jezdíte, a propojíme ho s profilem na Googlu. Kdo hledá studnaře u sebe, uvidí vás i v mapách.",
+      },
     ],
     related: ["web-pro-sanace", "web-pro-zahradniky", "web-pro-instalatery", "web-pro-remeslniky"],
     links: [LOCAL_SEO],
@@ -404,7 +444,7 @@ export const REMESLA: IndustryPage[] = [
         "Tvorba webu pro malíře a natěrače: fotky před a po, přehled prací a poptávka s fotkou místnosti. Promo Page od 9 999 Kč, hotovo do 10 pracovních dní.",
     },
     serviceType: "Tvorba webových stránek pro malíře a natěrače",
-    h1: { lead: "Web pro malíře pokojů,", accent: "kde mluví fotky před a po." },
+    h1: { lead: "Web pro malíře pokojů a natěrače", accent: "s fotkami před a po." },
     intro:
       "Stavíme webové stránky pro malíře a natěrače, na kterých rozdíl před a po prodává sám. Zákazník pošle poptávku s fotkou místnosti a vy rovnou odhadnete rozsah.",
     scene: {
@@ -455,6 +495,14 @@ export const REMESLA: IndustryPage[] = [
         q: "Můžu na webu vysvětlit, jak to chodí s vyklízením a úklidem?",
         a: "Ano a doporučujeme to. Krátká sekce o přípravě ušetří desítky stejných dotazů po telefonu.",
       },
+      {
+        q: "Mám na webu uvádět cenu za metr čtvereční?",
+        a: "Vyplatí se to. Lidé hledají „malování bytu cena za m2“ dřív, než vůbec někomu zavolají. Když cenu najdou u vás, ozvou se vám.",
+      },
+      {
+        q: "Jak na webu ukázat recenze zákazníků?",
+        a: "Ke každé proměně před a po můžete dát pár vět od zákazníka. Na hodnocení z Googlu vede odkaz na váš profil.",
+      },
     ],
     related: ["web-pro-sanace", "web-pro-truhlare", "web-pro-zahradniky", "web-pro-remeslniky"],
     links: [LOCAL_SEO],
@@ -470,7 +518,7 @@ export const REMESLA: IndustryPage[] = [
         "Tvorba webu pro sanaci vlhkého zdiva: příčiny vlhkosti srozumitelně, metody sanace, fotky před a po a poptávka s fotkou zdiva. Od 9 999 Kč.",
     },
     serviceType: "Tvorba webových stránek pro sanační firmy",
-    h1: { lead: "Web pro sanační firmy,", accent: "který vysvětlí, proč zeď vlhne." },
+    h1: { lead: "Web pro sanační firmy a sanaci zdiva", accent: "s poptávkou s fotkou zdiva." },
     intro:
       "Tvoříme webové stránky pro firmy, které sanují vlhké zdivo. Zákazník pochopí příčinu problému, uvidí výsledky před a po a pošle poptávku rovnou s fotkou zdi.",
     scene: {
@@ -521,6 +569,14 @@ export const REMESLA: IndustryPage[] = [
         q: "Jak ukázat výsledek, když zdivo vysychá měsíce?",
         a: "Fotkami před, během a po a měřením vlhkosti v čase. Na webu to ukážeme jako jednoduchou časovou osu.",
       },
+      {
+        q: "Můžu na webu uvést orientační cenu sanace?",
+        a: "Ano, třeba cenu od za běžný metr podle metody. Kdo hledá „sanace vlhkého zdiva cena“, chce číslo. Když ho dostane, poptává vážněji.",
+      },
+      {
+        q: "Jak na webu ukázat recenze zákazníků?",
+        a: "Nejlíp slovy zákazníka pár měsíců po zásahu, kdy už je výsledek vidět. Dáme je k fotkám a odkážeme na hodnocení na Googlu.",
+      },
     ],
     related: ["web-pro-studnare", "web-pro-malire", "web-pro-instalatery", "web-pro-remeslniky"],
     links: [LOCAL_SEO, { label: "Obsahové SEO: články, které přivádí zákazníky", href: "/sluzby/seo-optimalizace/obsahove-seo" }],
@@ -536,7 +592,7 @@ export const REMESLA: IndustryPage[] = [
         "Tvorba webu pro truhlářství a tesařství: galerie kuchyní a nábytku na míru, materiály a poptávka s fotkou a rozměry prostoru. Od 9 999 Kč, hotovo do 10 dní.",
     },
     serviceType: "Tvorba webových stránek pro truhláře a tesaře",
-    h1: { lead: "Web pro truhláře a tesaře,", accent: "kde vynikne poctivé dřevo." },
+    h1: { lead: "Web pro truhláře a tesaře", accent: "s galerií zakázek a poptávkou s rozměry." },
     intro:
       "Stavíme webové stránky pro truhláře a tesaře. Galerie kuchyní, nábytku a krovů prodává za vás a zákazník pošle poptávku s fotkou i rozměry prostoru.",
     scene: {
@@ -588,6 +644,14 @@ export const REMESLA: IndustryPage[] = [
         q: "Jak často mám galerii doplňovat?",
         a: "Stačí pár nových realizací za čtvrtletí. Aktuální galerie působí živě a pomáhá i ve vyhledávačích.",
       },
+      {
+        q: "Jak na webu ukázat cenu kuchyně nebo nábytku na míru?",
+        a: "Cenou od u typických zakázek, třeba u kuchyňské linky za běžný metr. Přesnou cenu spočítáte z poptávky, kam zákazník rovnou napíše rozměry a přiloží fotku.",
+      },
+      {
+        q: "Jak na webu ukázat recenze zákazníků?",
+        a: "Krátkou větou od zákazníka u zakázky v galerii. Hodnocení z Googlu zůstanou na vašem profilu a web na ně odkáže.",
+      },
     ],
     related: ["web-pro-kovare", "web-pro-rezbare", "web-pro-malire", "web-pro-remeslniky"],
     links: [LOCAL_SEO],
@@ -603,7 +667,7 @@ export const REMESLA: IndustryPage[] = [
         "Tvorba webu pro zahradníky a zahradní firmy: proměny zahrad před a po, služby podle sezóny, pravidelná údržba a poptávka s adresou pozemku. Od 9 999 Kč.",
     },
     serviceType: "Tvorba webových stránek pro zahradníky a zahradní firmy",
-    h1: { lead: "Web pro zahradníky,", accent: "který kvete celý rok." },
+    h1: { lead: "Web pro zahradníky a údržbu zahrad", accent: "s proměnami před a po a nabídkou podle sezóny." },
     intro:
       "Tvoříme webové stránky pro zahradníky a zahradní firmy. Proměny zahrad před a po, služby podle sezóny a pravidelná údržba, která vám drží práci i v zimě.",
     scene: {
@@ -654,6 +718,14 @@ export const REMESLA: IndustryPage[] = [
         q: "Jak často doplňovat galerii?",
         a: "Ideálně po každé větší realizaci. Stačí pár fotek před a po ze stejného místa.",
       },
+      {
+        q: "Můžu mít na webu ceník údržby zahrad?",
+        a: "Ano a vyplatí se to. Ceny sečení nebo stříhání živého plotu lidé hledají hlavně na jaře. Kdo cenu vidí, poptá rovnou.",
+      },
+      {
+        q: "Pomůžete mi i s logem?",
+        a: "Ano. Logo navrhneme za 699 Kč a dostanete ho v SVG, PNG i PDF, takže ho dáte na web i na auto.",
+      },
     ],
     related: ["web-pro-studnare", "web-pro-truhlare", "web-pro-malire", "web-pro-remeslniky"],
     links: [LOCAL_SEO],
@@ -669,7 +741,7 @@ export const REMESLA: IndustryPage[] = [
         "Tvorba webu pro instalatéry a topenáře: nonstop tlačítko na havárie, přehled specializací, oprávnění na plyn a rychlá poptávka. Od 9 999 Kč, hotovo do 10 dní.",
     },
     serviceType: "Tvorba webových stránek pro instalatéry a topenáře",
-    h1: { lead: "Web pro instalatéry,", accent: "kterému neuteče žádná havárie." },
+    h1: { lead: "Web pro instalatéry a topenáře", accent: "s nonstop havarijní linkou a ceníkem úkonů." },
     intro:
       "Děláme webové stránky pro instalatéry, topenáře a plynaře. Zákazník s prasklou trubkou zavolá jedním klepnutím a ten, kdo plánuje koupelnu, pošle poptávku s fotkou.",
     scene: {
@@ -719,6 +791,14 @@ export const REMESLA: IndustryPage[] = [
         q: "Dá se do formuláře přidat adresa a naléhavost?",
         a: "Ano. Hned poznáte, co řešit dnes a co počká na příští týden.",
       },
+      {
+        q: "Mám na webu uvádět cenu výjezdu a hodinovou sazbu?",
+        a: "Ano. „Instalatér ceník“ patří k nejčastějším dotazům v oboru a lidé v něm hledají hlavně cenu výjezdu. Když ji máte napsanou, odpadnou telefonáty jen kvůli ceně.",
+      },
+      {
+        q: "Jak na webu ukázat recenze zákazníků?",
+        a: "U havárie rozhoduje rychlost, ale lidé si i tak přečtou, co o vás píšou ostatní. Pár hodnocení dáme na úvod webu a přidáme odkaz na profil na Googlu.",
+      },
     ],
     related: ["web-pro-elektrikare", "web-pro-zamecniky", "web-pro-autoservisy", "web-pro-remeslniky"],
     links: [LOCAL_SEO],
@@ -734,7 +814,7 @@ export const REMESLA: IndustryPage[] = [
         "Web pro elektrikáře: nonstop kontakt na havárie, objednávka revize, oprávnění na očích a fotovoltaika. Od 9 999 Kč, hotovo do 10 pracovních dní.",
     },
     serviceType: "Tvorba webových stránek pro elektrikáře",
-    h1: { lead: "Web pro elektrikáře,", accent: "na který se dovolá i ve tmě." },
+    h1: { lead: "Web pro elektrikáře", accent: "s nonstop kontaktem a objednávkou revize." },
     intro:
       "Tvoříme webové stránky pro elektrikáře. Kdo má výpadek proudu, zavolá jedním klepnutím. Kdo potřebuje revizi nebo fotovoltaiku, pošle poptávku i v noci.",
     scene: {
@@ -783,6 +863,14 @@ export const REMESLA: IndustryPage[] = [
       {
         q: "Jak na webu ukázat oprávnění a odbornou způsobilost?",
         a: "Krátce u služeb a v sekci o vás, ideálně s číslem osvědčení. U elektra nahrazuje fotku hotové práce.",
+      },
+      {
+        q: "Najdou mě lidé, kteří hledají elektrikáře ve svém městě?",
+        a: "Ano, když web řekne, kde působíte. Texty stavíme na dotazech typu „elektrikář Brno“ a web propojíme s profilem na Googlu, takže vás lidé uvidí i v mapách.",
+      },
+      {
+        q: "Pomůžete mi i s logem?",
+        a: "Ano, za 699 Kč. Logo dostanete v SVG, PNG i PDF a použijete ho na webu, na revizních zprávách i na autě.",
       },
     ],
     related: ["web-pro-instalatery", "web-pro-zamecniky", "web-pro-autoservisy", "web-pro-remeslniky"],

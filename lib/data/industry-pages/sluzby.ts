@@ -35,6 +35,7 @@ const LOCAL_SEO = { label: "Lokální SEO: buďte vidět ve svém okolí", href:
 const BOOKING = { label: "Rezervační systémy a systémy na míru", href: "/sluzby/systemy-na-miru" };
 const AUTOMATION = { label: "Automatizace poptávek a připomínek", href: "/automatizace/automatizace-procesu" };
 
+const RESERVATION_COST = { label: "Kolik stojí rezervační systém v roce 2026", href: "/blog/kolik-stoji-rezervacni-system" };
 const BOOKING_SHIFTS_HEADING = "Kde dnes přicházíte o klientky";
 
 export const SLUZBY: IndustryPage[] = [
@@ -48,7 +49,7 @@ export const SLUZBY: IndustryPage[] = [
         "Tvorba webu pro kadeřnictví a barbershopy s online rezervací, ceníkem a galerií účesů. Klientky se objednají samy, i když zrovna stříháte. Pro Web od 14 999 Kč.",
     },
     serviceType: "Tvorba webových stránek pro kadeřnictví",
-    h1: { lead: "Web pro kadeřnictví,", accent: "kde se klientky objednají samy." },
+    h1: { lead: "Web pro kadeřnictví", accent: "s online rezervací a připomínkou termínu." },
     intro:
       "Tvoříme webové stránky pro kadeřnictví a barbershopy s online rezervací. Klientka si vybere službu i čas, zatímco vy stříháte, a před termínem jí přijde připomínka.",
     scene: {
@@ -100,9 +101,21 @@ export const SLUZBY: IndustryPage[] = [
         q: "Musím mít profesionální fotky salonu?",
         a: "Ne. Stačí kvalitní fotky z mobilu při dobrém světle. Poradíme, co nafotit, aby salon i účesy vynikly.",
       },
+      {
+        q: "Kolik stojí rezervační systém pro kadeřnictví?",
+        a: "Hotové systémy mají bezplatný tarif s limitem rezervací. Placené začínají zhruba na 170 až 220 Kč měsíčně bez DPH, rezervace v ZakazIQ stojí 249 Kč měsíčně. Který se vyplatí, záleží hlavně na tom, kolik máte klientek.",
+      },
+      {
+        q: "Uvidí mě klientky i v Google Mapách?",
+        a: "Ano, pokud máte vyplněný profil na Googlu. Web s ním propojíme a s nastavením pomůžeme v rámci lokálního SEO.",
+      },
+      {
+        q: "Hodí se web i pro barbershop?",
+        a: "Ano. Rezervace i ceník fungují stejně jako u salonu, liší se hlavně vzhled a fotky.",
+      },
     ],
     related: ["web-pro-kosmeticky", "web-pro-masery-a-wellness", "web-pro-fitness-trenery", "web-pro-fotografy"],
-    links: [BOOKING, LOCAL_SEO],
+    links: [BOOKING, LOCAL_SEO, RESERVATION_COST],
   },
 
   {
@@ -115,7 +128,7 @@ export const SLUZBY: IndustryPage[] = [
         "Tvorba webu pro maséry, masážní salony a wellness: klidný design, online rezervace podle délky procedury a dárkové poukazy. Pro Web od 14 999 Kč.",
     },
     serviceType: "Tvorba webových stránek pro maséry a wellness studia",
-    h1: { lead: "Web pro maséry a wellness,", accent: "který uklidní na první pohled." },
+    h1: { lead: "Web pro maséry a wellness", accent: "s rezervací podle délky masáže." },
     intro:
       "Tvoříme webové stránky pro maséry a wellness studia. Klidný design naladí na relaxaci a klient si rezervuje masáž podle délky procedury, aniž by vás rušil při práci.",
     scene: {
@@ -167,9 +180,17 @@ export const SLUZBY: IndustryPage[] = [
         q: "Co když klient potřebuje termín zrušit nebo přeobjednat?",
         a: "Zvládne to sám přes odkaz v potvrzení, podle pravidel, která nastavíte, třeba nejpozději 24 hodin předem.",
       },
+      {
+        q: "Kolik stojí rezervační systém pro maséry?",
+        a: "Začínající masérce často stačí bezplatný tarif hotového systému, jen má limit rezervací. Placené tarify vyjdou zhruba na 170 až 220 Kč měsíčně bez DPH, rezervace v ZakazIQ na 249 Kč měsíčně.",
+      },
+      {
+        q: "Hodí se web i pro mobilního maséra?",
+        a: "Ano. Místo adresy salonu ukážeme oblast, kam jezdíte, a rezervace se zeptá na místo. Do ceníku jde i doprava.",
+      },
     ],
     related: ["web-pro-kosmeticky", "web-pro-kadernictvi", "web-pro-fitness-trenery", "web-pro-fotografy"],
-    links: [BOOKING, LOCAL_SEO],
+    links: [BOOKING, LOCAL_SEO, RESERVATION_COST],
   },
 
   {
@@ -182,7 +203,7 @@ export const SLUZBY: IndustryPage[] = [
         "Tvorba webu pro kosmetičky a kosmetické salony: online rezervace ošetření, ceník, galerie proměn a dárkové poukazy. Pro Web od 14 999 Kč.",
     },
     serviceType: "Tvorba webových stránek pro kosmetičky a kosmetické salony",
-    h1: { lead: "Web pro kosmetičky,", accent: "kde je termín na dvě kliknutí." },
+    h1: { lead: "Web pro kosmetičky a kosmetické salony", accent: "s online rezervací a ceníkem." },
     intro:
       "Tvoříme webové stránky pro kosmetičky a kosmetické salony. Klientka zjistí, co ošetření obnáší, uvidí výsledky a rezervuje termín dřív, než zavře prohlížeč.",
     scene: {
@@ -234,9 +255,17 @@ export const SLUZBY: IndustryPage[] = [
         q: "Dá se na web přidat prodej permanentek?",
         a: "Ano, jako objednávku permanentky na sérii ošetření. Klientky se k vám vracejí pravidelně.",
       },
+      {
+        q: "Hodí se web i pro nehtové studio?",
+        a: "Ano. Rezervace a ceník fungují stejně a galerie nehtů je u studia to hlavní. Podle ní si vás klientky vybírají.",
+      },
+      {
+        q: "Mám na webu uvádět ceník ošetření?",
+        a: "Ano. Klientka, která vidí cenu, se objedná rovnou a nemusí psát dotaz. Ceník je navíc věc, kterou lidé u salonů hledají nejčastěji.",
+      },
     ],
     related: ["web-pro-kadernictvi", "web-pro-masery-a-wellness", "web-pro-fitness-trenery", "web-pro-fotografy"],
-    links: [BOOKING, LOCAL_SEO],
+    links: [BOOKING, LOCAL_SEO, RESERVATION_COST],
   },
 
   {
@@ -249,7 +278,7 @@ export const SLUZBY: IndustryPage[] = [
         "Tvorba webu pro osobní a fitness trenéry: rezervace tréninků, balíčky a ceník, skupinové lekce s kapacitou a představení vašeho stylu. Pro Web od 14 999 Kč.",
     },
     serviceType: "Tvorba webových stránek pro fitness a osobní trenéry",
-    h1: { lead: "Web pro fitness trenéry,", accent: "který vám plní kalendář." },
+    h1: { lead: "Web pro fitness a osobní trenéry", accent: "s rezervací tréninků a lekcí." },
     intro:
       "Tvoříme webové stránky pro osobní trenéry a fitness lektory. Ukážou váš styl a balíčky tréninků a nový klient si sám zarezervuje úvodní konzultaci.",
     scene: {
@@ -301,9 +330,17 @@ export const SLUZBY: IndustryPage[] = [
         q: "Můžu přes web prodávat i online tréninkové plány?",
         a: "Ano, jako objednávku plánu. Způsob platby a doručení probereme na konzultaci.",
       },
+      {
+        q: "Pomůže mi web získat nové klienty?",
+        a: "Pomůže, když vás lidé najdou. Hledají třeba „osobní trenér Ostrava“ nebo „trénink na hubnutí“ a na takových dotazech stavíme texty. Rezervace pak z návštěvy udělá první trénink.",
+      },
+      {
+        q: "Mám na webu uvádět cenu tréninku?",
+        a: "Ano. Cenu lekce a permanentky hledá skoro každý, kdo o trenérovi uvažuje. Kdo ji vidí, napíše vám, až když mu sedí.",
+      },
     ],
     related: ["web-pro-masery-a-wellness", "web-pro-kosmeticky", "web-pro-kadernictvi", "web-pro-fotografy"],
-    links: [BOOKING, LOCAL_SEO],
+    links: [BOOKING, LOCAL_SEO, RESERVATION_COST],
   },
 
   {
@@ -316,7 +353,7 @@ export const SLUZBY: IndustryPage[] = [
         "Tvorba webu pro účetní a účetní kanceláře: služby lidsky, poptávka s formou podnikání a počtem dokladů a důvěryhodný design. Promo Page od 9 999 Kč.",
     },
     serviceType: "Tvorba webových stránek pro účetní a účetní kanceláře",
-    h1: { lead: "Web pro účetní,", accent: "kterému klient svěří svá čísla." },
+    h1: { lead: "Web pro účetní a účetní kanceláře", accent: "s orientační cenou podle počtu dokladů." },
     intro:
       "Tvoříme webové stránky pro účetní a účetní kanceláře. Důvěryhodný design, služby popsané lidsky a poptávka, ze které hned poznáte typ klienta i rozsah práce.",
     scene: {
@@ -372,6 +409,14 @@ export const SLUZBY: IndustryPage[] = [
         q: "Zvládne web bezpečně přijímat dokumenty od klientů?",
         a: "Web slouží k prvnímu kontaktu a poptávce. Pro citlivé doklady doporučujeme nástroj k tomu určený, třeba datovou schránku nebo šifrované úložiště, a na webu na něj odkážeme.",
       },
+      {
+        q: "Jak mi web pomůže získat nové klienty?",
+        a: "Podnikatelé hledají účetní podle města a podle toho, jak podnikají. Na to web postavíme a přidáme poptávku, která se rovnou zeptá na formu podnikání a počet dokladů.",
+      },
+      {
+        q: "Mám na webu zveřejnit ceník účetních služeb?",
+        a: "Aspoň cenu od. Orientační cena podle počtu dokladů vám ušetří dotazy od lidí, kteří hledají jen to nejlevnější.",
+      },
     ],
     related: ["web-pro-realitni-maklere", "web-pro-fotografy", "web-pro-autoservisy", "web-pro-kosmeticky"],
     links: [LOCAL_SEO, AUTOMATION],
@@ -387,7 +432,7 @@ export const SLUZBY: IndustryPage[] = [
         "Tvorba webu pro realitní makléře: osobní značka, reference prodejů, aktuální nabídky a formulář na ocenění nemovitosti, který přivádí prodávající. Od 9 999 Kč.",
     },
     serviceType: "Tvorba webových stránek pro realitní makléře",
-    h1: { lead: "Web pro realitní makléře,", accent: "který vám přivede prodávající." },
+    h1: { lead: "Web pro realitní makléře a kanceláře", accent: "s oceněním nemovitosti a referencemi." },
     intro:
       "Tvoříme webové stránky pro realitní makléře. Osobní značka a reference prodejů budují důvěru a formulář na ocenění nemovitosti vám přivádí nové zakázky.",
     scene: {
@@ -442,6 +487,14 @@ export const SLUZBY: IndustryPage[] = [
         q: "Dá se přidat kalkulačka orientační ceny nemovitosti?",
         a: "Ano. Prodávající zadá typ, lokalitu a plochu a vy dostanete poptávku s kontaktem. Kalkulačku stavíme ve variantě Pro Web.",
       },
+      {
+        q: "Hodí se web i pro začínajícího makléře?",
+        a: "Začínajícímu pomůže nejvíc. Vlastní web s referencemi a oblastí, kde působíte, buduje vaše jméno, i když kancelář časem změníte.",
+      },
+      {
+        q: "Uděláte web i pro celou realitní kancelář?",
+        a: "Ano. Kancelář dostane web s týmem makléřů, aktuální nabídkou a poptávkou pro prodávající. Rozsahem to odpovídá Pro Webu.",
+      },
     ],
     related: ["web-pro-ucetni", "web-pro-fotografy", "web-pro-autoservisy", "web-pro-remeslniky"],
     links: [{ label: "AI agenti, kteří odpovídají zájemcům", href: "/automatizace/ai-agenti" }, LOCAL_SEO],
@@ -457,7 +510,7 @@ export const SLUZBY: IndustryPage[] = [
         "Tvorba webu pro fotografy: rychlé portfolio ve vysokém rozlišení, specializace zvlášť, poptávka termínu a předání fotek klientům. Od 9 999 Kč.",
     },
     serviceType: "Tvorba webových stránek a portfolia pro fotografy",
-    h1: { lead: "Web pro fotografy,", accent: "kde fotky mluví za vás." },
+    h1: { lead: "Webové stránky pro fotografy", accent: "s portfoliem a poptávkou termínu." },
     intro:
       "Tvoříme webové stránky pro fotografy. Rychlé portfolio ve vysokém rozlišení, specializace přehledně zvlášť a poptávka, ze které hned víte termín, místo i typ focení.",
     scene: {
@@ -510,6 +563,14 @@ export const SLUZBY: IndustryPage[] = [
         q: "Můžu klientům předávat fotky přes web?",
         a: "Ano, přes soukromou galerii chráněnou heslem. Rozsah a úložiště probereme na konzultaci.",
       },
+      {
+        q: "Jak se jako fotograf zviditelnit na Googlu?",
+        a: "Lidé hledají podle žánru a místa, třeba „svatební fotograf Olomouc“. Každý žánr proto dostane vlastní stránku s texty a fotkami.",
+      },
+      {
+        q: "Mám na webu uvádět ceník focení?",
+        a: "Aspoň cenu od. Snoubenci hledají „svatební fotograf ceník“ dřív, než vůbec napíšou. Balíčky s cenou ušetří dlouhé domlouvání e-mailem.",
+      },
     ],
     related: ["web-pro-kadernictvi", "web-pro-kosmeticky", "web-pro-realitni-maklere", "web-pro-rezbare"],
     links: [LOCAL_SEO],
@@ -525,7 +586,7 @@ export const SLUZBY: IndustryPage[] = [
         "Tvorba webu pro autoservisy a pneuservisy: online objednávka servisu i přezutí, ceník základních úkonů a připomínky termínů. Pro Web od 14 999 Kč.",
     },
     serviceType: "Tvorba webových stránek pro autoservisy a pneuservisy",
-    h1: { lead: "Web pro autoservisy,", accent: "kde se servis objedná sám." },
+    h1: { lead: "Web pro autoservis a pneuservis", accent: "s online objednávkou servisu i přezutí." },
     intro:
       "Tvoříme webové stránky pro autoservisy a pneuservisy. Řidič si objedná přezutí nebo servis online, vybere vůz i úkon a vy máte dílnu naplánovanou bez telefonování.",
     scene: {
@@ -576,6 +637,14 @@ export const SLUZBY: IndustryPage[] = [
       {
         q: "Dá se přidat připomínka STK nebo výměny oleje?",
         a: "Ano, jako automatický e-mail stálým zákazníkům. Navazuje na naše automatizace a vrací zákazníky zpátky do dílny.",
+      },
+      {
+        q: "Najdou mě řidiči i v Google Mapách?",
+        a: "Když máte vyplněný profil na Googlu, tak ano. Web s ním propojíme a s nastavením pomůžeme v rámci lokálního SEO.",
+      },
+      {
+        q: "Mám na webu uvádět hodinovou sazbu?",
+        a: "Ano. „Autoservis ceník za hodinu“ hledá spousta řidičů. Sazba a ceny běžných úkonů, jako je přezutí nebo výměna oleje, přivedou ty, kterým sedí.",
       },
     ],
     related: ["web-pro-elektrikare", "web-pro-instalatery", "web-pro-zamecniky", "web-pro-remeslniky"],
