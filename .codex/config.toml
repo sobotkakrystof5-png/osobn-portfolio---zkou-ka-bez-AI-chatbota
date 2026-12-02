@@ -14,3 +14,6 @@ env_vars = [
 MCP_MODE = "stdio"
 LOG_LEVEL = "error"
 DISABLE_CONSOLE_OUTPUT = "true"
+
+[mcp_servers.ahrefs]
+url = "https://api.ahrefs.com/mcp/mcp"
