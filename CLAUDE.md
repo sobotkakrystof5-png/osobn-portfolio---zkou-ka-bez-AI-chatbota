@@ -27,8 +27,14 @@ Lišta: Weby · E-shopy · **Řešení na míru** (`/reseni-na-miru`, bez rozbal
 Projekty · O nás · Kontakt (`lib/nav.ts`). Řešení na míru prodává postup, ne technologie: přijdeme
 do firmy, zdarma analyzujeme, kde ztrácí čas, a postavíme CRM, interní aplikaci, dashboard,
 rezervační systém nebo automatizaci (n8n, Python). Cena až v nabídce po analýze, žádné „od“.
-`/automatizace` přesměrovává na `/reseni-na-miru`; podstránky `/automatizace/<slug>` a
-`/sluzby/ai-chatbot` zůstávají jen pro vyhledávače (mimo lištu, patičku i `/sluzby`). Zájem ve
+Každá ze 6 služeb má podstránku `/reseni-na-miru/<slug>` (CRM, aplikace, dashboardy, rezervace,
+automatizace, propojení): jedna šablona `app/reseni-na-miru/[slug]/page.tsx`, texty a FAQ v
+`lib/data/solution-pages.ts`, živé ukázky v hero v `components/services/custom/visuals/`. Dlaždice na
+rozcestníku (`SolutionGrid`) berou název a text z těchže dat.
+`/automatizace` přesměrovává na `/reseni-na-miru`, `/sluzby/systemy-na-miru` na rezervační systém
+a `/automatizace/automatizace-procesu` na `/reseni-na-miru/automatizace-procesu` (301, ať si dvě URL
+nekonkurují). Ostatní podstránky `/automatizace/<slug>` a `/sluzby/ai-chatbot` zůstávají jen pro
+vyhledávače (mimo lištu, patičku i `/sluzby`). Zájem ve
 formuláři má dál id `automatizace` (kompatibilita se ZakazIQ a `?zajem=automatizace`), popisek
 „Řešení na míru“.
 

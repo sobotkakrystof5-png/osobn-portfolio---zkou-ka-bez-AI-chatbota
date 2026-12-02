@@ -35,7 +35,7 @@ const SERVICES: Service[] = [
     title: "Tvorba webů na míru",
     short: "Web, který na mobilu i ve vyhledávání přivádí poptávky, ne jen návštěvy.",
     points: "Micro Page · Promo Page · Pro Web",
-    hint: "Přepněte na mobil nebo odešlete poptávku.",
+    hint: "Náš web pro Zámečnictví MB, přepněte na mobil.",
     href: "/sluzby/tvorba-webovych-stranek",
     Scene: WebScene,
   },

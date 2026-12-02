@@ -1,7 +1,8 @@
 import { MetadataRoute } from "next";
 import { getSortedPosts } from "@/lib/blog";
 import { projects } from "@/lib/data/portfolio";
-import { automationPages } from "@/lib/data/automation-pages";
+import { indexedAutomationPages } from "@/lib/data/automation-pages";
+import { SOLUTION_PAGES, solutionHref } from "@/lib/data/solution-pages";
 import { INDUSTRIES } from "@/lib/data/industries";
 
 // lastmod = datum poslední obsahové změny stránky (YYYY-MM-DD), ne datum
@@ -38,7 +39,6 @@ const STATIC_PAGES: { path: string; updated: string }[] = [
   { path: "/sluzby/seo-optimalizace/obsahove-seo", updated: "2026-11-22" },
   { path: "/sluzby/seo-optimalizace/technicke-seo", updated: "2026-11-22" },
   { path: "/sluzby/ai-chatbot", updated: "2026-11-22" },
-  { path: "/sluzby/systemy-na-miru", updated: "2026-11-23" },
   { path: "/sluzby/graficke-designy", updated: "2026-11-23" },
   { path: "/sluzby/technicke-sluzby", updated: "2026-11-22" },
   { path: "/sluzby/sprava-webu", updated: "2026-11-22" },
@@ -58,7 +58,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${BASE}/${industry.slug}`,
       lastModified: INDUSTRY_PAGES_UPDATED,
     })),
-    ...automationPages.map((page) => ({
+    ...SOLUTION_PAGES.map((page) => ({
+      url: `${BASE}${solutionHref(page.slug)}`,
+      lastModified: "2026-12-02",
+    })),
+    ...indexedAutomationPages().map((page) => ({
       url: `${BASE}/automatizace/${page.slug}`,
       lastModified: AUTOMATION_PAGES_UPDATED,
     })),

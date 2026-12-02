@@ -23,7 +23,7 @@ export const NAV_STRUCTURE: NavLink[] = [
 export const FOOTER_LINKS: NavLink[] = [
   { label: "Služby a ceník", href: "/sluzby" },
   ...NAV_STRUCTURE,
-  { label: "Rezervační systémy", href: "/sluzby/systemy-na-miru" },
+  { label: "Rezervační systémy", href: "/reseni-na-miru/rezervacni-system-na-miru" },
   { label: "Cena webu", href: "/cena-tvorby-webu" },
   { label: "Správa webu", href: "/sluzby/sprava-webu" },
   { label: "Jak to probíhá", href: "/spoluprace" },

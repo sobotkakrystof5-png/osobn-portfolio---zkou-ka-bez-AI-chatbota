@@ -33,7 +33,7 @@ import type { IndustryPage } from "./types";
 // všechny tři běžné tvary dotazu.
 
 const LOCAL_SEO = { label: "Lokální SEO: buďte vidět ve svém okolí", href: "/sluzby/seo-optimalizace/lokalni-seo" };
-const AUTOMATION = { label: "Automatizace poptávek a připomínek", href: "/automatizace/automatizace-procesu" };
+const AUTOMATION = { label: "Automatizace poptávek a připomínek", href: "/reseni-na-miru/automatizace-procesu" };
 
 const WOOD = ["#5c4128", "#7a5634", "#4a3420", "#8b6a45", "#6a4b2e", "#3f2d1c"];
 const IRON = ["#3a3632", "#6b3d22", "#2e2c2a", "#8a4f24", "#45403a", "#5a4a3c"];
