@@ -42,18 +42,14 @@ export function EshopAdsBand() {
     <section aria-labelledby="reklamy" className="relative overflow-hidden border-y border-[#c9a84c]/25 bg-[#0b0906] py-20 md:py-28">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_55%_75%_at_88%_50%,rgba(201,168,76,0.14),transparent_70%)]"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#c9a84c]/80 to-transparent"
+        className="pointer-events-none absolute inset-x-0 top-0 h-px bg-[#c9a84c]/30"
       />
 
       <div className={cn(t.container.wide, "relative grid items-center gap-14 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-20")}>
         <div>
-          <p className={cn(t.eyebrow, "mb-4")}>— Po spuštění</p>
+          <p className={cn(t.eyebrow, "mb-4")}>Po spuštění</p>
           <h2 id="reklamy" className="font-cormorant font-light text-[40px] leading-[1.05] text-[#f0ece6] md:text-[60px]">
-            E-shop je základ. <span className="text-gleam">Reklama</span> ho rozjede.
+            E-shop je základ. <span className="italic">Reklama</span> ho rozjede.
           </h2>
           <p className={cn(t.lead, "mt-6 max-w-md")}>
             Spuštěný e-shop ještě neznamená zákazníky. Nastavíme vám reklamy na Googlu, Facebooku a Instagramu
@@ -66,7 +62,7 @@ export function EshopAdsBand() {
               </li>
             ))}
           </ul>
-          <CTAButton className="mt-9 inline-flex bg-[#c9a84c] px-8 py-4 shadow-[0_0_44px_-8px_rgba(201,168,76,0.6)] font-inter font-medium text-[13px] uppercase tracking-[0.1em] text-[#080808] transition-all duration-300 hover:bg-[#d4b968]">
+          <CTAButton className="mt-9 inline-flex bg-[#c9a84c] px-8 py-4 font-inter font-medium text-[13px] uppercase tracking-[0.1em] text-[#080808] transition-all duration-300 hover:bg-[#d4b968]">
             Probrat e-shop i reklamu →
           </CTAButton>
         </div>

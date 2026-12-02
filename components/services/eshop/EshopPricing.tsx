@@ -67,7 +67,7 @@ export function EshopPricing() {
         initial="hidden"
         whileInView="visible"
         viewport={viewport}
-        className="relative flex flex-col border border-[#c9a84c]/45 bg-[#0b0b0b] px-7 pb-9 pt-10 shadow-[0_0_70px_-18px_rgba(201,168,76,0.45)] md:px-10"
+        className="relative flex flex-col border border-[#c9a84c]/45 bg-[#0b0b0b] px-7 pb-9 pt-10 md:px-10"
       >
         <span className="relative block w-fit" aria-hidden="true">
           <span className="absolute -inset-4 rounded-full bg-[#c9a84c]/[0.14] blur-2xl" />
@@ -118,14 +118,13 @@ export function EshopPricing() {
         <h3 className="font-cormorant font-light text-[30px] leading-[1.1] text-[#f0ece6] md:text-[36px]">Od čeho se cena odvíjí</h3>
         <div className="mt-6 flex items-center gap-3 font-inter text-[12px] uppercase tracking-[0.12em] text-text-muted" aria-hidden="true">
           <span className="text-[#c9a84c]">Základní cena</span>
-          <span className="h-px flex-1 bg-gradient-to-r from-[#c9a84c]/60 to-white/10" />
+          <span className="h-px flex-1 bg-[#c9a84c]/30" />
           <ArrowRight size={13} />
           <span>Náročnější řešení</span>
         </div>
 
         <ul className="mt-8 space-y-9">
           {FACTORS.map((factor, factorIndex) => {
-            const Icon = factor.icon;
             return (
               <motion.li
                 key={factor.title}
@@ -135,8 +134,8 @@ export function EshopPricing() {
                 viewport={viewport}
                 className="grid grid-cols-[auto_minmax(0,1fr)] gap-x-5"
               >
-                <span className="flex h-12 w-12 items-center justify-center border border-[#c9a84c]/35 bg-[#100e09]" aria-hidden="true">
-                  <Icon size={20} strokeWidth={1.25} className="text-[#c9a84c]" />
+                <span aria-hidden="true" className="w-9 font-cormorant text-[32px] font-light leading-none lining-nums text-[#c9a84c]/70">
+                  {String(factorIndex + 1).padStart(2, "0")}
                 </span>
                 <div>
                   <h4 className="font-inter text-[17px] font-medium text-[#f0ece6]">{factor.title}</h4>
@@ -209,10 +208,10 @@ export function PlatformChoice() {
             initial="hidden"
             whileInView="visible"
             viewport={viewport}
-            className="group border border-white/[0.07] bg-[#0b0b0b] p-7 transition-[border-color,box-shadow] duration-500 hover:border-[#c9a84c]/35 hover:shadow-[0_0_60px_-24px_rgba(201,168,76,0.35)] md:p-9"
+            className="group border border-white/[0.07] bg-[#0b0b0b] p-7 transition-[border-color,box-shadow] duration-500 hover:border-[#c9a84c]/35 md:p-9"
           >
             <div className="flex items-center gap-4">
-              <span className="flex h-12 w-12 items-center justify-center border border-[#c9a84c]/35 bg-[#100e09] transition-transform duration-500 group-hover:-translate-y-0.5" aria-hidden="true">
+              <span className="flex h-12 w-12 items-center justify-center border border-[#c9a84c]/35 bg-[#100e09]" aria-hidden="true">
                 <Icon size={22} strokeWidth={1.25} className="text-[#c9a84c]" />
               </span>
               <div>

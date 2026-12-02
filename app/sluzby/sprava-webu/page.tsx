@@ -68,7 +68,7 @@ export default function SpravaWebuPage() {
           eyebrow="Měsíční správa webu"
           h1={
             <>
-              Web, o který se <span className="text-shimmer">nemusíte starat.</span>
+              Web, o který se <span className="italic">nemusíte starat.</span>
             </>
           }
           lead="Každý měsíc hodina naší práce pro váš web. Úpravy, aktualizace i dohled za pevnou cenu."
@@ -80,7 +80,7 @@ export default function SpravaWebuPage() {
 
         <section aria-labelledby="srovnani" className="mt-24 md:mt-32">
           <div className="mb-10 md:mb-12">
-            <p className={cn(t.eyebrow, "mb-4")}>— Srovnání</p>
+            <p className={cn(t.eyebrow, "mb-4")}>Srovnání</p>
             <h2 id="srovnani" className={cn(t.h2Page, "max-w-2xl")}>Bez správy, nebo se správou?</h2>
           </div>
           <MaintenanceComparison />

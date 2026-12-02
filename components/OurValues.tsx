@@ -107,11 +107,7 @@ export default function OurValues() {
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_50%_70%_at_18%_40%,rgba(201,168,76,0.16),transparent_70%)]"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#c9a84c]/80 to-transparent"
+        className="pointer-events-none absolute inset-x-0 top-0 h-px bg-[#c9a84c]/30"
       />
 
       <div className={cn(t.container.wide, "relative grid items-start gap-14 lg:grid-cols-12 lg:gap-16")}>
@@ -120,7 +116,7 @@ export default function OurValues() {
             <PledgeSeal className="w-full" />
           </motion.div>
           <motion.p variants={reveal} initial="hidden" whileInView="visible" viewport={viewport} className={cn(t.eyebrow, "mb-5")}>
-            — Naše hodnoty
+            Naše hodnoty
           </motion.p>
           <motion.h2
             id="hodnoty-nadpis"
@@ -130,7 +126,7 @@ export default function OurValues() {
             viewport={viewport}
             className="font-cormorant font-light text-[46px] leading-[1.02] text-[#f0ece6] md:text-[72px]"
           >
-            Náš zákazník, <span className="text-shimmer">náš pán.</span>
+            Náš zákazník, <span className="italic">náš pán.</span>
           </motion.h2>
           <motion.p variants={reveal} initial="hidden" whileInView="visible" viewport={viewport} className={cn(t.lead, "mt-7 max-w-md")}>
             Vaše spokojenost je pro nás absolutní priorita. Nejsou to jen slova. Je to závazek, pod který se podepisujeme.

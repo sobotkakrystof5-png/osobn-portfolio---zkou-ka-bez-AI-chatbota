@@ -52,7 +52,7 @@ const jsonLd = {
           name: "Jak dlouho trvá, než se obsahové SEO projeví?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Obvykle v řádu měsíců, ne dní — obsahové SEO je dlouhodobá práce. Vyhledávače potřebují čas, aby nový obsah vyhodnotily a začaly mu důvěřovat.",
+            text: "Obvykle v řádu měsíců, ne dní. Obsahové SEO je dlouhodobá práce. Vyhledávače potřebují čas, aby nový obsah vyhodnotily a začaly mu důvěřovat.",
           },
         },
       ],
@@ -76,7 +76,7 @@ export default function ObsahoveSeoPage() {
           <section aria-labelledby="vyzkum">
             <h2 id="vyzkum" className={cn(t.h2Page, "mb-4")}>Výzkum klíčových slov</h2>
             <p className={t.body}>
-              Najdu fráze, které lidé ve vašem oboru skutečně zadávají do vyhledávače — na základě
+              Najdu fráze, které lidé ve vašem oboru skutečně zadávají do vyhledávače, na základě
               dat, ne odhadu. Rozdělím je podle záměru (informační, srovnávací, nákupní), ať každá
               stránka cílí na jinou fázi rozhodování zákazníka.
             </p>
@@ -85,9 +85,9 @@ export default function ObsahoveSeoPage() {
           <section aria-labelledby="strategie">
             <h2 id="strategie" className={cn(t.h2Page, "mb-4")}>Obsahová strategie a blog</h2>
             <p className={t.body}>
-              Pravidelný obsah — třeba{" "}
+              Pravidelný obsah (třeba{" "}
               <Link href="/blog" className={t.link}>blog</Link>{" "}
-              nebo oborové stránky — je dlouhodobý zdroj návštěvnosti, který na rozdíl od placené
+              nebo oborové stránky) je dlouhodobý zdroj návštěvnosti, který na rozdíl od placené
               reklamy nezmizí ve chvíli, kdy přestanete platit. Obsah navrhuju tak, aby přímo
               podporoval hlavní služby, ne aby s nimi soutěžil o pozornost.
             </p>
@@ -96,11 +96,11 @@ export default function ObsahoveSeoPage() {
           <section aria-labelledby="prolinkovani">
             <h2 id="prolinkovani" className={cn(t.h2Page, "mb-4")}>Interní prolinkování</h2>
             <p className={t.body}>
-              Jak jsou stránky mezi sebou propojené, rozhoduje skoro stejně jako samotný obsah —
+              Jak jsou stránky mezi sebou propojené, rozhoduje skoro stejně jako samotný obsah:
               osiřelá stránka bez odkazů se hůř indexuje a hůř rankuje. Přesně tímhle principem jsou
               propojené i oborové stránky na tomto webu, třeba{" "}
               <Link href="/web-pro-remeslniky" className={t.link}>web pro řemeslníky</Link>{" "}
-              s jednotlivými řemesly — je to konkrétní ukázka toho, jak topic-cluster prolinkování
+              s jednotlivými řemesly. Je to konkrétní ukázka toho, jak topic-cluster prolinkování
               v praxi vypadá.
             </p>
           </section>
@@ -110,7 +110,7 @@ export default function ObsahoveSeoPage() {
             <div className="space-y-6">
               <div>
                 <h3 className={cn(t.h3, "mb-1.5")}>Jak dlouho trvá, než se obsahové SEO projeví?</h3>
-                <p className={t.body}>Obvykle v řádu měsíců, ne dní — obsahové SEO je dlouhodobá práce. Vyhledávače potřebují čas, aby nový obsah vyhodnotily a začaly mu důvěřovat.</p>
+                <p className={t.body}>Obvykle v řádu měsíců, ne dní. Obsahové SEO je dlouhodobá práce. Vyhledávače potřebují čas, aby nový obsah vyhodnotily a začaly mu důvěřovat.</p>
               </div>
             </div>
           </section>

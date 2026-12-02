@@ -80,9 +80,9 @@ export default function TvorbaEshopuPage() {
         {/* Hero: motto, cena hned nahoře a vpravo živá objednávka. */}
         <div className="grid items-center gap-14 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-16">
           <div>
-            <p className={cn(t.eyebrow, "mb-4")}>— Tvorba e-shopu na míru</p>
+            <p className={cn(t.eyebrow, "mb-4")}>Tvorba e-shopu na míru</p>
             <h1 className="max-w-2xl font-cormorant font-light text-[44px] leading-[1.04] text-[#f0ece6] md:text-[72px]">
-              E-shop je <span className="text-shimmer">základ</span>{" "}
+              E-shop je <span className="italic">základ</span>{" "}
               <span className="whitespace-nowrap">e-commerce.</span>
             </h1>
             <p className={cn(t.lead, "mt-7 max-w-xl")}>
@@ -100,7 +100,7 @@ export default function TvorbaEshopuPage() {
             </div>
 
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-              <CTAButton className="glow-pulse flex justify-center bg-[#c9a84c] px-8 py-4 font-inter font-medium text-[13px] uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968]">
+              <CTAButton className="flex justify-center bg-[#c9a84c] px-8 py-4 font-inter font-medium text-[13px] uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968]">
                 Chci cenu e-shopu →
               </CTAButton>
               <a

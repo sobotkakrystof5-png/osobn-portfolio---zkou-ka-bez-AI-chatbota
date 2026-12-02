@@ -104,7 +104,7 @@ function CalendarPreview() {
 function LoyaltyPreview() {
   return (
     <Fragment className="bg-transparent">
-      <div className="rounded-[24px] bg-gradient-to-br from-[#2b57a8] to-[#1b3868] p-4 shadow-[0_20px_40px_-20px_rgba(12,26,54,0.9)]">
+      <div className="rounded-[24px] bg-[#2b57a8] p-4 shadow-[0_20px_40px_-20px_rgba(12,26,54,0.9)]">
         <div className="flex items-start justify-between gap-3">
           <div className="min-w-0">
             <p className="truncate text-[12px] text-[#b8ceef]">Věrnostní karta</p>

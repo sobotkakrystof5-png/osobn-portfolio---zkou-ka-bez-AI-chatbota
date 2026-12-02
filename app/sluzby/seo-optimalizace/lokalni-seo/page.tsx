@@ -60,7 +60,7 @@ const jsonLd = {
           name: "Jak dlouho trvá, než se lokální SEO projeví?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Základní nastavení profilů je hotové rychle, ale reálný posun v pozicích a počtu recenzí se obvykle projeví v řádu týdnů až měsíců — je to postupná práce, ne jednorázový zásah.",
+            text: "Základní nastavení profilů je hotové rychle, ale reálný posun v pozicích a počtu recenzí se obvykle projeví v řádu týdnů až měsíců. Je to postupná práce, ne jednorázový zásah.",
           },
         },
       ],
@@ -77,7 +77,7 @@ export default function LokalniSeoPage() {
         <PageHeader
           eyebrow="Lokální SEO"
           h1="Lokální SEO, díky kterému vás najdou lidé z okolí"
-          lead="V Česku lokální SEO neznamená jen Google Maps. Seznam má vlastní vyhledávač i vlastní mapy, a spousta lidí ho pořád používá jako první volbu — proto řeším obojí, ne jen jedno z toho."
+          lead="V Česku lokální SEO neznamená jen Google Maps. Seznam má vlastní vyhledávač i vlastní mapy, a spousta lidí ho pořád používá jako první volbu. Proto řeším obojí, ne jen jedno z toho."
         />
 
         <div className="space-y-14">
@@ -86,11 +86,11 @@ export default function LokalniSeoPage() {
             <div className="space-y-6">
               <div className="border-l border-white/[0.06] pl-5">
                 <h3 className={cn(t.h3, "mb-1.5")}>Google Business Profile</h3>
-                <p className={t.body}>Založení nebo optimalizace profilu — správná kategorie, fotky, popis a otevírací doba, ať profil působí důvěryhodně a úplně.</p>
+                <p className={t.body}>Založení nebo optimalizace profilu: správná kategorie, fotky, popis a otevírací doba, ať profil působí důvěryhodně a úplně.</p>
               </div>
               <div className="border-l border-white/[0.06] pl-5">
                 <h3 className={cn(t.h3, "mb-1.5")}>Signály pro Maps pack</h3>
-                <p className={t.body}>Konzistentní jméno, adresa a telefon napříč webem i profilem (NAP konzistence) a práce s recenzemi — dvě věci, které nejvíc ovlivňují, jestli se zobrazíte v mapovém výřezu výsledků.</p>
+                <p className={t.body}>Konzistentní jméno, adresa a telefon napříč webem i profilem (NAP konzistence) a práce s recenzemi: dvě věci, které nejvíc ovlivňují, jestli se zobrazíte v mapovém výřezu výsledků.</p>
               </div>
             </div>
           </section>
@@ -100,15 +100,15 @@ export default function LokalniSeoPage() {
             <div className="space-y-6">
               <div className="border-l border-white/[0.06] pl-5">
                 <h3 className={cn(t.h3, "mb-1.5")}>Firmy.cz</h3>
-                <p className={t.body}>Založení nebo optimalizace profilu na Firmy.cz — obdoba Google Business Profile, ale pro Seznam. Bez ní vás velká část tuzemských vyhledávání jednoduše nenajde.</p>
+                <p className={t.body}>Založení nebo optimalizace profilu na Firmy.cz: obdoba Google Business Profile, ale pro Seznam. Bez ní vás velká část tuzemských vyhledávání jednoduše nenajde.</p>
               </div>
               <div className="border-l border-white/[0.06] pl-5">
                 <h3 className={cn(t.h3, "mb-1.5")}>Vlastní vyhledávač, ne jen kopie Googlu</h3>
-                <p className={t.body}>Seznam má vlastní fulltextový vyhledávač i vlastní algoritmus hodnocení stránek — nezávislý na Googlu. Signály, které fungují na Googlu, se na Seznamu neprojeví automaticky stejně.</p>
+                <p className={t.body}>Seznam má vlastní fulltextový vyhledávač i vlastní algoritmus hodnocení stránek, nezávislý na Googlu. Signály, které fungují na Googlu, se na Seznamu neprojeví automaticky stejně.</p>
               </div>
               <div className="border-l border-white/[0.06] pl-5">
                 <h3 className={cn(t.h3, "mb-1.5")}>Seznam Mapy</h3>
-                <p className={t.body}>Obdoba Google Maps s vlastní databází firem — profil na Firmy.cz se propisuje i sem.</p>
+                <p className={t.body}>Obdoba Google Maps s vlastní databází firem. Profil na Firmy.cz se propisuje i sem.</p>
               </div>
             </div>
           </section>
@@ -125,7 +125,7 @@ export default function LokalniSeoPage() {
           <section aria-labelledby="komu-se-hodi">
             <h2 id="komu-se-hodi" className={cn(t.h2Page, "mb-4")}>Komu se lokální SEO hodí nejvíc</h2>
             <p className={t.body}>
-              Nejvíc se vyplatí oborům, kde zákazník hledá podle okolí — řemeslníkům, kadeřnictvím
+              Nejvíc se vyplatí oborům, kde zákazník hledá podle okolí: řemeslníkům, kadeřnictvím
               a salonům, masérům, wellness studiím i účetním kancelářím s regionální klientelou.
               Podívejte se, jak weby pro tyto obory řeším:{" "}
               <Link href="/web-pro-remeslniky" className="text-[#c9a84c] hover:underline">web pro řemeslníky</Link>,{" "}
@@ -156,7 +156,7 @@ export default function LokalniSeoPage() {
               </div>
               <div>
                 <h3 className={cn(t.h3, "mb-1.5")}>Jak dlouho trvá, než se lokální SEO projeví?</h3>
-                <p className={t.body}>Základní nastavení profilů je hotové rychle, ale reálný posun v pozicích a počtu recenzí se obvykle projeví v řádu týdnů až měsíců — je to postupná práce, ne jednorázový zásah.</p>
+                <p className={t.body}>Základní nastavení profilů je hotové rychle, ale reálný posun v pozicích a počtu recenzí se obvykle projeví v řádu týdnů až měsíců. Je to postupná práce, ne jednorázový zásah.</p>
               </div>
             </div>
           </section>

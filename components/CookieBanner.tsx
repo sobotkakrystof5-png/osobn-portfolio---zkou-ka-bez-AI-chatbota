@@ -62,7 +62,7 @@ export default function CookieBanner() {
           aria-live="polite"
         >
           {/* Gold top accent line */}
-          <div className="h-[1px]" style={{ background: "linear-gradient(90deg, transparent, rgba(201,168,76,0.4), transparent)" }} aria-hidden="true" />
+          <div className="h-[1px]" style={{ background: "rgba(201,168,76,0.25)" }} aria-hidden="true" />
 
           <div className="max-w-7xl mx-auto px-6 md:px-12 py-3.5 sm:py-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-4">
             <p className="font-inter font-normal text-[12px] sm:text-[13px] text-text-secondary leading-[1.5] sm:leading-[1.6] max-w-xl">

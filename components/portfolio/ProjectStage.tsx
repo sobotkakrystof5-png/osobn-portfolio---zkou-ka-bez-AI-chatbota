@@ -58,7 +58,7 @@ export function ProjectStage({
       />
 
       <div className={cn("relative", v.pad)}>
-        <div className="relative transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:-translate-y-[1.2%]">
+        <div className="relative">
           <MacBook
             className={phone ? "w-[92%]" : "mx-auto w-[90%]"}
             src={screens.desktop}
@@ -70,7 +70,7 @@ export function ProjectStage({
           </MacBook>
           {phone && (
             <IPhone
-              className="absolute -bottom-[2%] right-[1%] w-[19.5%] transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:-translate-y-[3%]"
+              className="absolute -bottom-[2%] right-[1%] w-[19.5%]"
               src={phone}
               alt={`${project.title}: mobilní verze webu`}
               sizes={v.mobile}

@@ -85,7 +85,7 @@ export default function TechnickeSeoPage() {
           <section aria-labelledby="strukturovana">
             <h2 id="strukturovana" className={cn(t.h2Page, "mb-4")}>Strukturovaná data</h2>
             <p className={t.body}>
-              Schema.org značky (JSON-LD) pomáhají vyhledávačům pochopit, o čem stránka je — třeba
+              Schema.org značky (JSON-LD) pomáhají vyhledávačům pochopit, o čem stránka je, třeba
               že jde o službu, recenzi nebo často kladenou otázku. Tenhle web sám používá
               strukturovaná data na každé stránce, je to konkrétní ukázka, jak to v praxi vypadá.
             </p>
@@ -94,7 +94,7 @@ export default function TechnickeSeoPage() {
           <section aria-labelledby="indexovatelnost">
             <h2 id="indexovatelnost" className={cn(t.h2Page, "mb-4")}>Indexovatelnost</h2>
             <p className={t.body}>
-              Sitemap.xml, robots.txt a hlavně canonical adresy — stránka bez vlastní canonical URL
+              Sitemap.xml, robots.txt a hlavně canonical adresy: stránka bez vlastní canonical URL
               se v Next.js dokáže tiše zdědit po nadřazené stránce a sama sebe odindexovat. Je to
               jedna z nejčastějších a nejhůř viditelných chyb, kterou technické SEO odhalí a opraví.
             </p>

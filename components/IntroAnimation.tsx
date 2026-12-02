@@ -104,17 +104,6 @@ export default function IntroAnimation() {
           aria-label="Přeskočit úvodní animaci"
           onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && handleSkip()}
         >
-          {/* ── Jemné zlaté světlo v pozadí ── */}
-          <motion.div
-            className="absolute inset-0 pointer-events-none"
-            style={{
-              background:
-                "radial-gradient(ellipse 60% 40% at 50% 50%, rgba(201,168,76,0.05) 0%, transparent 70%)",
-            }}
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.5, delay: 0.1 }}
-          />
 
           {/* ── Písmena VIZEON ── */}
           <div className="flex overflow-hidden">
@@ -142,7 +131,7 @@ export default function IntroAnimation() {
 
           {/* ── Zlatá linka ── */}
           <motion.div
-            className="h-[1px] bg-gradient-to-r from-transparent via-[#c9a84c] to-transparent mt-5 mb-4"
+            className="h-[1px] bg-[#c9a84c]/50 mt-5 mb-4"
             initial={{ width: 0, opacity: 0 }}
             animate={{ width: "clamp(180px, 28vw, 380px)", opacity: 1 }}
             transition={{ duration: 0.3, delay: 0.22, ease: [0.22, 1, 0.36, 1] }}

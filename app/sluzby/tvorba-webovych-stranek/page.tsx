@@ -90,9 +90,9 @@ export default function TvorbaWebovychStranekPage() {
         {/* Vzhled jako PageHeader, ale H1 nese hledanou frázi (dřív byla jen
             v eyebrow) a motto je velký odstavec. Na obrazovce se nic nemění. */}
         <div>
-          <h1 className={cn(t.eyebrow, "mb-4")}>— Tvorba webových stránek na míru</h1>
+          <h1 className={cn(t.eyebrow, "mb-4")}>Tvorba webových stránek na míru</h1>
           <p className={cn(t.h1, "mb-6 max-w-2xl")}>
-            Nekupujete si web. Kupujete si <span className="text-shimmer">výsledky.</span>
+            Nekupujete si web. Kupujete si <span className="italic">výsledky.</span>
           </p>
           <p className={cn(t.lead, "max-w-2xl mb-16")}>
             Web, který vám přivádí zákazníky, ne jen existuje. Na míru vašemu oboru, s cenou i termínem předem.
@@ -125,7 +125,7 @@ export default function TvorbaWebovychStranekPage() {
       <div className={cn(t.container.wide, "pb-16 md:pb-24")}>
         <section aria-labelledby="srovnani" className="mt-24 md:mt-32">
           <div className={sectionHead}>
-            <p className={cn(t.eyebrow, "mb-4")}>— Srovnání</p>
+            <p className={cn(t.eyebrow, "mb-4")}>Srovnání</p>
             <h2 id="srovnani" className={cn(t.h2Page, "max-w-2xl")}>Web sami s AI, nebo s námi?</h2>
             <p className={cn(t.lead, "mt-4 max-w-2xl")}>
               Web si dnes s AI poskládá skoro každý. Rozdíl je v tom, co pak dělá pro váš byznys.

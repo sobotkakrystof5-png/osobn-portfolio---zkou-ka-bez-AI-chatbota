@@ -59,7 +59,7 @@ export function buildClientConfirmationHtml(data: {
             a s Vaší účastí plně počítám.
           </p>
           <p style="margin: 0; color: #b0b0b0; font-size: 15px; line-height: 1.75;">
-            V případě jakýchkoliv dotazů nebo potřeby změny termínu mě neváhejte kontaktovat —
+            V případě jakýchkoliv dotazů nebo potřeby změny termínu mě neváhejte kontaktovat,
             jsem tu pro Vás.
           </p>
         </div>

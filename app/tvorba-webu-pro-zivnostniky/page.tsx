@@ -215,7 +215,7 @@ export default function TvorbaWebuProZivnostnikyPage() {
 
       <main className="max-w-4xl mx-auto px-6 md:px-12 py-16 md:py-24">
         <p className="font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c] mb-4">
-          — Web na míru pro živnostníky
+          Web na míru pro živnostníky
         </p>
         <h1 className="font-cormorant font-light text-[36px] md:text-[56px] leading-[1.1] text-[#f0ece6] mb-6 max-w-2xl">
           Tvorba webu pro živnostníky, který vám přivádí zákazníky
@@ -260,11 +260,11 @@ export default function TvorbaWebuProZivnostnikyPage() {
               účetnictví. Mění se jen obsah a rozsah:
             </p>
             <ol className="space-y-3 list-decimal list-inside">
-              <li><span className="text-[#f0ece6]">Konzultace zdarma</span> — probereme, co má web umět a kolik poptávek měsíčně chcete získat.</li>
-              <li><span className="text-[#f0ece6]">Návrh</span> — dostanete vizuální koncept na míru vašemu oboru, ne šablonu z katalogu.</li>
-              <li><span className="text-[#f0ece6]">Zpětná vazba a úpravy</span> — připomínky řešíme průběžně, nic se neschvaluje bez vás.</li>
-              <li><span className="text-[#f0ece6]">Tvorba</span> — píšu kód, ladím rychlost načítání a mobilní zobrazení.</li>
-              <li><span className="text-[#f0ece6]">Předání</span> — dostanete přístupy, krátký návod a web je online.</li>
+              <li><span className="text-[#f0ece6]">Konzultace zdarma</span>: probereme, co má web umět a kolik poptávek měsíčně chcete získat.</li>
+              <li><span className="text-[#f0ece6]">Návrh</span>: dostanete vizuální koncept na míru vašemu oboru, ne šablonu z katalogu.</li>
+              <li><span className="text-[#f0ece6]">Zpětná vazba a úpravy</span>: připomínky řešíme průběžně, nic se neschvaluje bez vás.</li>
+              <li><span className="text-[#f0ece6]">Tvorba</span>: píšu kód, ladím rychlost načítání a mobilní zobrazení.</li>
+              <li><span className="text-[#f0ece6]">Předání</span>: dostanete přístupy, krátký návod a web je online.</li>
             </ol>
             <p className="mt-5">
               Rozsah určuje i termín: Promo Page je hotová do 10 pracovních dní, Pro Web s více podstránkami do 3 týdnů. Termín znáte dopředu. Žádná

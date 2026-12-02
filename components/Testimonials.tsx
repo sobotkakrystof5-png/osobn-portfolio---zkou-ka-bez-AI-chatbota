@@ -25,7 +25,7 @@ export default function Testimonials() {
             viewport={viewport}
             className="font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c] mb-4"
           >
-            — Upřímně
+            Upřímně
           </motion.p>
 
           <motion.h2
@@ -35,7 +35,7 @@ export default function Testimonials() {
             viewport={viewport}
             className="font-cormorant font-light text-[32px] md:text-[56px] leading-[1.1] text-[#f0ece6] mb-8 max-w-2xl"
           >
-            Co o nás <span className="text-shimmer">říkají klienti.</span>
+            Co o nás <span className="italic">říkají klienti.</span>
           </motion.h2>
 
           <motion.p
@@ -72,7 +72,7 @@ export default function Testimonials() {
           >
             <button
               onClick={() => setModalOpen(true)}
-              className="inline-flex items-center font-inter font-medium text-[13px] tracking-[0.1em] uppercase text-[#080808] bg-[#c9a84c] px-8 py-4 hover:bg-[#d4b968] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_4px_20px_rgba(201,168,76,0.3)]"
+              className="inline-flex items-center font-inter font-medium text-[13px] tracking-[0.1em] uppercase text-[#080808] bg-[#c9a84c] px-8 py-4 hover:bg-[#d4b968] transition-all duration-300"
             >
               Pojďme do toho společně →
             </button>

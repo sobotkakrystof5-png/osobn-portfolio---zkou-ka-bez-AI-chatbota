@@ -9,7 +9,7 @@ import { PriceLabel } from "@/components/PriceLabel";
 import { PRICING_CATEGORIES } from "@/lib/data/pricing";
 
 const services = PRICING_CATEGORIES.map((category) => ({
-  group: `${category.emoji} ${category.category}`,
+  group: category.category,
   items: category.items.filter((item) => item.includeInQuickInquiry),
 })).filter((group) => group.items.length > 0);
 
@@ -249,7 +249,7 @@ export default function FirstClientModal({ open, onClose }: Props) {
                     Vybrána služba
                   </p>
                   <p className="font-inter font-semibold text-[14px] text-[#f0ece6] mb-1">
-                    {selectedService?.name}{variant ? ` — ${variant}` : ""}
+                    {selectedService?.name}{variant ? `: ${variant}` : ""}
                   </p>
                   <div className="flex items-center gap-3">
                     <span className="font-inter font-medium text-[14px] text-[#c9a84c]">
@@ -397,7 +397,7 @@ export default function FirstClientModal({ open, onClose }: Props) {
                 <div className="space-y-1.5">
                   <div className="flex justify-between">
                     <span className="font-inter font-normal text-[12px] text-text-secondary">Služba</span>
-                    <span className="font-inter font-medium text-[12px] text-[#f0ece6]">{selectedService?.name}{variant ? ` — ${variant}` : ""}</span>
+                    <span className="font-inter font-medium text-[12px] text-[#f0ece6]">{selectedService?.name}{variant ? `: ${variant}` : ""}</span>
                   </div>
                   <div className="flex justify-between">
                     <span className="font-inter font-normal text-[12px] text-text-secondary">Cena</span>

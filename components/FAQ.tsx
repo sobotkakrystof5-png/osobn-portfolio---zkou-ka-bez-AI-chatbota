@@ -24,7 +24,7 @@ function FAQItem({ faq, isOpen, onToggle, index }: { faq: typeof faqs[0]; isOpen
       </button>
 
       <div aria-hidden="true" className={`h-[1px] transition-opacity duration-300 ${isOpen ? "opacity-100 faq-line-expand" : "opacity-0"}`}
-        style={{ background: "linear-gradient(90deg, rgba(201,168,76,0.4), transparent)" }} />
+        style={{ background: "rgba(201,168,76,0.25)" }} />
 
       {/* Odpověď je v DOM VŽDY (jen vizuálně sbalená přes CSS grid-rows), ne
           podmíněně mountovaná — jinak crawlery/AI enginy, které čtou vykreslený
@@ -62,7 +62,7 @@ export default function FAQ() {
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         <p style={heroIn(0, 45)}
           className="hero-in font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c] mb-4">
-          — Časté dotazy
+          Časté dotazy
         </p>
         <h1 style={heroIn(80, 45)}
           className="hero-in font-cormorant font-light text-[32px] md:text-[56px] leading-[1.1] text-[#f0ece6] mb-14 max-w-2xl">

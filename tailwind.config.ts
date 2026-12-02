@@ -12,6 +12,7 @@ const config: Config = {
         xs: "380px",
       },
       colors: {
+        // slop-exception: 06, zlatý akcent je součást identity VIZEON (rozhodnutí majitele 12/2026)
         accent:          "#c9a84c",
         "accent-hover":  "#d4b968",
         "accent-dim":    "rgba(201,168,76,0.12)",

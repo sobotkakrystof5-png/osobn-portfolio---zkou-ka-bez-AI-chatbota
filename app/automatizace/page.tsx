@@ -120,7 +120,7 @@ export default function AutomatizacePage() {
         <div className="grid items-center gap-14 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-16">
           <div>
             <div className="mb-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-6">
-              <p className={t.eyebrow}>— Automatizace a AI</p>
+              <p className={t.eyebrow}>Automatizace a AI</p>
               <BrandLockup
                 size="sm"
                 altenoHref={altenoUrl("/", "automatizace-hero")}
@@ -128,7 +128,7 @@ export default function AutomatizacePage() {
               />
             </div>
             <h1 className="max-w-2xl font-cormorant font-light text-[44px] leading-[1.04] text-[#f0ece6] md:text-[72px]">
-              Automatizace, která pracuje <span className="whitespace-nowrap text-shimmer">za vás.</span>
+              Automatizace, která pracuje <span className="whitespace-nowrap italic">za vás.</span>
             </h1>
             <p className={cn(t.lead, "mt-7 max-w-xl")}>
               Web vám přivede zákazníky. Automatizace vyřídí, co následuje: potvrdí poptávku, odpoví na
@@ -145,7 +145,7 @@ export default function AutomatizacePage() {
             </div>
 
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-              <CTAButton className="glow-pulse flex justify-center bg-[#c9a84c] px-8 py-4 font-inter font-medium text-[13px] uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968]">
+              <CTAButton className="flex justify-center bg-[#c9a84c] px-8 py-4 font-inter font-medium text-[13px] uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968]">
                 Najít, co jde zautomatizovat →
               </CTAButton>
               <a
@@ -208,7 +208,7 @@ export default function AutomatizacePage() {
       <div className={cn(t.container.wide, sectionGap)}>
         <section aria-labelledby="faq-automatizace" className="grid gap-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-16">
           <div>
-            <p className={cn(t.eyebrow, "mb-4")}>— Otázky</p>
+            <p className={cn(t.eyebrow, "mb-4")}>Otázky</p>
             <h2 id="faq-automatizace" className="font-cormorant font-light text-[34px] leading-[1.08] text-[#f0ece6] md:text-[52px]">
               Časté otázky o automatizaci
             </h2>

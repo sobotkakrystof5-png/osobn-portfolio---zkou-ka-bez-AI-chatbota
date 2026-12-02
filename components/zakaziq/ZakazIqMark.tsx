@@ -29,5 +29,6 @@ export function ZakazIqMark({ size = "lg", className }: { size?: keyof typeof SI
 
 // Nápis ZakazIQ v modré z loga (brand-400 → brand-500 ze ZakazIQ), na tmavém
 // pozadí o stupeň světlejší než dlaždice, aby zůstal čitelný.
+// slop-exception: 01, gradient je ve wordmarku ZakazIQ (logo produktu, ne zdůraznění v nadpisu).
 export const zakaziqWordmark =
   "bg-gradient-to-br from-[#5c8dd3] to-[#3a6ec4] bg-clip-text text-transparent";

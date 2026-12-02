@@ -2,8 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion, useInView } from "framer-motion";
-import { CalendarClock, Check, Clock, Inbox, MessagesSquare, ReceiptText, Table2 } from "lucide-react";
-import type { LucideIcon } from "lucide-react";
+import { Check, Clock } from "lucide-react";
 import { usePrefersReducedMotion } from "@/components/automation/usePrefersReducedMotion";
 import { cn } from "@/lib/utils";
 
@@ -11,35 +10,30 @@ import { cn } from "@/lib/utils";
 // sama přepne na „S automatizací“, pak přepíná klient (stejně jako graf
 // v EshopAdsBand). Žádná úspora v hodinách ani procentech, jen co se
 // v každém kroku stane.
-type Row = { icon: LucideIcon; moment: string; manual: string; auto: string };
+type Row = { moment: string; manual: string; auto: string };
 
 const ROWS: Row[] = [
   {
-    icon: Inbox,
     moment: "Poptávka v pátek večer",
     manual: "Uvidíte ji v pondělí. Pokud ji nepřehlédnete.",
     auto: "Zákazník hned dostane potvrzení.",
   },
   {
-    icon: Table2,
     moment: "Zápis poptávky",
     manual: "Přepisujete ji do tabulky.",
     auto: "Do tabulky se zapíše sama.",
   },
   {
-    icon: MessagesSquare,
     moment: "Dotaz na cenu a termín",
     manual: "Píšete pořád stejnou odpověď.",
     auto: "Chatbot odpoví z vašich podkladů.",
   },
   {
-    icon: CalendarClock,
     moment: "Den před termínem",
     manual: "Obvoláváte zákazníky.",
     auto: "Připomínka odejde sama.",
   },
   {
-    icon: ReceiptText,
     moment: "Po zakázce",
     manual: "Večer doháníte faktury.",
     auto: "Faktura vznikne a odejde sama.",
@@ -71,7 +65,7 @@ export function ManualVsAuto() {
       ref={rootRef}
       className={cn(
         "border bg-[#0b0b0b] transition-[border-color,box-shadow] duration-700",
-        auto ? "border-[#c9a84c]/35 shadow-[0_0_80px_-30px_rgba(201,168,76,0.45)]" : "border-white/[0.08]"
+        auto ? "border-[#c9a84c]/35" : "border-white/[0.08]"
       )}
     >
       <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/[0.06] px-5 py-4 md:px-8">
@@ -119,18 +113,12 @@ export function ManualVsAuto() {
 
       <ul aria-live="polite">
         {ROWS.map((row, index) => {
-          const Icon = row.icon;
           return (
             <li
               key={row.moment}
               className="grid gap-3 border-b border-white/[0.05] px-5 py-5 last:border-b-0 sm:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] sm:items-center sm:gap-6 md:px-8"
             >
-              <div className="flex items-center gap-4">
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center border border-white/[0.08] bg-[#0e0e0e]" aria-hidden="true">
-                  <Icon size={18} strokeWidth={1.4} className="text-[#c9a84c]" />
-                </span>
-                <span className="font-inter text-[15px] text-text-secondary">{row.moment}</span>
-              </div>
+              <span className="font-inter text-[15px] text-text-secondary">{row.moment}</span>
 
               <div className="relative min-h-[28px] pl-14 sm:pl-0">
                 <AnimatePresence mode="wait" initial={false}>

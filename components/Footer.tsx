@@ -21,7 +21,7 @@ export default function Footer() {
   return (
     <footer id="footer" className="bg-[#080808] border-t border-white/[0.05]" aria-label="Patička">
       {/* Top golden line */}
-      <div className="h-[1px]" style={{ background: "linear-gradient(90deg, transparent, rgba(201,168,76,0.3), transparent)" }} aria-hidden="true" />
+      <div className="h-[1px]" style={{ background: "rgba(201,168,76,0.2)" }} aria-hidden="true" />
 
       <div className="max-w-7xl mx-auto px-6 md:px-12 py-14 md:py-16">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">

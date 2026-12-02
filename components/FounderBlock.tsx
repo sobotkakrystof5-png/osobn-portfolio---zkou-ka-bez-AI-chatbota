@@ -27,7 +27,7 @@ export default function FounderBlock() {
         </motion.div>
 
         <motion.div variants={slideRight} initial="hidden" whileInView="visible" viewport={viewport} className="md:col-span-7">
-          <p className="font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c] mb-6">— Kdo za tím stojí</p>
+          <p className="font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c] mb-6">Kdo za tím stojí</p>
           <figure>
             <blockquote>
               <p className="font-cormorant font-light text-[28px] md:text-[36px] leading-[1.25] text-[#f0ece6]">

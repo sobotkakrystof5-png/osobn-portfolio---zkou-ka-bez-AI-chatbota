@@ -77,7 +77,7 @@ export default function SeoAuditPage() {
         <PageHeader
           eyebrow="SEO audit"
           h1="SEO audit webu, který ukáže přesně, co brzdí vaše pozice"
-          lead="SEO audit je diagnostika, ne oprava — proberu web ze všech úhlů a dostanete přehledný report s tím, co konkrétně upravit a v jakém pořadí."
+          lead="SEO audit je diagnostika, ne oprava. Proberu web ze všech úhlů a dostanete přehledný report s tím, co konkrétně upravit a v jakém pořadí."
         />
 
         <div className="space-y-14">
@@ -86,7 +86,7 @@ export default function SeoAuditPage() {
             <div className="space-y-6">
               <div className="border-l border-white/[0.06] pl-5">
                 <h3 className={cn(t.h3, "mb-1.5")}>Technická kontrola</h3>
-                <p className={t.body}>Rychlost načítání, indexovatelnost, strukturovaná data a mobilní zobrazení — základ, který musí sedět, než řešíme cokoliv dalšího.</p>
+                <p className={t.body}>Rychlost načítání, indexovatelnost, strukturovaná data a mobilní zobrazení: základ, který musí sedět, než řešíme cokoliv dalšího.</p>
               </div>
               <div className="border-l border-white/[0.06] pl-5">
                 <h3 className={cn(t.h3, "mb-1.5")}>Obsahová analýza</h3>
@@ -104,14 +104,14 @@ export default function SeoAuditPage() {
             <p className={t.body}>
               Web proberu pomocí Google Search Console, PageSpeed Insights a kontroly meta dat i
               strukturovaných dat. Výstupem je přehledný report, kde jsou doporučení seřazená podle
-              dopadu — co přinese výsledek rychle, a co je dlouhodobější práce.
+              dopadu: co přinese výsledek rychle, a co je dlouhodobější práce.
             </p>
           </section>
 
           <section aria-labelledby="dal">
             <h2 id="dal" className={cn(t.h2Page, "mb-4")}>Co s auditem dál</h2>
             <p className={t.body}>
-              Audit sám o sobě web nezlepší — je to podklad pro rozhodnutí, co řešit dřív. Podle
+              Audit sám o sobě web nezlepší. Je to podklad pro rozhodnutí, co řešit dřív. Podle
               toho, co odhalí, obvykle navazuje{" "}
               <Link href="/sluzby/seo-optimalizace/technicke-seo" className={t.link}>technické SEO</Link>,{" "}
               <Link href="/sluzby/seo-optimalizace/obsahove-seo" className={t.link}>obsahové SEO</Link>{" "}

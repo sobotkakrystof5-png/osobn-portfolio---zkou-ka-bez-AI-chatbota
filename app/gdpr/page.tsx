@@ -37,7 +37,7 @@ export default function GdprPage() {
       <main className="max-w-4xl mx-auto px-6 md:px-12 py-16 md:py-24">
         {/* Page label */}
         <p className="font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c] mb-4">
-          — Právní dokumenty
+          Právní dokumenty
         </p>
         <h1 className="font-cormorant font-light text-[36px] md:text-[56px] leading-[1.1] text-[#f0ece6] mb-3">
           Ochrana osobních údajů
@@ -118,12 +118,12 @@ export default function GdprPage() {
             </p>
             <ul className="mt-4 space-y-3 list-disc list-inside">
               <li>
-                <span className="text-[#f0ece6]">Čl. 6 odst. 1 písm. b) GDPR</span> — zpracování nezbytné
+                <span className="text-[#f0ece6]">Čl. 6 odst. 1 písm. b) GDPR</span>: zpracování nezbytné
                 pro plnění smlouvy nebo pro provedení opatření přijatých před
                 uzavřením smlouvy na žádost subjektu údajů.
               </li>
               <li>
-                <span className="text-[#f0ece6]">Čl. 6 odst. 1 písm. f) GDPR</span> — oprávněný zájem
+                <span className="text-[#f0ece6]">Čl. 6 odst. 1 písm. f) GDPR</span>: oprávněný zájem
                 správce spočívající v evidenci obchodní komunikace pro případ
                 řešení případných sporů.
               </li>
@@ -162,15 +162,15 @@ export default function GdprPage() {
             </p>
             <ul className="mt-4 space-y-2 list-disc list-inside">
               <li>
-                <span className="text-[#f0ece6]">Resend</span> — e-mailová platforma pro doručení notifikací
+                <span className="text-[#f0ece6]">Resend</span>: e-mailová platforma pro doručení notifikací
                 (zpracovatel, se kterým je uzavřena DPA)
               </li>
               <li>
-                <span className="text-[#f0ece6]">Vercel</span> — hosting webu; data zpracovávána v rámci EU
+                <span className="text-[#f0ece6]">Vercel</span>: hosting webu; data zpracovávána v rámci EU
                 nebo v zemích se standardními smluvními doložkami
               </li>
               <li>
-                <span className="text-[#f0ece6]">Cloudflare</span> (služba Turnstile) — u formuláře poptávky
+                <span className="text-[#f0ece6]">Cloudflare</span> (služba Turnstile): u formuláře poptávky
                 ověří, že ho vyplňuje člověk, a ne robot. Pracuje jen s IP adresou a technickými údaji
                 o prohlížeči a jen k tomuto ověření.
               </li>
@@ -189,31 +189,31 @@ export default function GdprPage() {
             <p>V souladu s GDPR máte vůči nám následující práva:</p>
             <ul className="mt-4 space-y-3 list-disc list-inside">
               <li>
-                <span className="text-[#f0ece6]">Právo na přístup (čl. 15)</span> — požádat o potvrzení,
+                <span className="text-[#f0ece6]">Právo na přístup (čl. 15)</span>: požádat o potvrzení,
                 zda zpracováváme vaše osobní údaje, a obdržet jejich kopii.
               </li>
               <li>
-                <span className="text-[#f0ece6]">Právo na opravu (čl. 16)</span> — požádat o opravu
+                <span className="text-[#f0ece6]">Právo na opravu (čl. 16)</span>: požádat o opravu
                 nepřesných nebo doplnění neúplných osobních údajů.
               </li>
               <li>
-                <span className="text-[#f0ece6]">Právo na výmaz / „být zapomenut" (čl. 17)</span> —
+                <span className="text-[#f0ece6]">Právo na výmaz / „být zapomenut" (čl. 17)</span>:
                 požádat o smazání osobních údajů za podmínek stanovených GDPR.
               </li>
               <li>
-                <span className="text-[#f0ece6]">Právo na omezení zpracování (čl. 18)</span> —
+                <span className="text-[#f0ece6]">Právo na omezení zpracování (čl. 18)</span>:
                 požádat o dočasné omezení zpracování vašich údajů.
               </li>
               <li>
-                <span className="text-[#f0ece6]">Právo na přenositelnost (čl. 20)</span> — obdržet
+                <span className="text-[#f0ece6]">Právo na přenositelnost (čl. 20)</span>: obdržet
                 osobní údaje v strojově čitelném formátu.
               </li>
               <li>
-                <span className="text-[#f0ece6]">Právo vznést námitku (čl. 21)</span> — vznést námitku
+                <span className="text-[#f0ece6]">Právo vznést námitku (čl. 21)</span>: vznést námitku
                 proti zpracování na základě oprávněného zájmu.
               </li>
               <li>
-                <span className="text-[#f0ece6]">Právo podat stížnost u ÚOOÚ</span> — máte právo podat
+                <span className="text-[#f0ece6]">Právo podat stížnost u ÚOOÚ</span>: máte právo podat
                 stížnost u dozorového orgánu: Úřad pro ochranu osobních údajů,
                 Pplk. Sochora 27, 170 00 Praha 7,{" "}
                 <a
@@ -311,7 +311,7 @@ export default function GdprPage() {
       <footer className="border-t border-white/[0.05]">
         <div className="max-w-4xl mx-auto px-6 md:px-12 py-8 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="font-inter font-normal text-[12px] text-text-muted">
-            © 2026 <Vizeon /> — Kryštof. Všechna práva vyhrazena.
+            © 2026 <Vizeon />, Kryštof. Všechna práva vyhrazena.
           </p>
           <div className="flex items-center gap-4">
             <Link

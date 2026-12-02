@@ -24,9 +24,8 @@ import type { BenefitArt } from "@/lib/data/automation-pages";
 //  • žádná mřížka ani rohové značky — měkký zlatý dozvuk zdola (v alteno mátový)
 //    (`.benefit-panel` v app/globals.css),
 //  • tvary jsou vyplněné průsvitnou barvou, ne jen obrys,
-//  • výsledek scény (to, co věta slibuje) je vždy v akcentu a nese třídu
-//    `benefit-lift` — při najetí se zvedne, jinak stojí (claude.md §5:
-//    žádná smyčka, pohyb jen na vyžádání, pod reduced-motion vypnutý).
+//  • výsledek scény (to, co věta slibuje) je vždy v akcentu a stojí
+//    (žádný hover posun, viz anti-slop pravidlo 09).
 //
 // Obraz nesmí tvrdit víc než text: žádné číslo, žádná osa s hodnotou,
 // žádné logo. Paleta jen tokeny + neutrální šedé.
@@ -193,7 +192,7 @@ function Bubble({
 }
 
 function Lift({ children }: { children: ReactNode }) {
-  return <g className="benefit-lift">{children}</g>;
+  return <g>{children}</g>;
 }
 
 // ---------------------------------------------------------------------------

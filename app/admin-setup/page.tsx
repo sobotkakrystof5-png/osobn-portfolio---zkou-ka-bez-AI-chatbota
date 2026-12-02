@@ -22,7 +22,7 @@ export default function AdminSetupPage() {
 
       if (data.status === 'completed') {
         setStatus('success');
-        setMessage('✅ Sloupec zakaziq_id již existuje!');
+        setMessage('Sloupec zakaziq_id již existuje!');
       } else {
         setStatus('idle');
         setMessage('ℹ️ Sloupec neexistuje, můžeš jej přidat');
@@ -51,7 +51,7 @@ export default function AdminSetupPage() {
 
       if (res.ok && data.success) {
         setStatus('success');
-        setMessage('✅ Sloupec zakaziq_id byl úspěšně přidán!');
+        setMessage('Sloupec zakaziq_id byl úspěšně přidán!');
       } else if (res.status === 503) {
         // Fallback - API není dostupné
         setStatus('fallback');
@@ -79,7 +79,7 @@ export default function AdminSetupPage() {
       <div className="max-w-2xl mx-auto">
         {/* Header */}
         <div className="mb-8">
-          <h1 className="text-3xl font-bold text-white mb-2">⚙️ Booking Setup</h1>
+          <h1 className="text-3xl font-bold text-white mb-2">Booking Setup</h1>
           <p className="text-slate-400">Migrace: Přidání zakaziq_id sloupce</p>
         </div>
 
@@ -107,7 +107,7 @@ export default function AdminSetupPage() {
                 {isLoading && status === 'checking' ? (
                   <Loader2 className="w-4 h-4 animate-spin" />
                 ) : (
-                  '🔍'
+                  '…'
                 )}
                 Ověřit
               </button>
@@ -165,7 +165,7 @@ export default function AdminSetupPage() {
                     Spouštím SQL...
                   </>
                 ) : (
-                  '🚀 Spustit Migraci'
+                  'Spustit Migraci'
                 )}
               </button>
             </div>
@@ -174,7 +174,7 @@ export default function AdminSetupPage() {
 
         {/* Manual SQL Card */}
         <div className="bg-slate-800 rounded-lg border border-slate-700 p-8">
-          <h2 className="text-xl font-bold text-white mb-4">📋 Ruční Spuštění SQL</h2>
+          <h2 className="text-xl font-bold text-white mb-4">Ruční Spuštění SQL</h2>
           <p className="text-slate-400 mb-4">
             Pokud výše nefunguje, můžeš to udělat ručně v Supabase:
           </p>
@@ -205,7 +205,7 @@ export default function AdminSetupPage() {
             className="w-full px-4 py-2 bg-slate-700 hover:bg-slate-600 text-white rounded font-medium flex items-center justify-center gap-2 transition"
           >
             <Copy className="w-4 h-4" />
-            {copied ? 'Zkopírováno! ✓' : 'Kopírovat SQL'}
+            {copied ? 'Zkopírováno!' : 'Kopírovat SQL'}
           </button>
         </div>
 
@@ -213,9 +213,9 @@ export default function AdminSetupPage() {
         <div className="mt-8 p-6 bg-slate-700/50 rounded-lg border border-slate-600">
           <h3 className="text-sm font-bold text-slate-300 uppercase tracking-wider mb-3">Další kroky</h3>
           <ol className="space-y-2 text-slate-400 text-sm">
-            <li>✅ Spustit migraci (výše)</li>
-            <li>📧 Testovat booking workflow</li>
-            <li>🚀 Deploy: git push origin main</li>
+            <li>Spustit migraci (výše)</li>
+            <li>Testovat booking workflow</li>
+            <li>Deploy: git push origin main</li>
           </ol>
         </div>
       </div>

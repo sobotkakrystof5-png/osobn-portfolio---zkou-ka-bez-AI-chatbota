@@ -93,7 +93,7 @@ export function ServiceFinder({ summaries }: { summaries: Record<string, string>
                   className={cn(
                     "group relative flex w-full items-center gap-4 overflow-hidden border px-5 py-4 text-left transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a84c]/60",
                     isActive
-                      ? "border-[#c9a84c]/60 bg-[#100e09] shadow-[0_0_44px_-18px_rgba(201,168,76,0.5)]"
+                      ? "border-[#c9a84c]/60 bg-[#100e09]"
                       : "border-white/[0.07] bg-[#0b0b0b] hover:border-[#c9a84c]/30"
                   )}
                 >

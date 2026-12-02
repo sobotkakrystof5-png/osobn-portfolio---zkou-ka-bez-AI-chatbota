@@ -14,11 +14,11 @@ export function ProcessSteps({ slug, steps }: { slug: string; steps: { title: st
         return (
           <li
             key={step.title}
-            className="group relative flex gap-5 border border-white/[0.07] bg-[#0b0b0b] p-5 transition-[border-color,box-shadow] duration-500 hover:border-[#c9a84c]/35 hover:shadow-[0_0_50px_-24px_rgba(201,168,76,0.4)] sm:flex-col sm:gap-0 sm:p-6"
+            className="group relative flex gap-5 border border-white/[0.07] bg-[#0b0b0b] p-5 sm:flex-col sm:gap-0 sm:p-6"
           >
             {/* Na mobilu ikona vlevo vedle textu, od sm nad ním s pořadím. */}
             <div className="flex shrink-0 items-start justify-between sm:items-center">
-              <span className="flex h-12 w-12 items-center justify-center border border-[#c9a84c]/35 bg-[#100e09] transition-transform duration-500 group-hover:-translate-y-0.5" aria-hidden="true">
+              <span className="flex h-12 w-12 items-center justify-center border border-[#c9a84c]/35 bg-[#100e09]" aria-hidden="true">
                 <Icon size={21} strokeWidth={1.3} className="text-[#c9a84c]" />
               </span>
               <span aria-hidden="true" className="hidden font-cormorant text-[34px] font-light leading-none lining-nums text-[#c9a84c]/40 sm:block">

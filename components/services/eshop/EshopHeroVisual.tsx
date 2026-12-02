@@ -87,7 +87,7 @@ export function EshopHeroVisual({ className }: { className?: string }) {
         </AnimatePresence>
       </div>
 
-      <div aria-hidden="true" className="relative border border-[#c9a84c]/30 bg-[#0b0b0b] shadow-[0_0_80px_-24px_rgba(201,168,76,0.45)]">
+      <div aria-hidden="true" className="relative border border-[#c9a84c]/30 bg-[#0b0b0b]">
         <div className="flex items-center justify-between border-b border-white/[0.06] px-6 py-4">
           <span className="font-inter text-[12px] uppercase tracking-[0.14em] text-text-muted">Objednávka</span>
           <AnimatePresence mode="wait">
@@ -173,7 +173,7 @@ export function EshopHeroVisual({ className }: { className?: string }) {
             animate={{ opacity: delivered ? 1 : 0.35 }}
             className="font-inter text-[12px] font-medium uppercase tracking-[0.12em] text-[#c9a84c]"
           >
-            {delivered ? "Hotovo ✓" : "Zpracovává se"}
+            {delivered ? "Hotovo" : "Zpracovává se"}
           </motion.span>
         </div>
       </div>

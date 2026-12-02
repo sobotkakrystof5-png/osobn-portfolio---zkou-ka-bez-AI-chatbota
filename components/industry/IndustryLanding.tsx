@@ -43,7 +43,7 @@ import { cn } from "@/lib/utils";
 // stránka ho jen skládá do sekcí v pořadí argumentu:
 //   1. hero s telefonem, ve kterém zákazník najde web oboru a pošle poptávku
 //   2. kde dnes obor přichází o zakázky × co s tím udělá web
-//   3. co web pro obor umí (bento, první dlaždice nese „vždy v ceně“)
+//   3. co web pro obor umí (blok „vždy v ceně“ přes celou šířku, pod ním seznam bez ikon)
 //   4. na co zákazníci oboru hledají (SEO, našeptávač s frázemi)
 //   5. reálný projekt z oboru nebo příbuzného oboru, s ohlasem klienta
 //   6. kolik to stojí (Promo Page × Pro Web, doporučená varianta svítí)
@@ -213,14 +213,14 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
                 id="hero-h1"
                 className="max-w-[17ch] font-cormorant font-light text-[40px] leading-[1.04] tracking-[-0.01em] text-[#f0ece6] sm:text-[52px] lg:text-[60px] xl:text-[66px]"
               >
-                {page.h1.lead} <span className="text-shimmer">{page.h1.accent}</span>
+                {page.h1.lead} <span className="italic">{page.h1.accent}</span>
               </h1>
             </div>
             <div className="hero-in" style={heroIn(200)}>
               <p className={cn(t.lead, "mt-7 max-w-xl text-[#d6cebf]")}>{page.intro}</p>
             </div>
             <div className="hero-in mt-10 flex flex-col gap-3 sm:flex-row" style={heroIn(280)}>
-              <CTAButton className="glow-pulse inline-flex items-center justify-center gap-2 bg-[#c9a84c] px-8 py-4 font-inter text-[14px] font-semibold uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968] active:scale-[0.98]">
+              <CTAButton className="inline-flex items-center justify-center gap-2 bg-[#c9a84c] px-8 py-4 font-inter text-[14px] font-semibold uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968] active:scale-[0.98]">
                 Chci plán a cenu webu
                 <ArrowRight size={16} strokeWidth={2.2} aria-hidden="true" />
               </CTAButton>
@@ -278,18 +278,16 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
             </RevealItem>
           </RevealGroup>
 
-          <RevealGroup as="ul" className="grid gap-4 md:grid-cols-2 lg:grid-cols-3 lg:grid-rows-2">
+          <RevealGroup as="ul" className="grid gap-x-12 md:grid-cols-2">
             <RevealItem
               as="li"
-              className="group relative flex flex-col overflow-hidden border border-[#c9a84c]/30 bg-[#14110a] p-8 transition-colors duration-500 hover:border-[#c9a84c]/60 md:col-span-2 lg:col-span-1 lg:row-span-2 lg:p-10"
+              className="mb-6 grid gap-10 border border-[#c9a84c]/30 bg-[#14110a] p-8 md:col-span-2 md:grid-cols-2 md:gap-12 lg:p-10"
             >
-              <span className="card-shimmer-line absolute inset-x-0 top-0 h-px" aria-hidden="true" />
-              <span className="flex h-14 w-14 items-center justify-center rounded-full bg-[#c9a84c] text-[#080808] transition-transform duration-500 group-hover:-rotate-6 group-hover:scale-105">
-                <lead.icon size={26} strokeWidth={1.8} aria-hidden="true" />
-              </span>
-              <h3 className="mt-8 font-cormorant text-[34px] font-normal leading-[1.1] text-[#f6f2ea]">{lead.title}</h3>
-              <p className="mt-3 font-inter text-[17px] leading-[1.65] text-[#d6cebf]">{lead.text}</p>
-              <div className="mt-auto pt-10">
+              <div>
+                <h3 className="font-cormorant text-[34px] font-normal leading-[1.1] text-[#f6f2ea]">{lead.title}</h3>
+                <p className="mt-3 font-inter text-[17px] leading-[1.65] text-[#d6cebf]">{lead.text}</p>
+              </div>
+              <div>
                 <p className="font-inter text-[13px] font-medium uppercase tracking-[0.14em] text-[#e3c878]">Vždy v ceně</p>
                 <ul className="mt-4 space-y-2.5">
                   {ALWAYS_INCLUDED.map((item) => (
@@ -306,16 +304,10 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
               <RevealItem
                 key={feature.title}
                 as="li"
-                className="group relative flex gap-4 overflow-hidden border border-white/[0.07] bg-[#101010] p-5 transition-[border-color,transform] duration-500 hover:-translate-y-1 hover:border-[#c9a84c]/35 md:block md:p-7"
+                className="border-t border-white/[0.08] py-6"
               >
-                <span className="card-shimmer-line absolute inset-x-0 top-0 h-px" aria-hidden="true" />
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-[#c9a84c]/35 bg-[#c9a84c]/[0.08] text-[#c9a84c] transition-colors duration-500 group-hover:bg-[#c9a84c] group-hover:text-[#080808]">
-                  <feature.icon size={20} strokeWidth={1.8} aria-hidden="true" />
-                </span>
-                <div>
-                  <h3 className="font-inter text-[18px] font-semibold leading-snug text-[#f6f2ea] md:mt-6 md:text-[19px]">{feature.title}</h3>
-                  <p className="mt-1.5 font-inter text-[16px] leading-[1.6] text-text-secondary md:mt-2">{feature.text}</p>
-                </div>
+                <h3 className="font-inter text-[18px] font-semibold leading-snug text-[#f6f2ea] md:text-[19px]">{feature.title}</h3>
+                <p className="mt-1.5 font-inter text-[16px] leading-[1.6] text-text-secondary md:mt-2">{feature.text}</p>
               </RevealItem>
             ))}
           </RevealGroup>
@@ -503,9 +495,9 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
                 as="li"
                 key={pkg.name}
                 className={cn(
-                  "group relative flex flex-col border bg-[#0b0b0b] px-7 pb-9 pt-10 transition-[border-color,box-shadow,transform] duration-500 hover:-translate-y-1 md:px-9",
+                  "group relative flex flex-col border bg-[#0b0b0b] px-7 pb-9 pt-10 transition-colors duration-500 md:px-9",
                   featured
-                    ? "order-first border-[#c9a84c]/50 shadow-[0_0_70px_-20px_rgba(201,168,76,0.45)] md:order-none"
+                    ? "order-first border-[#c9a84c]/50 md:order-none"
                     : "border-white/[0.08] hover:border-[#c9a84c]/30"
                 )}
               >
@@ -522,7 +514,7 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
                   <span className="relative block w-[92px] shrink-0" aria-hidden="true">
                     <WebIllustration
                       kind={pkg.illustration}
-                      className="h-auto w-full text-[#c9a84c] transition-transform duration-500 group-hover:-translate-y-1"
+                      className="h-auto w-full text-[#c9a84c]"
                     />
                   </span>
                 </div>
@@ -598,13 +590,10 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
               <RevealItem
                 as="li"
                 key={step.title}
-                className="group relative border-t-2 border-white/[0.08] pt-7 transition-colors duration-500 hover:border-[#c9a84c]"
+                className="relative border-t-2 border-white/[0.08] pt-7"
               >
-                <span className="absolute -top-[2px] left-0 h-[2px] w-0 bg-[#c9a84c] transition-[width] duration-700 group-hover:w-full" aria-hidden="true" />
-                <span className="flex items-center gap-3">
-                  <span className="flex h-11 w-11 items-center justify-center rounded-full border border-[#c9a84c]/35 text-[#c9a84c]">
-                    <step.icon size={19} strokeWidth={1.8} aria-hidden="true" />
-                  </span>
+                <span className="flex items-baseline gap-3">
+                  <span aria-hidden="true" className="font-cormorant text-[34px] font-light leading-none lining-nums text-[#c9a84c]/70">{String(i + 1).padStart(2, "0")}</span>
                   <span className="font-inter text-[13px] text-text-muted">{i === STEPS.length - 1 ? days : null}</span>
                 </span>
                 <h3 className="mt-6 font-inter text-[19px] font-semibold text-[#f6f2ea]">{step.title}</h3>
@@ -663,10 +652,6 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
       {/* ─── 9. Závěr ───────────────────────────────── */}
       <section aria-labelledby="zaver" className={cn(t.container.wide, "pb-24 md:pb-32")}>
         <RevealGroup className="relative overflow-hidden border border-[#c9a84c]/30 bg-[#100d08] px-6 py-16 text-center md:px-16 md:py-24">
-          <div
-            className="pointer-events-none absolute inset-x-0 top-0 h-64 bg-[radial-gradient(ellipse_60%_100%_at_50%_0%,rgba(201,168,76,0.18),transparent_75%)]"
-            aria-hidden="true"
-          />
           <RevealItem>
             <h2 id="zaver" className="relative mx-auto max-w-3xl font-cormorant text-[36px] font-light leading-[1.08] text-[#f6f2ea] md:text-[54px]">
               Web pro {page.forWhom} může být hotový {days}.
@@ -678,7 +663,7 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
             </p>
           </RevealItem>
           <RevealItem className="relative mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <CTAButton className="glow-pulse inline-flex items-center gap-2 bg-[#c9a84c] px-9 py-4 font-inter text-[14px] font-semibold uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968] active:scale-[0.98]">
+            <CTAButton className="inline-flex items-center gap-2 bg-[#c9a84c] px-9 py-4 font-inter text-[14px] font-semibold uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968] active:scale-[0.98]">
               Chci plán a cenu webu
               <ArrowRight size={16} strokeWidth={2.2} aria-hidden="true" />
             </CTAButton>

@@ -51,7 +51,7 @@ export function SplitHeadline({ size }: { size: "half" | "wide" }) {
 export function HeroCtas({ className, secondary = true }: { className?: string; secondary?: boolean }) {
   return (
     <div className={cn("flex flex-col gap-3 sm:flex-row", className)}>
-      <CTAButton className="glow-pulse flex justify-center whitespace-nowrap bg-[#c9a84c] px-5 sm:px-8 py-4 font-inter font-medium text-[13px] uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968]">
+      <CTAButton className="flex justify-center whitespace-nowrap bg-[#c9a84c] px-5 sm:px-8 py-4 font-inter font-medium text-[13px] uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968]">
         Nezávazná konzultace zdarma →
       </CTAButton>
       {secondary && (

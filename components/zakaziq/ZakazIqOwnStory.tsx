@@ -59,7 +59,7 @@ export function ZakazIqOrigin() {
             "relative flex gap-5 rounded-[24px] border p-5 md:flex-col md:gap-0 md:p-6",
             i === 0 && "border-dashed border-white/15 bg-white/[0.02]",
             i > 0 && !s.now && "border-[#1b3868]/80 bg-[#0c1a36]/55",
-            s.now && "border-[#3a6ec4] bg-[linear-gradient(160deg,#1b3868_0%,#0c1a36_75%)] shadow-[0_30px_80px_-40px_rgba(58,110,196,0.8)]"
+            s.now && "border-[#3a6ec4] bg-[#10244a] shadow-[0_30px_80px_-40px_rgba(58,110,196,0.8)]"
           )}
         >
           <div className="flex shrink-0 items-start justify-between gap-3 pt-1 md:w-full md:pt-0">
@@ -186,7 +186,7 @@ function ClientsPreview() {
       <ul className="space-y-2">
         {CLIENTS.map((c) => (
           <li key={c.name} className={cn("flex items-center gap-3 rounded-[12px] px-3 py-2.5", zq.surface)}>
-            <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-gradient-to-br from-[#2b57a8] to-[#1b3868] text-[12px] font-semibold">
+            <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-[#2b57a8] text-[12px] font-semibold">
               {c.name
                 .split(" ")
                 .map((w) => w[0])
@@ -245,7 +245,7 @@ export function ZakazIqOverviews() {
       {OVERVIEWS.map((o) => (
         <li key={o.title} className={cn(zqCard, "flex flex-col p-6 md:p-7")}>
           <div className="flex items-center gap-3">
-            <span className="grid h-10 w-10 shrink-0 place-items-center rounded-[12px] bg-gradient-to-br from-[#2b57a8] to-[#1b3868] text-white">
+            <span className="grid h-10 w-10 shrink-0 place-items-center rounded-[12px] bg-[#2b57a8] text-white">
               <o.icon size={18} strokeWidth={1.75} aria-hidden="true" />
             </span>
             <h4 className="font-inter text-[18px] font-medium text-white">{o.title}</h4>

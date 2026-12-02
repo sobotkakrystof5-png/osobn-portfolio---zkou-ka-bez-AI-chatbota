@@ -52,7 +52,7 @@ const jsonLd = {
           name: "Čím se web pro firmu liší od webu pro živnostníka?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Firemní web obvykle řeší víc cílových skupin najednou (klienty, partnery, případně uchazeče o práci), má víc podstránek a delší rozhodovací cyklus u návštěvníka. Struktura i obsah tomu odpovídají — víc prostoru pro tým, historii a reference.",
+            text: "Firemní web obvykle řeší víc cílových skupin najednou (klienty, partnery, případně uchazeče o práci), má víc podstránek a delší rozhodovací cyklus u návštěvníka. Struktura i obsah tomu odpovídají. Víc prostoru pro tým, historii a reference.",
           },
         },
         {
@@ -79,7 +79,7 @@ export default function TvorbaWebuProFirmyPage() {
           h1="Web pro firmu, který působí důvěryhodně na první schůzce i naposled"
           lead={
             <>
-              Firemní web řeším jinak než web pro jednotlivého živnostníka — obvykle jde o víc
+              Firemní web řeším jinak než web pro jednotlivého živnostníka. Obvykle jde o víc
               podstránek, prezentaci týmu nebo oddělení a strukturu, která dodá důvěryhodnost při
               jednání s klienty i partnery. Hledáte spíš jednoduchou jednostránkovou prezentaci? Podívejte se na{" "}
               <Link href="/sluzby/tvorba-webovych-stranek" className={t.link}>
@@ -95,7 +95,7 @@ export default function TvorbaWebuProFirmyPage() {
             <h2 id="proc" className={cn(t.h2Page, "mb-4")}>Proč firemní web potřebuje jinou strukturu</h2>
             <p className={t.body}>
               U firmy web obvykle neřeší jeden rozhodovací moment jednoho člověka, ale víc lidí a
-              víc kroků najednou — klienta, který si o firmě dělá obrázek před schůzkou, partnera,
+              víc kroků najednou: klienta, který si o firmě dělá obrázek před schůzkou, partnera,
               který ověřuje reference, případně uchazeče o práci. Delší rozhodovací cyklus znamená,
               že web musí sloužit i jako referenční materiál, ke kterému se návštěvník vrací, ne jen
               jako první kontakt.
@@ -107,7 +107,7 @@ export default function TvorbaWebuProFirmyPage() {
             <div className="space-y-6">
               <div className="border-l border-white/[0.06] pl-5">
                 <h3 className={cn(t.h3, "mb-1.5")}>Přehled služeb podle cílové skupiny</h3>
-                <p className={t.body}>Struktura služeb nebo oddělení rozdělená tak, aby v ní rychle našel cestu klient, dodavatel i partner — každý jinou.</p>
+                <p className={t.body}>Struktura služeb nebo oddělení rozdělená tak, aby v ní rychle našel cestu klient, dodavatel i partner: každý jinou.</p>
               </div>
               <div className="border-l border-white/[0.06] pl-5">
                 <h3 className={cn(t.h3, "mb-1.5")}>Prezentace týmu a historie firmy</h3>
@@ -115,7 +115,7 @@ export default function TvorbaWebuProFirmyPage() {
               </div>
               <div className="border-l border-white/[0.06] pl-5">
                 <h3 className={cn(t.h3, "mb-1.5")}>Reference a případové studie</h3>
-                <p className={t.body}>Konkrétní realizace a spolupráce s jinými firmami — u firemního rozhodování často rozhoduje víc než cena.</p>
+                <p className={t.body}>Konkrétní realizace a spolupráce s jinými firmami. U firemního rozhodování často rozhoduje víc než cena.</p>
               </div>
               <div className="border-l border-white/[0.06] pl-5">
                 <h3 className={cn(t.h3, "mb-1.5")}>Struktura pro víc oddělení nebo poboček</h3>
@@ -147,7 +147,7 @@ export default function TvorbaWebuProFirmyPage() {
             <div className="space-y-6">
               <div>
                 <h3 className={cn(t.h3, "mb-1.5")}>Čím se web pro firmu liší od webu pro živnostníka?</h3>
-                <p className={t.body}>Firemní web obvykle řeší víc cílových skupin najednou (klienty, partnery, případně uchazeče o práci), má víc podstránek a delší rozhodovací cyklus u návštěvníka. Struktura i obsah tomu odpovídají — víc prostoru pro tým, historii a reference.</p>
+                <p className={t.body}>Firemní web obvykle řeší víc cílových skupin najednou (klienty, partnery, případně uchazeče o práci), má víc podstránek a delší rozhodovací cyklus u návštěvníka. Struktura i obsah tomu odpovídají. Víc prostoru pro tým, historii a reference.</p>
               </div>
               <div>
                 <h3 className={cn(t.h3, "mb-1.5")}>Zvládnete web i pro firmu s víc pobočkami nebo odděleními?</h3>

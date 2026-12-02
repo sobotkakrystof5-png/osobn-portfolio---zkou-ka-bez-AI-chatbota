@@ -11,15 +11,9 @@ export const metadata: Metadata = {
 export default function NotFound() {
   return (
     <div className="min-h-screen bg-[#080808] flex flex-col items-center justify-center px-6 text-center relative overflow-hidden">
-      {/* Radial glow */}
-      <div
-        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] pointer-events-none"
-        style={{ background: "radial-gradient(ellipse, rgba(201,168,76,0.05), transparent 70%)" }}
-        aria-hidden="true"
-      />
 
       <p className="font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c] mb-6 relative">
-        — Chyba 404
+        Chyba 404
       </p>
       <h1 className="font-cormorant font-light text-[100px] md:text-[160px] leading-none text-[#f0ece6] mb-4 relative" style={{ opacity: 0.12 }}>
         404

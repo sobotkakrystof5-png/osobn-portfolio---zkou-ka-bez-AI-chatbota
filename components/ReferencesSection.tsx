@@ -66,7 +66,7 @@ export default function ReferencesSection() {
               viewport={viewport}
               className="font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c] mb-4"
             >
-              — Upřímně
+              Upřímně
             </motion.p>
             <motion.h2
               variants={fadeUp}
@@ -75,7 +75,7 @@ export default function ReferencesSection() {
               viewport={viewport}
               className="font-cormorant font-light text-[32px] md:text-[56px] leading-[1.1] text-[#f0ece6] max-w-2xl"
             >
-              Co o nás <span className="text-shimmer">říkají klienti.</span>
+              Co o nás <span className="italic">říkají klienti.</span>
             </motion.h2>
           </div>
           <p aria-live="polite" className="hidden md:flex items-baseline gap-2 font-cormorant font-light text-[#f0ece6]">

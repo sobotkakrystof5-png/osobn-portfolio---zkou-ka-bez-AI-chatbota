@@ -80,15 +80,11 @@ export default function HomeFAQ() {
 
   return (
     <section id="faq" aria-labelledby="faq-nadpis" className="relative overflow-clip bg-[#080808] py-24 md:py-32">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_45%_60%_at_85%_30%,rgba(201,168,76,0.08),transparent_70%)]"
-      />
 
       <div className={cn(t.container.wide, "relative grid items-start gap-12 lg:grid-cols-12 lg:gap-16")}>
         <div className="lg:sticky lg:top-32 lg:col-span-4">
           <motion.p variants={reveal} initial="hidden" whileInView="visible" viewport={viewport} className={cn(t.eyebrow, "mb-5")}>
-            — Časté dotazy
+            Časté dotazy
           </motion.p>
           <motion.h2
             id="faq-nadpis"
@@ -98,7 +94,7 @@ export default function HomeFAQ() {
             viewport={viewport}
             className="font-cormorant font-light text-[40px] leading-[1.04] text-[#f0ece6] md:text-[60px]"
           >
-            Ptáte se. <span className="text-shimmer">Odpovídáme.</span>
+            Ptáte se. <span className="italic">Odpovídáme.</span>
           </motion.h2>
           <motion.p variants={reveal} initial="hidden" whileInView="visible" viewport={viewport} className={cn(t.lead, "mt-6 max-w-sm")}>
             Vyberte, co řešíte.

@@ -33,7 +33,7 @@ export function WhoYouTalkTo() {
       </span>
 
       <div className="min-w-0">
-        <p className={cn(t.eyebrow, "mb-2")}>— S kým mluvíte</p>
+        <p className={cn(t.eyebrow, "mb-2")}>S kým mluvíte</p>
         <h2 id="s-kym-mluvite-nadpis" className={cn(t.h3, "text-[20px]")}>
           Kryštof, zakladatel <Vizeon />
         </h2>

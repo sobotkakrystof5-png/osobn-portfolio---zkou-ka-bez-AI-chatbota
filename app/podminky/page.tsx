@@ -37,7 +37,7 @@ export default function PodminkyPage() {
       <main className="max-w-4xl mx-auto px-6 md:px-12 py-16 md:py-24">
         {/* Page label */}
         <p className="font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c] mb-4">
-          — Právní dokumenty
+          Právní dokumenty
         </p>
         <h1 className="font-cormorant font-light text-[36px] md:text-[56px] leading-[1.1] text-[#f0ece6] mb-3">
           Obchodní podmínky
@@ -126,12 +126,12 @@ export default function PodminkyPage() {
             <p>Cena za Služby je splatná ve dvou splátkách:</p>
             <ul className="mt-4 space-y-3 list-disc list-inside">
               <li>
-                <span className="text-[#f0ece6]">Záloha 30 %</span> z celkové ceny zakázky — splatná
+                <span className="text-[#f0ece6]">Záloha 30 %</span> z celkové ceny zakázky, splatná
                 před zahájením prací, na základě zálohové faktury. Zahájení
                 prací je podmíněno připsáním zálohy na účet poskytovatele.
               </li>
               <li>
-                <span className="text-[#f0ece6]">Doplatek 70 %</span> z celkové ceny zakázky — splatný
+                <span className="text-[#f0ece6]">Doplatek 70 %</span> z celkové ceny zakázky, splatný
                 po dokončení a předání díla klientovi, na základě konečné
                 faktury. Splatnost faktury je 14 dnů.
               </li>
@@ -390,7 +390,7 @@ export default function PodminkyPage() {
       <footer className="border-t border-white/[0.05]">
         <div className="max-w-4xl mx-auto px-6 md:px-12 py-8 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="font-inter font-normal text-[12px] text-text-muted">
-            © 2026 <Vizeon /> — Kryštof. Všechna práva vyhrazena.
+            © 2026 <Vizeon />, Kryštof. Všechna práva vyhrazena.
           </p>
           <div className="flex items-center gap-4">
             <Link

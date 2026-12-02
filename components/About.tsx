@@ -12,7 +12,7 @@ export default function About() {
         <motion.blockquote variants={fadeIn} initial="hidden" whileInView="visible" viewport={viewport} className="mb-20 md:mb-28 overflow-hidden">
           <p className="font-cormorant font-light italic text-[#f0ece6] text-[36px] md:text-[56px] lg:text-[68px] leading-[1.1] text-balance">
             &ldquo;Výsledek&nbsp;
-            <span className="text-shimmer">není náhoda.</span>&rdquo;
+            <span className="italic">není náhoda.</span>&rdquo;
           </p>
         </motion.blockquote>
 
@@ -24,8 +24,6 @@ export default function About() {
             <div className="relative w-full max-w-sm" style={{ borderLeft: "1px solid rgba(201,168,76,0.4)", borderBottom: "1px solid rgba(201,168,76,0.4)" }}>
               <div className="relative aspect-[3/4] w-full overflow-hidden">
                 <Image src="/profil.jpg" alt="Kryštof, zakladatel VIZEON a tvůrce webů na míru pro živnostníky a malé firmy" fill className="object-cover object-top grayscale hover:grayscale-0 transition-all duration-700" sizes="(max-width: 768px) 100vw, 40vw" priority />
-                {/* Zlatý overlay */}
-                <div className="absolute inset-0 bg-gradient-to-t from-[#c9a84c]/10 to-transparent pointer-events-none" />
               </div>
             </div>
             <p className="mt-4 font-inter font-medium text-[10px] tracking-[0.15em] text-[#c9a84c] uppercase">
@@ -35,18 +33,18 @@ export default function About() {
 
           {/* Text */}
           <motion.div variants={slideRight} className="md:col-span-3 space-y-6">
-            <p className="font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c]">— O mně</p>
+            <p className="font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c]">O mně</p>
             <h1 className="font-cormorant font-light text-[32px] md:text-[48px] leading-[1.1] text-[#f0ece6]">
               Za svou prací si stojím. Od začátku až do výsledku.
             </h1>
             <p className="font-inter font-normal text-[15px] md:text-[17px] leading-[1.8] text-text-secondary">
-              Jmenuji se Kryštof. Jsem mladý podnikatel studující v Německu a weby na míru stavím už několik let – věřím, že technologie mají smysl tehdy, když lidem zefektivňují práci a pomáhají jim posouvat se dál.
+              Jmenuji se Kryštof. Jsem mladý podnikatel studující v Německu a weby na míru stavím už několik let. Věřím, že technologie mají smysl tehdy, když lidem zefektivňují práci a pomáhají jim posouvat se dál.
             </p>
             <p className="font-inter font-normal text-[15px] md:text-[17px] leading-[1.8] text-text-secondary">
               AI vnímám jako nástroj, ne jako náhradu za přemýšlení a kreativitu. Každý projekt proto řeším osobně od prvního nápadu až po poslední detail, s důrazem na funkčnost a skutečný přínos pro vaše podnikání.
             </p>
             <p className="font-inter font-normal text-[15px] md:text-[17px] leading-[1.8] text-text-secondary">
-              Weby stavím na moderním technickém základu – Next.js, React, TypeScript, Tailwind CSS a Framer Motion – který zajišťuje rychlost i prostor pro detail v animacích. Za tu dobu jsem takhle postavil několik reálných projektů pro klienty z různých oborů, od kovovýroby po wellness studia.
+              Weby stavím na moderním technickém základu, který zajišťuje rychlost i prostor pro detail v animacích: Next.js, React, TypeScript, Tailwind CSS a Framer Motion. Za tu dobu jsem takhle postavil několik reálných projektů pro klienty z různých oborů, od kovovýroby po wellness studia.
             </p>
             <p className="font-inter font-normal text-[15px] md:text-[17px] leading-[1.8] text-text-secondary">
               Stejný přístup mě přivedl k automatizaci rutinních procesů a implementaci AI do firem. V současnosti pracuji na novém startupu v této oblasti.

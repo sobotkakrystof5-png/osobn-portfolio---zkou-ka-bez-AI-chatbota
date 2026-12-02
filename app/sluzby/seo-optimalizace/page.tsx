@@ -79,12 +79,12 @@ const jsonLd = {
 const pilire = [
   {
     title: "SEO audit webu",
-    text: "Zjistím, kde web ztrácí pozice i poptávky — technické chyby, chybějící klíčová slova, srovnání s konkurencí. Výstupem je přehledný report s doporučeními seřazenými podle dopadu, ne jen seznam problémů.",
+    text: "Zjistím, kde web ztrácí pozice i poptávky: technické chyby, chybějící klíčová slova, srovnání s konkurencí. Výstupem je přehledný report s doporučeními seřazenými podle dopadu, ne jen seznam problémů.",
     href: "/sluzby/seo-optimalizace/audit",
   },
   {
     title: "Lokální SEO",
-    text: "Nastavím Google Business Profile i Firmy.cz, ať vás lidé z okolí najdou na Googlu i na Seznamu. Řeším i konzistenci údajů napříč weby a práci s recenzemi — to nejvíc rozhoduje o zobrazení v mapovém výřezu výsledků.",
+    text: "Nastavím Google Business Profile i Firmy.cz, ať vás lidé z okolí najdou na Googlu i na Seznamu. Řeším i konzistenci údajů napříč weby a práci s recenzemi. To nejvíc rozhoduje o zobrazení v mapovém výřezu výsledků.",
     href: "/sluzby/seo-optimalizace/lokalni-seo",
   },
   {
@@ -94,7 +94,7 @@ const pilire = [
   },
   {
     title: "Technické SEO",
-    text: "Rychlost, strukturovaná data a indexovatelnost — základ, bez kterého žádné SEO nefunguje. Bez rychlého a dobře indexovatelného webu se neprojeví ani sebelepší obsah nebo odkazy.",
+    text: "Rychlost, strukturovaná data a indexovatelnost: základ, bez kterého žádné SEO nefunguje. Bez rychlého a dobře indexovatelného webu se neprojeví ani sebelepší obsah nebo odkazy.",
     href: "/sluzby/seo-optimalizace/technicke-seo",
   },
 ];
@@ -108,7 +108,7 @@ export default function SeoOptimalizacePage() {
         <PageHeader
           eyebrow="SEO optimalizace"
           h1="SEO optimalizace, po které vás najdou na Googlu i Seznamu"
-          lead="V Česku nestačí optimalizovat jen pro Google — Seznam má vlastní fulltextový vyhledávač a spoustu lidí, kteří ho pořád používají. SEO řeším pro oba, ne jen pro jeden z nich."
+          lead="V Česku nestačí optimalizovat jen pro Google. Seznam má vlastní fulltextový vyhledávač a spoustu lidí, kteří ho pořád používají. SEO řeším pro oba, ne jen pro jeden z nich."
         />
 
         <div className="space-y-6 mb-14">
@@ -133,7 +133,7 @@ export default function SeoOptimalizacePage() {
           <h2 id="poradi" className={cn(t.h2Page, "mb-4")}>V jakém pořadí SEO řešit</h2>
           <p className={cn(t.body, "mb-6")}>
             Když neřešíte jen jednu položku, ale komplexní SEO, dává smysl postupovat v určitém
-            pořadí — jinak riskujete, že investujete čas do obsahu, který kvůli technickým chybám
+            pořadí. Jinak riskujete, že investujete čas do obsahu, který kvůli technickým chybám
             nikdo nenajde.
           </p>
           <div className="space-y-6">
@@ -148,7 +148,7 @@ export default function SeoOptimalizacePage() {
               <h3 className={cn(t.h3, "mb-1.5")}>2. Technické SEO jako základ</h3>
               <p className={t.body}>
                 Rychlost, indexovatelnost a strukturovaná data musí sedět dřív, než začnete
-                investovat do obsahu — jinak ho vyhledávače nemusí ani pořádně zaindexovat.
+                investovat do obsahu, jinak ho vyhledávače nemusí ani pořádně zaindexovat.
               </p>
             </div>
             <div className="border-l border-white/[0.06] pl-5">
@@ -173,7 +173,7 @@ export default function SeoOptimalizacePage() {
               <h3 className={cn(t.h3, "mb-1.5")}>Audit vs. průběžná práce</h3>
               <p className={t.body}>
                 Audit je jednorázová položka s pevně daným rozsahem. Lokální, obsahové a technické
-                SEO fungují spíš jako průběžná spolupráce — jde o dlouhodobou práci na pozicích, ne
+                SEO fungují spíš jako průběžná spolupráce. Jde o dlouhodobou práci na pozicích, ne
                 o jednorázový zásah.
               </p>
             </div>
@@ -181,7 +181,7 @@ export default function SeoOptimalizacePage() {
               <h3 className={cn(t.h3, "mb-1.5")}>Rozsah webu</h3>
               <p className={t.body}>
                 Web o pěti stránkách se optimalizuje jinak než e-shop se stovkami produktů nebo web
-                s vlastním blogem — čím víc obsahu a podstránek, tím víc práce audit i optimalizace
+                s vlastním blogem. Čím víc obsahu a podstránek, tím víc práce audit i optimalizace
                 zaberou.
               </p>
             </div>
@@ -194,7 +194,7 @@ export default function SeoOptimalizacePage() {
             </div>
           </div>
           <p className={t.body}>
-            Přesné ceny proto neuvádím paušálně — v ceníku jsou SEO služby označené jako
+            Přesné ceny proto neuvádím paušálně. V ceníku jsou SEO služby označené jako
             individuální. Kompletní ceník najdete na{" "}
             <Link href="/cena-tvorby-webu" className={t.link}>samostatné stránce s ceníkem</Link>.
           </p>

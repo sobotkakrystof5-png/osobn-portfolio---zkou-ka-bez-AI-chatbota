@@ -184,7 +184,7 @@ export default function Portfolio() {
                 ohybem a s framer-motion by čekal na hydrataci JS (LCP na mobilu). */}
             <p style={heroIn(0, 45)}
               className="hero-in font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c] mb-4">
-              — Projekty
+              Projekty
             </p>
             <h1 style={heroIn(80, 45)}
               className="hero-in font-cormorant font-light text-[40px] md:text-[64px] leading-[1.05] text-[#f0ece6] mb-5">

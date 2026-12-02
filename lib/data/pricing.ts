@@ -16,7 +16,6 @@ export type PricingItem = {
 
 export type PricingCategory = {
   category: string;
-  emoji: string;
   icon: LucideIcon;
   items: PricingItem[];
 };
@@ -33,7 +32,6 @@ export const AUTOMATION_PACKAGE = "Automatizace";
 export const PRICING_CATEGORIES: PricingCategory[] = [
   {
     category: "Weby",
-    emoji: "🌐",
     icon: Globe,
     items: [
       {
@@ -68,7 +66,6 @@ export const PRICING_CATEGORIES: PricingCategory[] = [
   // počtu produktů, logistice, skladu a náročnosti (stránka /sluzby/tvorba-e-shopu).
   {
     category: "E-shopy",
-    emoji: "🛒",
     icon: ShoppingBag,
     items: [
       {
@@ -82,7 +79,6 @@ export const PRICING_CATEGORIES: PricingCategory[] = [
   },
   {
     category: "Design",
-    emoji: "🎨",
     icon: Palette,
     items: [
       {
@@ -118,7 +114,6 @@ export const PRICING_CATEGORIES: PricingCategory[] = [
   },
   {
     category: "AI Chatbot",
-    emoji: "🤖",
     icon: Bot,
     items: [
       {
@@ -139,7 +134,6 @@ export const PRICING_CATEGORIES: PricingCategory[] = [
   },
   {
     category: "Systémy na míru",
-    emoji: "📅",
     icon: CalendarClock,
     items: [
       {
@@ -153,7 +147,6 @@ export const PRICING_CATEGORIES: PricingCategory[] = [
   },
   {
     category: "Technické služby",
-    emoji: "🛠️",
     icon: Wrench,
     items: [
       {
@@ -181,7 +174,6 @@ export const PRICING_CATEGORIES: PricingCategory[] = [
   },
   {
     category: "SEO optimalizace",
-    emoji: "🔍",
     icon: Search,
     items: [
       {
@@ -216,7 +208,6 @@ export const PRICING_CATEGORIES: PricingCategory[] = [
     // Realizace běží pod sesterskou značkou ALTENO, poptávka i fakturace jdou
     // přes stejný subjekt — kategorie proto patří do stejného ceníku.
     category: "Automatizace a AI (ALTENO)",
-    emoji: "⚙️",
     icon: Workflow,
     items: [
       {

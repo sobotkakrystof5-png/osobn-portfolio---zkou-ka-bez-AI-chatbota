@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import type { CSSProperties } from "react";
-import { Bot, Check, Minus, X } from "lucide-react";
+import { Check, Minus, X } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { Vizeon } from "@/components/brand/BrandName";
 import { CTAButton } from "@/components/CTAButton";
@@ -97,10 +97,9 @@ export function WebComparison() {
       <div aria-hidden="true" className="relative hidden border border-white/[0.08] bg-white/[0.02] md:col-start-2 md:block md:[grid-row:1/-1]" />
       <div
         aria-hidden="true"
-        className="relative -my-6 hidden border border-[#c9a84c]/50 bg-gradient-to-b from-[#1a150b] via-[#110e08] to-[#0c0a06] shadow-[0_0_90px_-24px_rgba(201,168,76,0.55)] md:col-start-3 md:block md:[grid-row:1/-1]"
+        className="relative -my-6 hidden border border-[#c9a84c]/50 bg-[#120f09] md:col-start-3 md:block md:[grid-row:1/-1]"
       >
-        <span className="absolute inset-x-0 top-0 h-[3px] bg-gradient-to-r from-[#c9a84c]/30 via-[#e9cf7f] to-[#c9a84c]/30" />
-        <span className="absolute inset-x-0 top-0 h-56 bg-[radial-gradient(ellipse_70%_100%_at_50%_0%,rgba(201,168,76,0.2),transparent_75%)]" />
+        <span className="absolute inset-x-0 top-0 h-[3px] bg-[#c9a84c]" />
         <span className="absolute left-1/2 top-0 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap bg-[#c9a84c] px-4 py-1.5 font-inter text-[12px] font-semibold uppercase tracking-[0.14em] text-[#080808] shadow-[0_0_30px_-4px_rgba(201,168,76,0.7)]">
           Doporučujeme
         </span>
@@ -116,9 +115,6 @@ export function WebComparison() {
         každý web
       </p>
       <div style={at(1)} className={cn(cell, "hidden px-8 pb-8 pt-10 md:col-start-2 md:block")}>
-        <span className="mb-5 flex h-12 w-12 items-center justify-center rounded-full border border-white/15 bg-white/[0.04]" aria-hidden="true">
-          <Bot size={22} strokeWidth={1.5} className="text-text-secondary" />
-        </span>
         <p className="font-cormorant text-[34px] font-normal leading-none text-[#d8d1c5]">Sami s AI</p>
         <p className="mt-3 font-inter text-[16px] text-text-secondary">Levný start, nejistý výsledek.</p>
       </div>
@@ -166,7 +162,7 @@ export function WebComparison() {
               style={r}
               className={cn(
                 cell,
-                "mt-3 flex gap-4 border border-[#c9a84c]/45 bg-gradient-to-br from-[#17130a] to-[#0d0b07] p-5 shadow-[0_0_50px_-22px_rgba(201,168,76,0.6)] md:col-start-3 md:mt-0 md:border-0 md:border-t md:border-[#c9a84c]/20 md:bg-none md:px-8 md:py-8 md:shadow-none"
+                "mt-3 flex gap-4 border border-[#c9a84c]/45 bg-[#120f09] p-5 md:col-start-3 md:mt-0 md:border-0 md:border-t md:border-[#c9a84c]/20 md:bg-none md:px-8 md:py-8 md:shadow-none"
               )}
             >
               <span
@@ -204,10 +200,10 @@ export function WebComparison() {
       >
         <p className="font-inter text-[13px] font-medium uppercase tracking-[0.14em] text-[#e3c878]">Jistota výsledku</p>
         <div className="mt-4 flex items-center gap-4">
-          <span className="text-gleam font-cormorant text-[44px] leading-none lining-nums">{ROWS.length} / {ROWS.length}</span>
+          <span className="text-[#c9a84c] font-cormorant text-[44px] leading-none lining-nums">{ROWS.length} / {ROWS.length}</span>
           <ScoreDots filled={ROWS.length} />
         </div>
-        <CTAButton className="mt-7 flex w-full items-center justify-center bg-[#c9a84c] px-6 py-4 font-inter text-[14px] font-semibold uppercase tracking-[0.1em] text-[#080808] shadow-[0_0_44px_-8px_rgba(201,168,76,0.6)] transition-all duration-300 hover:bg-[#d4b968]">
+        <CTAButton className="mt-7 flex w-full items-center justify-center bg-[#c9a84c] px-6 py-4 font-inter text-[14px] font-semibold uppercase tracking-[0.1em] text-[#080808] transition-all duration-300 hover:bg-[#d4b968]">
           Chci web, který prodává →
         </CTAButton>
       </div>

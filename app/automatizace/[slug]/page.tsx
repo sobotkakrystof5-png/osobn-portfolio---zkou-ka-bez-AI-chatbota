@@ -20,7 +20,6 @@ import AutomationFAQ from "@/components/AutomationFAQ";
 import { CTAButton } from "@/components/CTAButton";
 import { SectionHead } from "@/components/services/SectionHead";
 import { BrandLockup } from "@/components/brand/BrandLockup";
-import { LinkIcon, TargetIcon } from "@/components/automation/process-icons";
 import { automationPages, getAutomationPage } from "@/lib/data/automation-pages";
 import { getServiceDemo, type ServiceDemo } from "@/lib/data/automation-demos";
 import { altenoUrl, type AltenoCampaign } from "@/lib/alteno";
@@ -202,7 +201,7 @@ export default async function AutomationServicePage({ params }: Props) {
           <div>
             <div className="mb-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-6">
               <div className="flex flex-wrap items-center gap-3">
-                <p className={t.eyebrow}>— Automatizace a AI</p>
+                <p className={t.eyebrow}>Automatizace a AI</p>
                 {page.comingSoon ? (
                   <span className="font-inter font-medium text-[10px] tracking-[0.1em] uppercase px-2.5 py-[3px] text-[#c9a84c] border border-[rgba(201,168,76,0.4)]">
                     Připravujeme
@@ -222,7 +221,7 @@ export default async function AutomationServicePage({ params }: Props) {
             <p className={cn(t.lead, "mt-7 max-w-xl")}>{page.lead}</p>
 
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-              <CTAButton className="glow-pulse flex justify-center bg-[#c9a84c] px-8 py-4 font-inter font-medium text-[13px] uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968]">
+              <CTAButton className="flex justify-center bg-[#c9a84c] px-8 py-4 font-inter font-medium text-[13px] uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968]">
                 Najít, co jde zautomatizovat →
               </CTAButton>
               <a
@@ -330,8 +329,8 @@ export default async function AutomationServicePage({ params }: Props) {
         </Reveal>
 
         {/* Co získáte. Bento místo stejnoměrné mřížky, ilustrace
-            v zapuštěném panelu. Karta není odkaz, nezvedá se; na najetí
-            reaguje jen výsledek v ilustraci (`group` + `.benefit-lift`).
+            v zapuštěném panelu. Karta není odkaz, na najetí
+            nereaguje.
 
             ROZVRŽENÍ POČÍTÁ S PĚTI PŘÍNOSY (má je každá služba):
             lg 6 sloupců = hlavní karta 4 + jedna 2, pod nimi tři po 2;
@@ -395,13 +394,7 @@ export default async function AutomationServicePage({ params }: Props) {
               aria-labelledby="pro-koho"
               className="flex h-full flex-col border border-white/[0.07] bg-[#0b0b0b] p-6 sm:p-8"
             >
-              <span
-                aria-hidden
-                className="grid h-12 w-12 place-items-center border border-[#c9a84c]/35 bg-[#100e09] text-accent"
-              >
-                <TargetIcon className="h-5 w-5" />
-              </span>
-              <h2 id="pro-koho" className="mt-6 font-cormorant font-light text-[30px] leading-[1.1] text-[#f0ece6] md:text-[36px]">
+              <h2 id="pro-koho" className="font-cormorant font-light text-[30px] leading-[1.1] text-[#f0ece6] md:text-[36px]">
                 Pro koho to dává smysl
               </h2>
               <p className={cn(t.body, "mt-3")}>{firstSentence(page.whoItsFor.text)}</p>
@@ -425,13 +418,7 @@ export default async function AutomationServicePage({ params }: Props) {
               aria-labelledby="co-propojime"
               className="flex h-full flex-col border border-white/[0.07] bg-[#0b0b0b] p-6 sm:p-8"
             >
-              <span
-                aria-hidden
-                className="grid h-12 w-12 place-items-center border border-[#c9a84c]/35 bg-[#100e09] text-accent"
-              >
-                <LinkIcon className="h-5 w-5" />
-              </span>
-              <h2 id="co-propojime" className="mt-6 font-cormorant font-light text-[30px] leading-[1.1] text-[#f0ece6] md:text-[36px]">
+              <h2 id="co-propojime" className="font-cormorant font-light text-[30px] leading-[1.1] text-[#f0ece6] md:text-[36px]">
                 Co s tím propojíme
               </h2>
               <p className={cn(t.body, "mt-3")}>{firstSentence(page.whatWeConnect.text)}</p>
@@ -453,7 +440,7 @@ export default async function AutomationServicePage({ params }: Props) {
             vždy, takže text sedí 1:1 s FAQPage v JSON-LD. */}
         <section aria-labelledby="caste-otazky" className={cn(sectionGap, "grid gap-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-16")}>
           <div>
-            <p className={cn(t.eyebrow, "mb-4")}>— Otázky</p>
+            <p className={cn(t.eyebrow, "mb-4")}>Otázky</p>
             <h2 id="caste-otazky" className="font-cormorant font-light text-[34px] leading-[1.08] text-[#f0ece6] md:text-[52px]">
               Časté otázky
             </h2>

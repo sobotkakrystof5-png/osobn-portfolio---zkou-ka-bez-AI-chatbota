@@ -174,7 +174,7 @@ export default function HowItWorks({ variant = "page" }: { variant?: "home" | "p
         <div className="max-w-4xl md:mx-auto md:text-center">
           <motion.p {...enter(0)}
             className={enterClass + "font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c] mb-4"}>
-            — Jak to probíhá
+            Jak to probíhá
           </motion.p>
           <Heading {...enter(80)}
             className={enterClass + "font-cormorant font-light text-[36px] md:text-[60px] leading-[1.06] text-[#f0ece6] text-balance"}>
@@ -443,7 +443,7 @@ function FinishNode({
       <span className={cn("absolute inset-0 rounded-full border border-white/[0.14]", bg)} />
       <motion.span
         style={{ opacity: reduced ? 1 : lit, scale: reduced ? 1 : fillScale }}
-        className="absolute inset-0 rounded-full bg-[#c9a84c] shadow-[0_0_50px_-4px_rgba(201,168,76,0.7)]"
+        className="absolute inset-0 rounded-full bg-[#c9a84c]"
       />
       <span className={cn(
         "absolute inset-0 flex items-center justify-center transition-colors duration-500",

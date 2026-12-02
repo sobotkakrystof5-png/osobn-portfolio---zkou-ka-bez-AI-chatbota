@@ -153,15 +153,10 @@ export default function ServicesDashboard() {
               className="px-5 py-7 sm:p-6 md:p-10"
             >
               <div className="mb-6 flex items-start justify-between gap-4">
-                <div className="flex items-center gap-4">
-                  <span className="flex h-11 w-11 shrink-0 items-center justify-center border border-[#c9a84c]/40" aria-hidden="true">
-                    <service.icon size={19} strokeWidth={1.25} className="text-[#c9a84c]" />
-                  </span>
-                  <div>
+                <div>
                     <h2 className="font-cormorant font-light text-[28px] md:text-[34px] leading-[1.1] text-[#f0ece6]">{service.title}</h2>
                     <p className="mt-1 font-inter font-normal text-[13px] text-text-muted">{service.subtitle}</p>
                   </div>
-                </div>
                 {service.badge && (
                   <span className="hidden sm:inline-flex">
                     <ServiceBadge badge={service.badge} />

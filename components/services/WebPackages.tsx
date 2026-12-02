@@ -56,8 +56,8 @@ export function WebPackages() {
           className={cn(
             "group relative flex flex-col items-center border bg-[#0b0b0b] px-6 pb-9 pt-11 text-center transition-[border-color,box-shadow] duration-500 md:px-7",
             pkg.featured
-              ? "border-[#c9a84c]/45 shadow-[0_0_70px_-18px_rgba(201,168,76,0.45)]"
-              : "border-white/[0.07] hover:border-[#c9a84c]/30 hover:shadow-[0_0_60px_-24px_rgba(201,168,76,0.35)]"
+              ? "border-[#c9a84c]/45"
+              : "border-white/[0.07] hover:border-[#c9a84c]/30"
           )}
         >
           {pkg.featured && (
@@ -71,7 +71,7 @@ export function WebPackages() {
             <span className="absolute inset-x-[-10px] inset-y-[-6px] rounded-full bg-[#c9a84c]/[0.12] blur-2xl opacity-70 transition-opacity duration-500 group-hover:opacity-100" />
             <WebIllustration
               kind={pkg.illustration}
-              className="relative h-auto w-full text-[#c9a84c] transition-transform duration-500 group-hover:-translate-y-1"
+              className="relative h-auto w-full text-[#c9a84c]"
             />
           </span>
 

@@ -50,8 +50,8 @@ export function MaintenancePlan() {
   return (
     <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-center lg:gap-14">
       {/* Karta tarifu */}
-      <div className="relative border border-[#c9a84c]/45 bg-gradient-to-b from-[#17130a] via-[#0f0c07] to-[#0b0b0b] px-7 pb-9 pt-10 shadow-[0_0_80px_-22px_rgba(201,168,76,0.5)] md:px-10">
-        <span aria-hidden="true" className="absolute inset-x-0 top-0 h-[3px] bg-gradient-to-r from-[#c9a84c]/30 via-[#e9cf7f] to-[#c9a84c]/30" />
+      <div className="relative border border-[#c9a84c]/45 bg-[#120f09] px-7 pb-9 pt-10 md:px-10">
+        <span aria-hidden="true" className="absolute inset-x-0 top-0 h-[3px] bg-[#c9a84c]" />
 
         <p className="inline-block border border-[#c9a84c]/25 bg-[#c9a84c]/[0.07] px-3 py-1.5 font-inter font-medium text-[11px] uppercase tracking-[0.16em] text-[#c9a84c]">
           Měsíční paušál
@@ -67,14 +67,9 @@ export function MaintenancePlan() {
         </p>
 
         <ul className="mt-9 space-y-5 border-t border-[#c9a84c]/15 pt-8">
-          {INCLUDED.map(({ icon: Icon, title, text }) => (
+          {INCLUDED.map(({ title, text }) => (
             <li key={title} className="flex gap-4">
-              <span className="relative flex h-10 w-10 shrink-0 items-center justify-center border border-[#c9a84c]/35 bg-[#100e09]" aria-hidden="true">
-                <Icon size={18} strokeWidth={1.4} className="text-[#c9a84c]" />
-                <span className="absolute -right-2 -top-2 flex h-5 w-5 items-center justify-center rounded-full bg-[#c9a84c] ring-[3px] ring-[#120f08]">
-                  <Check size={11} strokeWidth={3} className="text-[#080808]" />
-                </span>
-              </span>
+              <Check size={18} strokeWidth={2.5} className="mt-1 shrink-0 text-[#c9a84c]" aria-hidden="true" />
               <div>
                 <p className="font-inter font-medium text-[17px] text-[#f0ece6]">{title}</p>
                 <p className="mt-0.5 font-inter font-normal text-[15px] text-text-secondary">{text}</p>
@@ -83,7 +78,7 @@ export function MaintenancePlan() {
           ))}
         </ul>
 
-        <CTAButton className="mt-10 flex w-full items-center justify-center bg-[#c9a84c] px-6 py-4 font-inter text-[13px] font-semibold uppercase tracking-[0.1em] text-[#080808] shadow-[0_0_44px_-8px_rgba(201,168,76,0.6)] transition-all duration-300 hover:bg-[#d4b968]">
+        <CTAButton className="mt-10 flex w-full items-center justify-center bg-[#c9a84c] px-6 py-4 font-inter text-[13px] font-semibold uppercase tracking-[0.1em] text-[#080808] transition-all duration-300 hover:bg-[#d4b968]">
           Chci správu webu →
         </CTAButton>
         <p className="mt-4 text-center font-inter font-normal text-[13px] text-text-muted">
@@ -93,7 +88,7 @@ export function MaintenancePlan() {
 
       {/* Co se vejde do hodiny */}
       <div>
-        <p className="mb-4 font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c]">— Příklady</p>
+        <p className="mb-4 font-inter font-normal text-[11px] uppercase tracking-[0.2em] text-[#c9a84c]">Příklady</p>
         <h2 className="font-cormorant font-light text-[30px] leading-tight text-[#f0ece6] md:text-[38px]">
           Co za hodinu stihneme
         </h2>
@@ -133,9 +128,9 @@ export function MaintenanceComparison() {
         </ul>
       </div>
 
-      <div className="relative border border-[#c9a84c]/45 bg-gradient-to-br from-[#17130a] to-[#0d0b07] p-7 shadow-[0_0_60px_-24px_rgba(201,168,76,0.6)] md:p-9">
+      <div className="relative border border-[#c9a84c]/45 bg-[#120f09] p-7 md:p-9">
         <p className="font-cormorant text-[30px] font-normal leading-none text-[#f0ece6]">
-          Se <span className="text-gleam">správou</span>
+          Se <span className="italic">správou</span>
         </p>
         <ul className="mt-8 space-y-6">
           {COMPARISON.map((row) => (

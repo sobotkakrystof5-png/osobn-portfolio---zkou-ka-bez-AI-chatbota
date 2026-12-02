@@ -26,7 +26,7 @@ export function TestimonialCard({ quote, name, url, urlLabel, image }: Testimoni
             alt={`Náhled webu ${urlLabel}`}
             fill
             sizes="(min-width: 1024px) 400px, (min-width: 768px) 50vw, 88vw"
-            className="object-cover object-top transition-transform duration-700 group-hover:scale-[1.03]"
+            className="object-cover object-top"
           />
         </a>
       ) : null}

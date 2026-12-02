@@ -56,7 +56,7 @@ function PhotoCard({ reduced }: { reduced: boolean }) {
         <div className="relative aspect-[4/5] overflow-hidden bg-[#16130e]" style={{ transform: "translateZ(0)" }}>
           <Image
             src="/avatar.jpg"
-            alt="Kryštof, zakladatel VIZEON a ALTENO — ilustrovaný avatar"
+            alt="Kryštof, zakladatel VIZEON a ALTENO: ilustrovaný avatar"
             fill
             priority
             sizes="(min-width: 1024px) 420px, 90vw"

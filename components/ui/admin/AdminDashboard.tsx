@@ -120,9 +120,9 @@ export default function AdminDashboard() {
   }
 
   const tabs: { id: Tab; label: string; badge?: number }[] = [
-    { id: 'bookings', label: '📅 Rezervace', badge: bookings.filter(b => b.status === 'pending').length || undefined },
-    { id: 'messages', label: '✉️ Zprávy', badge: messages.filter(m => m.status === 'new').length || undefined },
-    { id: 'analytics', label: '📊 Analytika' },
+    { id: 'bookings', label: 'Rezervace', badge: bookings.filter(b => b.status === 'pending').length || undefined },
+    { id: 'messages', label: 'Zprávy', badge: messages.filter(m => m.status === 'new').length || undefined },
+    { id: 'analytics', label: 'Analytika' },
   ]
 
   return (
@@ -212,9 +212,9 @@ export default function AdminDashboard() {
                           <select value={b.status} onChange={e => updateBooking(b.id, e.target.value)}
                             className="text-xs border border-gray-200 rounded-lg px-2 py-1.5 bg-white hover:border-gray-400 transition-colors">
                             <option value="pending">pending</option>
-                            <option value="confirmed">confirmed ✓</option>
-                            <option value="cancelled">cancelled ✗</option>
-                            <option value="done">done ✓✓</option>
+                            <option value="confirmed">confirmed</option>
+                            <option value="cancelled">cancelled</option>
+                            <option value="done">done</option>
                           </select>
                         </td>
                       </tr>

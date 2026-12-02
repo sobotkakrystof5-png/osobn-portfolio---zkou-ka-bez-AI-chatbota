@@ -97,7 +97,7 @@ export default function MoreThanWeb() {
     <section id="vic-nez-web" className="py-24 md:py-32 bg-[#0e0e0e]" aria-labelledby="vic-nez-web-nadpis">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         <motion.p variants={fadeUp} initial="hidden" whileInView="visible" viewport={viewport} className={cn(t.eyebrow, "mb-4")}>
-          — Víc než web
+          Víc než web
         </motion.p>
         <motion.h2 id="vic-nez-web-nadpis" variants={fadeUp} initial="hidden" whileInView="visible" viewport={viewport}
           className="font-cormorant font-light text-[32px] md:text-[56px] leading-[1.1] text-[#f0ece6] mb-6 max-w-2xl">

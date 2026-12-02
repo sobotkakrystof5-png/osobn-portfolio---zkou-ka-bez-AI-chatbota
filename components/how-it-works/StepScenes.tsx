@@ -238,7 +238,7 @@ function DesignScene({ run, instant }: SceneProps) {
           y={4}
           className="absolute left-[47%] top-[13%] border border-[#c9a84c]/40 bg-[#0e0e0e]/95 px-2 py-1 text-[10px] text-[#f0ece6]/90"
         >
-          {p >= 5 ? "Takhle je to lepší ✓" : "Nadpis trochu větší?"}
+          {p >= 5 ? "Takhle je to lepší." : "Nadpis trochu větší?"}
         </Appear>
 
         <motion.div

@@ -66,6 +66,7 @@ const cormorant = Cormorant_Garamond({
   display: "swap",
 });
 
+// slop-exception: 05, Cormorant + Inter jsou pevná identita VIZEON (CLAUDE.md projektu).
 // Variabilní Inter (bez výčtu řezů): jeden soubor pokryje všechny váhy,
 // takže font-semibold/bold je skutečný řez, ne dopočítané ztučnění.
 const inter = Inter({

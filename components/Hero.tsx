@@ -93,26 +93,9 @@ export default function Hero() {
       {/* Mřížka v pozadí */}
       <div className="grid-overlay z-0" aria-hidden="true" />
 
-      {/* FloatGlow orby: vznášení v CSS (.orb-float-a/b v globals.css), dřív
-          framer-motion, který y/scale počítal v JS v každém snímku. */}
-      <div
-        className="glow-orb orb-float-a absolute -left-16 md:-left-40 top-1/3 w-[200px] h-[200px] md:w-[480px] md:h-[480px] rounded-full bg-[#c9a84c] z-0"
-        aria-hidden="true"
-      />
-      <div
-        className="glow-orb orb-float-b absolute -right-16 md:-right-48 bottom-[10%] w-[180px] h-[180px] md:w-[420px] md:h-[420px] rounded-full z-0"
-        style={{ background: "#6b4f1a" }}
-        aria-hidden="true"
-      />
-
-      {/* Velký středový glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[280px] h-[280px] md:w-[700px] md:h-[700px] rounded-full pointer-events-none z-0"
-        style={{ background: "radial-gradient(circle, rgba(201,168,76,0.05) 0%, transparent 65%)" }}
-        aria-hidden="true" />
-
       {/* Tenká zlatá linka dole */}
       <div className="absolute bottom-0 left-0 right-0 h-[1px] z-0"
-        style={{ background: "linear-gradient(90deg, transparent, rgba(201,168,76,0.3), transparent)" }}
+        style={{ background: "rgba(201,168,76,0.2)" }}
         aria-hidden="true" />
 
       <div className="relative z-10 text-center px-6 max-w-4xl mx-auto pt-24 sm:pt-28 md:pt-24 pb-12 sm:pb-14 md:pb-20">
@@ -125,7 +108,7 @@ export default function Hero() {
           {words.map((word, i) => (
             <Fragment key={i}>
               <span style={heroIn(i * 50, 45)}
-                className={`hero-in inline-block ${i >= 7 ? "text-shimmer" : ""}`}>
+                className={`hero-in inline-block ${i >= 7 ? "italic" : ""}`}>
                 {word}
               </span>
               {/* Mezera jako reálný text uzel MIMO inline-block span (ne jen CSS
@@ -149,7 +132,7 @@ export default function Hero() {
 
         <div style={heroIn(350, 0)}
           className="hero-in flex flex-col sm:flex-row items-center justify-center gap-4 mb-7">
-          <CTAButton className="glow-pulse font-inter font-medium text-[13px] tracking-[0.1em] uppercase text-[#080808] bg-[#c9a84c] px-8 py-4 hover:bg-[#d4b968] transition-all duration-300 w-full sm:w-auto text-center">
+          <CTAButton className="font-inter font-medium text-[13px] tracking-[0.1em] uppercase text-[#080808] bg-[#c9a84c] px-8 py-4 hover:bg-[#d4b968] transition-all duration-300 w-full sm:w-auto text-center">
             Prověřit můj web zdarma →
           </CTAButton>
           <Link href="/ukazky-webu"

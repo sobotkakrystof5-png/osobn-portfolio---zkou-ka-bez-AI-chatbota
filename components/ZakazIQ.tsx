@@ -233,7 +233,7 @@ function CtaBand({
     <Reveal
       className={cn(
         zqCard,
-        "flex flex-col items-start justify-between gap-6 bg-[linear-gradient(120deg,#16305e_0%,#0c1a36_70%)] md:flex-row md:items-center",
+        "flex flex-col items-start justify-between gap-6 bg-[#10244a] md:flex-row md:items-center",
         big ? "p-8 md:p-14" : "p-7 md:p-10",
         className
       )}
@@ -344,7 +344,7 @@ export default function ZakazIQ() {
               </ul>
 
               <div className="mt-9 flex flex-wrap items-center gap-x-7 gap-y-4">
-                <CTAButton className="glow-pulse inline-flex items-center justify-center gap-2 bg-[#c9a84c] px-8 py-4 font-inter text-[14px] font-semibold uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968] active:scale-[0.98]">
+                <CTAButton className="inline-flex items-center justify-center gap-2 bg-[#c9a84c] px-8 py-4 font-inter text-[14px] font-semibold uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968] active:scale-[0.98]">
                   Začněme váš projekt
                   <ArrowRight size={16} strokeWidth={2.2} aria-hidden="true" />
                 </CTAButton>
@@ -365,19 +365,14 @@ export default function ZakazIQ() {
 
           {/* ─── Tři přínosy ─── */}
           <Reveal className={sectionGap}>
-            <p className={cn(t.eyebrow, "mb-4")}>— Admin a klientský prostor</p>
+            <p className={cn(t.eyebrow, "mb-4")}>Admin a klientský prostor</p>
             <h2 className={cn(h2, "max-w-3xl")}>Proč s klienty pracujeme právě takhle.</h2>
             <ul className="mt-12 grid grid-cols-1 gap-5 md:grid-cols-3">
               {PILLARS.map((p, i) => (
-                <li key={p.title} className="glass-panel glass-panel-hover flex flex-col p-7">
-                  <div className="flex items-start justify-between">
-                    <span className="grid h-12 w-12 place-items-center bg-[#c9a84c]/[0.1] text-[#c9a84c]">
-                      <p.icon size={22} strokeWidth={1.5} aria-hidden="true" />
-                    </span>
-                    <span aria-hidden="true" className="font-cormorant text-[32px] font-light leading-none lining-nums text-[#c9a84c]/70">
+                <li key={p.title} className="glass-panel flex flex-col p-7">
+                  <span aria-hidden="true" className="font-cormorant text-[32px] font-light leading-none lining-nums text-[#c9a84c]/70">
                       {pad(i + 1)}
                     </span>
-                  </div>
                   <h3 className="mt-6 font-inter text-[20px] font-medium text-[#f0ece6]">{p.title}</h3>
                   <p className="mt-1.5 font-inter text-[15px] text-text-secondary">{p.lead}</p>
                   <ul className="mt-6 space-y-3 border-t border-white/[0.07] pt-5">
@@ -431,7 +426,7 @@ export default function ZakazIQ() {
       <section
         id="pro-firmy"
         aria-labelledby="pro-firmy-h2"
-        className="relative scroll-mt-20 overflow-hidden border-t border-[#1b3868] bg-[linear-gradient(180deg,#0b1730_0%,#09111f_30%,#080808_100%)]"
+        className="relative scroll-mt-20 overflow-hidden border-t border-[#1b3868] bg-[#09111f]"
       >
         <TileBackdrop />
 
@@ -479,7 +474,7 @@ export default function ZakazIQ() {
 
           {/* ─── Fakta, ne sliby ─── */}
           <Reveal className="mt-16 md:mt-24">
-            <p className={cn(eyebrowNavy, "mb-5")}>— Fakta, ne sliby</p>
+            <p className={cn(eyebrowNavy, "mb-5")}>Fakta, ne sliby</p>
             <ul className="grid grid-cols-2 gap-px overflow-hidden rounded-[24px] border border-[#1b3868] bg-[#1b3868] lg:grid-cols-4">
               {ZAKAZIQ_PROOF.map((p) => (
                 <li key={p.label} className="bg-[#0a152b] p-6 md:p-8">
@@ -500,7 +495,7 @@ export default function ZakazIQ() {
 
           {/* ─── Zrcadlo ─── */}
           <Reveal className={sectionGap}>
-            <p className={cn(eyebrowNavy, "mb-4")}>— Znáte to od nás</p>
+            <p className={cn(eyebrowNavy, "mb-4")}>Znáte to od nás</p>
             <h2 className={cn(h2, "max-w-3xl")}>Co zažijete u nás, mohou mít vaši zákazníci u vás.</h2>
             <div className="mt-10">
               <div className="hidden grid-cols-[1fr_56px_1fr] gap-6 px-6 pb-3 md:grid">
@@ -517,7 +512,7 @@ export default function ZakazIQ() {
                     </div>
                     <span
                       aria-hidden="true"
-                      className="grid h-11 w-11 place-items-center rounded-[12px] bg-gradient-to-br from-[#2b57a8] to-[#1b3868] text-white md:mx-auto"
+                      className="grid h-11 w-11 place-items-center rounded-[12px] bg-[#2b57a8] text-white md:mx-auto"
                     >
                       <row.icon size={19} strokeWidth={1.75} />
                     </span>
@@ -535,7 +530,7 @@ export default function ZakazIQ() {
           {/* ─── Funkce ─── */}
           <Reveal className={sectionGap}>
             <div id="funkce" className="scroll-mt-28">
-              <p className={cn(eyebrowNavy, "mb-4")}>— Funkce</p>
+              <p className={cn(eyebrowNavy, "mb-4")}>Funkce</p>
               <h2 className={cn(h2, "max-w-3xl")}>Devět věcí, jedna aplikace.</h2>
               <p className={cn(t.body, "mt-4 max-w-2xl")}>
                 Jedna poptávka vede k termínu, k zákazníkovi a po zaplacení k příjmu. Nic se nepřepisuje ručně.
@@ -558,7 +553,7 @@ export default function ZakazIQ() {
               Příběh, čtyři přehledy a řetěz web → systém → služba: ZakazIqOwnStory. */}
           <Reveal className={sectionGap}>
             <div id="dukaz" className="scroll-mt-28">
-              <p className={cn(eyebrowNavy, "mb-4")}>— Náš příběh</p>
+              <p className={cn(eyebrowNavy, "mb-4")}>Náš příběh</p>
               <h2 className={cn(h2, "max-w-3xl")}>Vzniklo z našeho vlastního chaosu.</h2>
               <p className={cn(t.body, "mt-4 max-w-2xl")}>
                 Nejdřív jsme ZakazIQ postavili pro sebe. Dnes ho dáváme svým klientům jako klientský prostor
@@ -569,7 +564,7 @@ export default function ZakazIQ() {
           </Reveal>
 
           <Reveal className={cn(zqCard, "mt-16 grid grid-cols-1 overflow-hidden md:mt-20 lg:grid-cols-12")}>
-            <div className="flex flex-col justify-center bg-[radial-gradient(120%_120%_at_0%_0%,#23478b_0%,#0c1a36_62%)] p-8 md:p-12 lg:col-span-5">
+            <div className="flex flex-col justify-center bg-[#10244a] p-8 md:p-12 lg:col-span-5">
               <p className="flex items-start gap-1 font-cormorant font-light leading-none text-white">
                 <span className="text-[104px] lining-nums md:text-[150px]">{ZAKAZIQ_OWN_RESULT.value}</span>
                 <span className="mt-4 text-[44px] md:mt-6 md:text-[60px]">%</span>
@@ -626,7 +621,7 @@ export default function ZakazIQ() {
 
           {/* ─── Napojení webu ─── */}
           <Reveal className={sectionGap}>
-            <p className={cn(eyebrowNavy, "mb-4")}>— Napojení</p>
+            <p className={cn(eyebrowNavy, "mb-4")}>Napojení</p>
             <h2 className={cn(h2, "max-w-3xl")}>Web vám postavíme a rovnou napojíme.</h2>
             <p className={cn(t.body, "mt-4 max-w-2xl")}>Tři cesty, vyberete tu, která sedí vašemu webu.</p>
             <ul className="mt-10 grid grid-cols-1 gap-4 md:grid-cols-3">
@@ -661,12 +656,12 @@ export default function ZakazIQ() {
           <Reveal
             className={cn(
               sectionGap,
-              "relative overflow-hidden rounded-[32px] border border-[#2b57a8] bg-[radial-gradient(120%_120%_at_100%_0%,#23478b_0%,#0c1a36_55%,#0a1224_100%)] p-8 md:p-12"
+              "relative overflow-hidden rounded-[32px] border border-[#2b57a8] bg-[#10244a] p-8 md:p-12"
             )}
           >
             <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center">
               <div className="lg:col-span-7">
-                <p className={cn(eyebrowNavy, "mb-4 text-[#b8ceef]")}>— Spouštíme s prvními firmami</p>
+                <p className={cn(eyebrowNavy, "mb-4 text-[#b8ceef]")}>Spouštíme s prvními firmami</p>
                 <p className="font-cormorant text-[34px] font-light leading-[1.08] text-white md:text-[46px]">
                   Buďte mezi prvními, kdo má poptávky v kalendáři.
                 </p>
@@ -694,7 +689,7 @@ export default function ZakazIQ() {
           <Reveal className={cn(sectionGap, zqCard, "overflow-hidden")}>
             <div id="cena" className="grid scroll-mt-28 grid-cols-1 lg:grid-cols-2">
               <div className="p-8 md:p-12">
-                <p className={cn(eyebrowNavy, "mb-4")}>— Cena</p>
+                <p className={cn(eyebrowNavy, "mb-4")}>Cena</p>
                 <h2 className={h2}>Všechny funkce za jednu cenu.</h2>
                 <p className="mt-8 flex items-baseline gap-3">
                   <span className="font-cormorant text-[88px] font-light leading-none lining-nums text-white md:text-[112px]">
