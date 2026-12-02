@@ -7,6 +7,8 @@
 // grafika…) jsou v patičce a na /sluzby. Jak to probíhá, Obory, Blog a FAQ
 // jsou jen v patičce (FOOTER_LINKS).
 
+import { SOLUTION_PAGES, solutionHref } from "@/lib/data/solution-pages";
+
 export type NavLink = { label: string; href: string };
 
 export const NAV_STRUCTURE: NavLink[] = [
@@ -19,11 +21,13 @@ export const NAV_STRUCTURE: NavLink[] = [
   { label: "Kontakt", href: "/kontakt" },
 ];
 
+/** Patička, sloupec Řešení na míru: všech 6 podstránek (lišta je bez rozbalovacího menu). */
+export const FOOTER_SOLUTIONS: NavLink[] = SOLUTION_PAGES.map((p) => ({ label: p.name, href: solutionHref(p.slug) }));
+
 /** Patička: položky lišty a k nim stránky, které se do lišty nevešly. */
 export const FOOTER_LINKS: NavLink[] = [
   { label: "Služby a ceník", href: "/sluzby" },
   ...NAV_STRUCTURE,
-  { label: "Rezervační systémy", href: "/reseni-na-miru/rezervacni-system-na-miru" },
   { label: "Cena webu", href: "/cena-tvorby-webu" },
   { label: "Správa webu", href: "/sluzby/sprava-webu" },
   { label: "Jak to probíhá", href: "/spoluprace" },
