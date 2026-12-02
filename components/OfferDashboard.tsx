@@ -13,7 +13,7 @@ import { cn } from "@/lib/utils";
 // Dashboard nabídky na homepage: to, co skutečně děláme, jako dlaždice
 // oddělené vlasovými linkami (mezera 1 px nad šedým pozadím mřížky). Ceny
 // tu záměrně nejsou, ty jsou v přehledu Služby a ceník (/sluzby). Pořadí
-// drží lištu (Weby, E-shopy, Automatizace), za automatizací marketing
+// drží lištu (Weby, E-shopy, Řešení na míru), za ním marketing
 // (SEO, sociální sítě, Google a Meta reklamy). Grafika, technické služby
 // a ZakazIQ (to není služba, ale náš systém, viz „Víc než web“) sem nepatří.
 type Tile = {
@@ -31,12 +31,11 @@ type Tile = {
 const OFFER: { id: string; override?: Partial<Pick<Tile, "title" | "short" | "points">> }[] = [
   { id: "weby" },
   { id: "e-shopy" },
-  { id: "automatizace", override: { points: "AI agenti · Procesy · Chatboti" } },
+  { id: "automatizace" },
   { id: "seo", override: { points: "Lokální SEO · Obsah · Technické SEO" } },
   { id: "socialni-site" },
   { id: "google-reklamy" },
   { id: "meta-reklamy" },
-  { id: "aplikace", override: { title: "Webové aplikace" } },
   {
     id: "systemy",
     override: {

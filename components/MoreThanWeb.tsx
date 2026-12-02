@@ -32,12 +32,12 @@ const FRAMES: Frame[] = [
   {
     id: "automatizace",
     icon: Workflow,
-    title: "Automatizace v našich procesech",
+    title: "Řešení na míru pro vaši firmu",
     lead: "Ověřené ve vlastním podnikání.",
-    body: "Automatizace používáme ve vlastních procesech každý den, takže víme, co v praxi funguje. Stejné postupy nastavíme i vám. Postaví je naše sesterská značka ALTENO.",
-    points: ["Ověřené u nás", "Nastavíme je i vám", "Ve spolupráci s ALTENO"],
-    href: "/automatizace",
-    cta: "Automatizace",
+    body: "Vlastní provoz máme zautomatizovaný a řídíme ho v systému, který jsme si postavili. Stejně projdeme i vaši firmu a postavíme řešení, které jí ušetří nejvíc času.",
+    points: ["Analýza firmy zdarma", "CRM, aplikace, automatizace", "Ověřené u nás"],
+    href: "/reseni-na-miru",
+    cta: "Řešení na míru",
   },
   {
     id: "zakaziq",
@@ -104,7 +104,7 @@ export default function MoreThanWeb() {
           Web je teprve začátek.
         </motion.h2>
         <motion.p variants={fadeUp} initial="hidden" whileInView="visible" viewport={viewport} className={cn(t.lead, "max-w-2xl mb-12 md:mb-14")}>
-          Nejsme jen tvůrci webů. Automatizace a vlastní systém ZakazIQ používáme sami a nastavíme je i vám.
+          Nejsme jen tvůrci webů. Automatizace a vlastní systém ZakazIQ používáme sami a řešení na míru postavíme i vám.
         </motion.p>
 
         <motion.div variants={fadeUp} initial="hidden" whileInView="visible" viewport={viewport} className="grid gap-5 lg:grid-cols-12 lg:gap-8">

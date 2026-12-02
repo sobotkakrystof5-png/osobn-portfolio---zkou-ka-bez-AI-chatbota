@@ -1,11 +1,11 @@
-import { AUTOMATION_FAQ } from "@/lib/data/automation";
+import { CUSTOM_SOLUTIONS_FAQ } from "@/lib/data/custom-solutions";
 import type { FaqItem } from "@/lib/data/faq";
 
 export type HomeFaqGroup = { id: "weby" | "eshopy" | "automatizace"; label: string; href: string; items: FaqItem[] };
 
 // Časté dotazy na homepage po oborech nabídky. Ceny a termíny jsou opsané
 // z lib/data/pricing.ts, WebPackages, WebGuarantees a EshopPricing; když se
-// změní tam, změň je i tady. Automatizace bere dotazy 1:1 z /automatizace,
+// změní tam, změň je i tady. Řešení na míru bere dotazy 1:1 z /reseni-na-miru,
 // ať se odpovědi nerozcházejí.
 export const HOME_FAQ: HomeFaqGroup[] = [
   {
@@ -80,8 +80,8 @@ export const HOME_FAQ: HomeFaqGroup[] = [
   },
   {
     id: "automatizace",
-    label: "Automatizace",
-    href: "/automatizace",
-    items: AUTOMATION_FAQ,
+    label: "Řešení na míru",
+    href: "/reseni-na-miru",
+    items: CUSTOM_SOLUTIONS_FAQ,
   },
 ];

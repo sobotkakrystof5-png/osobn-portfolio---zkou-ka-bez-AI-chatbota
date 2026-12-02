@@ -8,7 +8,7 @@ export const INTERESTS = [
   { id: "proverka", label: "Prověrka webu", cta: "Chci prověřit web zdarma", hint: "Co vás na webu trápí nebo co chcete zlepšit?" },
   { id: "web", label: "Nový web", cta: "Chci plán a cenu webu", hint: "Čím se živíte a máte už nějaký web?" },
   { id: "eshop", label: "E-shop", cta: "Chci cenu e-shopu", hint: "Co prodáváte a kolik máte zhruba produktů?" },
-  { id: "automatizace", label: "Automatizace", cta: "Chci návrh automatizace", hint: "Co vás teď stojí nejvíc času?" },
+  { id: "automatizace", label: "Řešení na míru", cta: "Chci analýzu zdarma", hint: "Co vás ve firmě zdržuje nejvíc?" },
   { id: "marketing", label: "Marketing", cta: "Chci návrh marketingu", hint: "Adresa webu a co chcete zlepšit" },
   { id: "jine", label: "Něco jiného", cta: "Odeslat poptávku", hint: "S čím potřebujete pomoct?" },
 ] as const;
@@ -60,7 +60,7 @@ const PATH_INTERESTS: [RegExp, InterestId][] = [
   [/^\/sluzby\/seo-optimalizace\/audit/, "proverka"],
   [/^\/sluzby\/seo-optimalizace/, "marketing"],
   [/^\/sluzby\/tvorba-e-shopu/, "eshop"],
-  [/^\/(automatizace|sluzby\/ai-chatbot|sluzby\/systemy-na-miru)/, "automatizace"],
+  [/^\/(reseni-na-miru|automatizace|sluzby\/ai-chatbot|sluzby\/systemy-na-miru)/, "automatizace"],
   [/^\/(sluzby\/tvorba-webovych-stranek|sluzby\/tvorba-webu-pro-firmy|cena-tvorby-webu|tvorba-webu-pro-zivnostniky|web-pro-|ukazky-webu)/, "web"],
 ];
 

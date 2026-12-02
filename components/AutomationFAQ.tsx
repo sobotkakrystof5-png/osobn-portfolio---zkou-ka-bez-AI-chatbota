@@ -4,7 +4,6 @@ import { useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { ChevronDown } from "lucide-react";
 import { fadeUp, revealInstant, viewport } from "@/lib/animations";
-import { AUTOMATION_FAQ } from "@/lib/data/automation";
 import { t } from "@/lib/ui";
 import { cn } from "@/lib/utils";
 
@@ -14,15 +13,15 @@ import { cn } from "@/lib/utils";
 
 type FaqItem = { question: string; answer: string };
 
-/** Bez `items` vypíše FAQ hubu /automatizace. Podstránky předávají vlastní
- *  otázky a `idPrefix`, ať se id na stránce nepotkají. */
+/** Rozbalovací FAQ stránek služeb (Řešení na míru, podstránky automatizace,
+ *  ZakazIQ). `idPrefix` drží id na stránce unikátní. */
 export default function AutomationFAQ({
-  items = AUTOMATION_FAQ,
-  idPrefix = "automatizace-faq",
+  items,
+  idPrefix = "faq",
 }: {
-  items?: FaqItem[];
+  items: FaqItem[];
   idPrefix?: string;
-} = {}) {
+}) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
   const reduced = useReducedMotion() ?? false;
 

@@ -4,7 +4,6 @@ import { Fragment, useEffect, useRef } from "react";
 import Link from "next/link";
 import { heroIn } from "@/lib/animations";
 import { CTAButton } from "@/components/CTAButton";
-import { BrandLockup } from "@/components/brand/BrandLockup";
 
 export default function Hero() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -141,16 +140,12 @@ export default function Hero() {
           </Link>
         </div>
 
-        {/* Spolupráce ALTENO × VIZEON hned pod hlavními CTA, ještě nad ohybem.
-            Logo ALTENO tu záměrně NENÍ odkaz ven: návštěvník hero sekce ještě
-            nemá důvod odcházet, „Automatizace →" vede dovnitř webu. */}
-        <div style={heroIn(450, 0)}
-          className="hero-in flex flex-col items-center gap-2.5">
-          <BrandLockup size="sm" />
+        {/* Třetí pilíř nabídky hned pod hlavními CTA, ještě nad ohybem. */}
+        <div style={heroIn(450, 0)} className="hero-in flex flex-col items-center">
           <p className="font-body font-normal text-[12px] text-text-secondary">
-            Weby a automatizace pod jednou střechou ·{" "}
-            <Link href="/automatizace" className="text-[#c9a84c] hover:underline">
-              Automatizace →
+            Weby, e-shopy i systémy pro vaši firmu ·{" "}
+            <Link href="/reseni-na-miru" className="text-[#c9a84c] hover:underline">
+              Řešení na míru →
             </Link>
           </p>
         </div>

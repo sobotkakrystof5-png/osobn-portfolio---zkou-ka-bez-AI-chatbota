@@ -2,7 +2,6 @@ import Link from "next/link";
 import {
   Globe,
   ShoppingBag,
-  AppWindow,
   CalendarClock,
   Palette,
   Wrench,
@@ -14,8 +13,6 @@ import {
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import type { ReactNode } from "react";
-import { automationIndex } from "@/lib/data/automation-index";
-import { Alteno } from "@/components/brand/BrandName";
 
 // Služby pro přehled „Služby a ceník“ (/sluzby) a dashboard nabídky na
 // homepage. Ceny se sem neopisují: `pricing` odkazuje na kategorie
@@ -92,30 +89,29 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
   // Automatizace (značka ALTENO) hned za weby a e-shopy: web přivede
   // zákazníky, automatizace obslouží, co přijde. Patří sem i AI chatbot na
   // web, ceník ho vede jako samostatnou skupinu. Čipy = 4 podstránky
-  // /automatizace/[slug] ze stejného indexu jako menu, ať se nerozejdou.
+  // Řešení na míru (12/2026): sloučilo Automatizaci a AI s Webovými
+  // aplikacemi. Id `automatizace` zůstává kvůli kotvě /sluzby#automatizace
+  // a zájmu ve formuláři (lib/lead.ts).
   {
     id: "automatizace",
     icon: Workflow,
-    label: "Automatizace a AI",
-    title: "Automatizace a AI",
-    subtitle: "AI agenti · Procesy · Chatboti · Voice agenti",
-    short: "AI agenti, chatboti a procesy, které běží samy.",
+    label: "Řešení na míru",
+    title: "Řešení na míru",
+    subtitle: "CRM · Aplikace · Dashboardy · Automatizace",
+    short: "Analýza firmy a systém, který vám ušetří nejvíc času.",
     description: (
       <>
-        Odpovědi zákazníkům, doklady a připomínky nemusíte řešit ručně. Tuhle část přebírá
-        automatizace, kterou stavíme pod sesterskou značkou <Alteno />.
+        Přijdeme do firmy, najdeme, kde ztrácí čas, a postavíme řešení přesně pro ni: CRM, interní
+        aplikaci, dashboard nebo automatizaci. Jak to vypadá v praxi, ukazuje náš vlastní systém{" "}
+        <Link href="/zakaziq" className={inlineLink}>
+          ZakazIQ
+        </Link>
+        .
       </>
     ),
-    badge: "ALTENO",
-    pricing: ["AI Chatbot", "Automatizace a AI (ALTENO)"],
-    links: [
-      ...automationIndex.map((page) => ({
-        label: page.title,
-        href: `/automatizace/${page.slug}`,
-      })),
-      { label: "AI chatbot na web", href: "/sluzby/ai-chatbot" },
-    ],
-    href: "/automatizace",
+    pricing: ["Řešení na míru"],
+    links: [{ label: "Rezervační systémy", href: "/sluzby/systemy-na-miru" }],
+    href: "/reseni-na-miru",
   },
   {
     id: "seo",
@@ -163,27 +159,6 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
     description:
       "Reklamy na Facebooku a Instagramu cílíme na lidi, kteří mají o vaši službu skutečně zájem. Připravíme kreativu, nastavíme publika i remarketing a průběžně sledujeme, kolik vás stojí jedna poptávka.",
     includes: ["Nastavení Business Manageru a pixelu", "Kreativa a texty reklam", "Cílení a remarketing", "Průběžná optimalizace"],
-  },
-  {
-    id: "aplikace",
-    icon: AppWindow,
-    label: "Aplikace a SaaS",
-    title: "Webové aplikace a SaaS",
-    subtitle: "Klientské portály · Interní systémy · SaaS pro firmy",
-    short: "Klientské portály, interní systémy a vlastní SaaS.",
-    description: (
-      <>
-        Aplikace na míru, které firmám nahradí tabulky a e‑maily: klientský portál, interní
-        systém, dashboard nebo vlastní SaaS produkt. Jak to vypadá v praxi, ukazuje náš vlastní
-        systém{" "}
-        <Link href="/zakaziq" className={inlineLink}>
-          ZakazIQ
-        </Link>
-        .
-      </>
-    ),
-    badge: "Novinka",
-    includes: ["Klientský portál", "Interní systém", "Dashboard a reporty", "SaaS produkt na míru"],
   },
   {
     id: "systemy",

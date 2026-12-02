@@ -51,6 +51,13 @@ const nextConfig = {
         destination: "/sluzby/systemy-na-miru",
         permanent: true,
       },
+      // 12/2026: hub Automatizace nahradila stránka Řešení na míru.
+      // Podstránky /automatizace/<slug> zůstávají (jen mimo menu).
+      {
+        source: "/automatizace",
+        destination: "/reseni-na-miru",
+        permanent: true,
+      },
     ];
   },
 

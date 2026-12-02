@@ -20,7 +20,7 @@ const BASE = "https://vizeon.cz";
 const PORTFOLIO_TEMPLATE_UPDATED = "2026-11-22";
 /** Oborové stránky (/web-pro-*) sdílejí šablonu components/industry a data v lib/data/industry-pages. */
 const INDUSTRY_PAGES_UPDATED = "2026-11-22";
-/** Podstránky automatizace (/automatizace/<slug>) z lib/data/automation-pages.ts. */
+/** Podstránky automatizace (/automatizace/<slug>) z lib/data/automation-pages.ts. Mimo menu, ale dál pro vyhledávače. */
 const AUTOMATION_PAGES_UPDATED = "2026-11-22";
 
 const STATIC_PAGES: { path: string; updated: string }[] = [
@@ -42,7 +42,7 @@ const STATIC_PAGES: { path: string; updated: string }[] = [
   { path: "/sluzby/graficke-designy", updated: "2026-11-23" },
   { path: "/sluzby/technicke-sluzby", updated: "2026-11-22" },
   { path: "/sluzby/sprava-webu", updated: "2026-11-22" },
-  { path: "/automatizace", updated: "2026-11-22" },
+  { path: "/reseni-na-miru", updated: "2026-12-02" },
   { path: "/kontakt", updated: "2026-11-23" },
   { path: "/zakaziq", updated: "2026-11-22" },
   { path: "/zakaziq/rezervacni-system", updated: "2026-11-22" },
