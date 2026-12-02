@@ -130,7 +130,7 @@ export default function Hero() {
             stránky (audit on-page). Text a vzhled zůstávají stejné. */}
         <p style={heroIn(200, 0)}
           className="hero-in font-body font-normal text-[15px] md:text-[17px] leading-[1.7] text-text-secondary max-w-lg mx-auto mb-8 md:mb-10 text-left">
-          Pro živnostníky a malé i střední firmy stavím weby a e-shopy. A když firma ztrácí čas, přijdu, najdu proč a postavím jí CRM, aplikaci nebo automatizaci na míru. Komunikujete přímo se mnou, od první konzultace až po spuštění.
+          Navrhujeme a stavíme weby a e-shopy pro malé a střední firmy. Projdeme s vámi, kde firma ztrácí čas, a postavíme jí CRM, interní aplikaci nebo automatizaci přesně na míru. Celý projekt vedeme sami, od první konzultace až po spuštění, bez prostředníků.
         </p>
 
         <div style={heroIn(350, 0)}
