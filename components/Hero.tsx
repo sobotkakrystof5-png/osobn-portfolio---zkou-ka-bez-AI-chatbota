@@ -83,7 +83,11 @@ export default function Hero() {
     };
   }, []);
 
-  const words = ["Weby,", "e-shopy", "a", "řešení", "na", "míru,", "které", "vaší", "firmě", "šetří\u00a0čas."]; // nedělitelná mezera: „čas.“ nesmí zůstat na řádku sám
+  // Hlavní části (Weby a e-shopy / a řešení na míru) světle, vedlejší věty
+  // „které…“ tlumeně kurzívou. Nedělitelné mezery: spojka „a“ nesmí viset na konci
+  // řádku a „čas.“ nesmí zůstat na řádku sám.
+  const words = ["Weby", "a\u00a0e-shopy,", "které", "přivádějí", "více", "zákazníků,", "a\u00a0řešení", "na", "míru,", "které", "vaší", "firmě", "šetří\u00a0čas."];
+  const muted = (i: number) => (i >= 2 && i <= 5) || i >= 9;
 
   return (
     <section id="hero" className="relative min-h-screen flex items-center justify-center overflow-hidden bg-[#080808]" aria-label="Úvodní sekce">
@@ -102,12 +106,12 @@ export default function Hero() {
             jsou LCP prvky a s JS animací se na mobilu ukázaly až po hydrataci
             (LCP 5–7 s). Proto i kratší zpoždění než dřív (podtitulek míval 0,8 s). */}
         <h1
-          className="font-display font-light leading-[1.12] text-[38px] sm:text-[48px] md:text-[62px] lg:text-[76px] text-[#f0ece6] mb-5 md:mb-6"
-          aria-label="Weby, e-shopy a řešení na míru, které vaší firmě šetří čas.">
+          className="font-display font-light leading-[1.12] text-[34px] sm:text-[44px] md:text-[54px] lg:text-[64px] text-[#f0ece6] mb-5 md:mb-6"
+          aria-label="Weby a e-shopy, které přivádějí více zákazníků, a řešení na míru, které vaší firmě šetří čas.">
           {words.map((word, i) => (
             <Fragment key={i}>
               <span style={heroIn(i * 50, 45)}
-                className={`hero-in inline-block ${i >= 6 ? "italic" : ""}`}>
+                className={`hero-in inline-block ${muted(i) ? "italic" : ""}`}>
                 {word}
               </span>
               {/* Mezera jako reálný text uzel MIMO inline-block span (ne jen CSS
