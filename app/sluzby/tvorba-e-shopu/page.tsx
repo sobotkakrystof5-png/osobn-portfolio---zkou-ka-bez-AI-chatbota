@@ -5,6 +5,7 @@ import { PageShell } from "@/components/layout/PageShell";
 import { ClosingCTA } from "@/components/layout/ClosingCTA";
 import AnalyticsTracker from "@/components/AnalyticsTracker";
 import { CTAButton } from "@/components/CTAButton";
+import { pill, PillInner } from "@/components/PillButton";
 import { PriceLabel } from "@/components/PriceLabel";
 import { EshopHeroVisual } from "@/components/services/eshop/EshopHeroVisual";
 import { EshopPricing, PlatformChoice } from "@/components/services/eshop/EshopPricing";
@@ -100,14 +101,11 @@ export default function TvorbaEshopuPage() {
             </div>
 
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-              <CTAButton className="flex justify-center bg-[#c9a84c] px-8 py-4 font-body font-medium text-[13px] uppercase tracking-[0.1em] text-[#080808] transition-colors duration-300 hover:bg-[#d4b968]">
-                Chci cenu e-shopu →
+              <CTAButton location="eshop-hero" className={pill.primary}>
+                <PillInner>Chci cenu e-shopu</PillInner>
               </CTAButton>
-              <a
-                href="#jak-to-funguje"
-                className="flex justify-center border border-white/10 px-8 py-4 font-body font-medium text-[13px] uppercase tracking-[0.1em] text-[#f0ece6] transition-all duration-300 hover:border-white/20 hover:bg-white/5"
-              >
-                Jak to funguje ↓
+              <a href="#jak-to-funguje" className={pill.secondary}>
+                <PillInner variant="secondary" down>Jak to funguje</PillInner>
               </a>
             </div>
           </div>

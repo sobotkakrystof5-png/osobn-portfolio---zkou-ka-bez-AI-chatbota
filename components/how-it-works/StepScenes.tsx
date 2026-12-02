@@ -12,10 +12,10 @@
 //
 // Scény jsou čistě dekorativní (aria-hidden), obsah kroku nese text vedle nich.
 
-import { useEffect, useRef, useState } from "react";
-import type { ComponentType, PointerEvent, ReactNode } from "react";
-import { motion, useSpring } from "framer-motion";
-import { Check, Lock, Rocket, RotateCcw } from "lucide-react";
+import { useEffect, useState } from "react";
+import type { ComponentType, ReactNode } from "react";
+import { motion } from "framer-motion";
+import { Check, Lock, RotateCcw } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -77,7 +77,7 @@ function Appear({
   );
 }
 
-/* ─── 01 Konzultace: krátká konverzace, která končí domluveným hovorem ─── */
+/* ─── 01 Konzultace: běžná výměna zpráv, která končí domluveným termínem ─── */
 
 const CONSULT_TIMES = [250, 1000, 2200, 2900] as const;
 
@@ -91,7 +91,7 @@ function ConsultScene({ run, instant }: SceneProps) {
         instant={instant}
         className="ml-auto max-w-[84%] rounded-[3px] border border-white/[0.07] bg-white/[0.06] px-3 py-2 text-[12px] leading-[1.5] text-[#f0ece6]/90"
       >
-        Dobrý den, potřebuji nový web pro svou firmu. Jak začneme?
+        Dobrý den, chtěli bychom nový web. Máte tento týden čas na hovor?
       </Appear>
 
       {/* „Píše…“ a odpověď sdílí jednu buňku, takže výška scény se nemění. */}
@@ -115,7 +115,7 @@ function ConsultScene({ run, instant }: SceneProps) {
           instant={instant}
           className="col-start-1 row-start-1 max-w-[88%] rounded-[3px] border border-[#c9a84c]/25 bg-[#c9a84c]/[0.12] px-3 py-2 text-[12px] leading-[1.5] text-[#f0ece6]"
         >
-          Nejdřív si zavoláme. Zjistíme, co váš podnik potřebuje, a navrhneme řešení.
+          Dobrý den, určitě. Hodí se vám čtvrtek v 10:00?
         </Appear>
       </div>
 
@@ -127,7 +127,7 @@ function ConsultScene({ run, instant }: SceneProps) {
         <span className="flex h-4 w-4 items-center justify-center rounded-full bg-[#c9a84c] text-[#080808]">
           <Check size={10} strokeWidth={3} />
         </span>
-        <span className="text-[10px] uppercase tracking-[0.16em] text-[#f0ece6]/85">Hovor domluven · zdarma</span>
+        <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-[#f0ece6]/85">Čtvrtek 10:00 · zdarma</span>
       </Appear>
     </div>
   );
@@ -141,7 +141,7 @@ const TONES = {
   cream: "bg-[#f0ece6]/80",
   muted: "bg-white/[0.13]",
   gold: "bg-[#c9a84c]",
-  image: "border border-[#c9a84c]/25 bg-gradient-to-br from-[#c9a84c]/40 to-[#c9a84c]/[0.04]",
+  image: "border border-[#c9a84c]/25 bg-[#c9a84c]/[0.14]",
 } as const;
 
 const WIRE_BLOCKS: { id: string; className: string; tone: keyof typeof TONES }[] = [
@@ -238,17 +238,16 @@ function DesignScene({ run, instant }: SceneProps) {
           y={4}
           className="absolute left-[47%] top-[13%] border border-[#c9a84c]/40 bg-[#0e0e0e]/95 px-2 py-1 text-[10px] text-[#f0ece6]/90"
         >
-          {p >= 5 ? "Takhle je to lepší." : "Nadpis trochu větší?"}
+          {p >= 5 ? "Upraveno" : "Šlo by větší nadpis?"}
         </Appear>
 
         <motion.div
-          className="absolute right-[7%] top-[36%] flex items-center gap-1.5 border-2 border-[#c9a84c] bg-[#0e0e0e]/90 px-2.5 py-1.5 text-[10px] font-medium uppercase tracking-[0.16em] text-[#c9a84c]"
-          style={{ rotate: -6 }}
-          initial={{ opacity: 0, scale: 1.6 }}
-          animate={p >= 6 ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 1.6 }}
-          transition={instant ? { duration: 0 } : { type: "spring", stiffness: 420, damping: 18 }}
+          className="absolute right-[5%] top-[5%] flex items-center gap-1.5 border border-[#c9a84c]/50 bg-[#0e0e0e] px-2 py-1 font-mono text-[9.5px] uppercase tracking-[0.14em] text-[#c9a84c]"
+          initial={{ opacity: 0, y: -4 }}
+          animate={p >= 6 ? { opacity: 1, y: 0 } : { opacity: 0, y: -4 }}
+          transition={tr(instant, 0.4)}
         >
-          <Check size={11} strokeWidth={3} /> Schváleno
+          <Check size={10} strokeWidth={3} /> Návrh schválen
         </motion.div>
       </div>
     </div>
@@ -307,7 +306,7 @@ function BuildScene({ run, instant }: SceneProps) {
               živě
             </span>
           </div>
-          <Appear show={p >= 1} instant={instant} y={6} className="h-10 border border-[#c9a84c]/20 bg-gradient-to-br from-[#c9a84c]/30 to-transparent p-1.5">
+          <Appear show={p >= 1} instant={instant} y={6} className="h-10 border border-white/[0.06] bg-white/[0.04] p-1.5">
             <span className="block h-1.5 w-3/5 bg-[#f0ece6]/70" />
             <span className="mt-1 block h-1.5 w-2/5 bg-[#f0ece6]/40" />
           </Appear>
@@ -323,12 +322,12 @@ function BuildScene({ run, instant }: SceneProps) {
 
       <div>
         <div className="mb-1.5 flex items-center justify-between text-[9.5px] uppercase tracking-[0.14em] text-text-secondary">
-          <span>Stav projektu · ZakazIQ</span>
+          <span>Stav projektu v ZakazIQ</span>
           <span className="font-mono tabular-nums text-[#c9a84c]">{pct} %</span>
         </div>
         <div className="h-[3px] w-full overflow-hidden bg-white/[0.07]">
           <motion.div
-            className="h-full origin-left bg-gradient-to-r from-[#c9a84c]/50 to-[#c9a84c]"
+            className="h-full origin-left bg-[#c9a84c]"
             initial={{ scaleX: 0 }}
             animate={{ scaleX: BUILD_PROGRESS[Math.min(p, 4)] }}
             transition={tr(instant, 0.6)}
@@ -339,15 +338,10 @@ function BuildScene({ run, instant }: SceneProps) {
   );
 }
 
-/* ─── 04 Spuštění: web naběhne, jde online a klient dostane klíče ─── */
+/* ─── 04 Spuštění: web naběhne na vaší doméně a klient dostane přístupy ─── */
 
 const LAUNCH_TIMES = [250, 1350, 1450, 2100] as const;
 const HANDOVER = ["Přístupy", "Návod", "Podpora"];
-const SPARKS = Array.from({ length: 12 }, (_, i) => {
-  const angle = (i / 12) * Math.PI * 2;
-  const distance = 34 + (i % 3) * 12;
-  return { x: Math.cos(angle) * distance, y: Math.sin(angle) * distance };
-});
 
 function LaunchScene({ run, instant }: SceneProps) {
   const p = usePhases(run, instant, LAUNCH_TIMES);
@@ -365,14 +359,14 @@ function LaunchScene({ run, instant }: SceneProps) {
             <Lock size={9} className="shrink-0 text-[#c9a84c]" />
             <span className="truncate">vase-firma.cz</span>
           </span>
-          <span className="grid text-[9px] uppercase tracking-[0.14em]">
+          <span className="grid font-mono text-[9px] uppercase tracking-[0.14em]">
             <motion.span
               className="col-start-1 row-start-1 text-text-secondary"
               initial={{ opacity: 0 }}
               animate={{ opacity: p === 1 ? 1 : 0 }}
               transition={tr(instant, 0.3)}
             >
-              Spouštím…
+              Spouštíme
             </motion.span>
             <motion.span
               className="col-start-1 row-start-1 flex items-center gap-1 text-[#7fd1a1]"
@@ -391,35 +385,14 @@ function LaunchScene({ run, instant }: SceneProps) {
           />
         </div>
 
-        <div className="flex h-[calc(100%-28px)] items-center justify-between gap-3 px-4">
-          <div className="flex flex-1 flex-col gap-2">
-            <Appear show={p >= 2} instant={instant} className="h-1 w-8 bg-[#c9a84c]" />
-            <Appear show={p >= 2} instant={instant} delay={0.06} className="h-2.5 w-[85%] bg-[#f0ece6]/80" />
-            <Appear show={p >= 2} instant={instant} delay={0.12} className="h-2.5 w-[60%] bg-[#f0ece6]/50" />
-            <Appear show={p >= 2} instant={instant} delay={0.18} className="mt-1 h-4 w-16 bg-[#c9a84c]" />
-          </div>
-
-          <div className="relative flex h-14 w-14 shrink-0 items-center justify-center">
-            {p >= 3 && !instant
-              ? SPARKS.map((spark, i) => (
-                  <motion.span
-                    key={i}
-                    className="absolute h-1 w-1 rounded-full bg-[#e6c977]"
-                    initial={{ x: 0, y: 0, opacity: 1, scale: 1 }}
-                    animate={{ x: spark.x, y: spark.y, opacity: 0, scale: 0.3 }}
-                    transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
-                  />
-                ))
-              : null}
-            <motion.span
-              className="flex h-12 w-12 items-center justify-center rounded-full border border-[#c9a84c]/60 bg-[#c9a84c]/15 text-[#c9a84c] shadow-[0_0_30px_-4px_rgba(201,168,76,0.6)]"
-              initial={{ opacity: 0, scale: 0.4 }}
-              animate={p >= 2 ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.4 }}
-              transition={instant ? { duration: 0 } : { type: "spring", stiffness: 380, damping: 16 }}
-            >
-              <Rocket size={20} strokeWidth={1.5} />
-            </motion.span>
-          </div>
+        <div className="flex h-[calc(100%-28px)] flex-col justify-center gap-2 px-4">
+          <Appear show={p >= 2} instant={instant} className="h-1 w-8 bg-[#c9a84c]" />
+          <Appear show={p >= 2} instant={instant} delay={0.06} className="h-2.5 w-[70%] bg-[#f0ece6]/80" />
+          <Appear show={p >= 2} instant={instant} delay={0.12} className="h-2.5 w-[48%] bg-[#f0ece6]/50" />
+          <Appear show={p >= 3} instant={instant} delay={0.18} className="mt-1 flex items-center gap-2">
+            <span className="h-4 w-16 bg-[#c9a84c]" />
+            <span className="h-4 w-14 border border-white/15" />
+          </Appear>
         </div>
       </div>
 
@@ -448,9 +421,8 @@ const SCENES: Record<SceneId, ComponentType<SceneProps>> = {
 };
 
 /**
- * Rámeček scény: lehký 3D náklon a zlaté světlo za kurzorem myši,
- * v hlavičce popisek kroku a tlačítko, které scénu přehraje znovu
- * (přemountuje ji přes `key`).
+ * Rámeček scény: v hlavičce popisek kroku a tlačítko, které scénu přehraje
+ * znovu (přemountuje ji přes `key`). Bez náklonu a září, ať působí klidně.
  */
 export function StepStage({
   scene,
@@ -468,46 +440,15 @@ export function StepStage({
   className?: string;
 }) {
   const [round, setRound] = useState(0);
-  const frameRef = useRef<HTMLDivElement>(null);
-  const rotateX = useSpring(0, { stiffness: 160, damping: 20 });
-  const rotateY = useSpring(0, { stiffness: 160, damping: 20 });
   const Scene = SCENES[scene];
 
-  function onPointerMove(event: PointerEvent<HTMLDivElement>) {
-    if (event.pointerType !== "mouse") return;
-    const frame = frameRef.current;
-    if (!frame) return;
-    const box = frame.getBoundingClientRect();
-    const px = (event.clientX - box.left) / box.width;
-    const py = (event.clientY - box.top) / box.height;
-    frame.style.setProperty("--mx", `${px * 100}%`);
-    frame.style.setProperty("--my", `${py * 100}%`);
-    if (instant) return;
-    rotateY.set((px - 0.5) * 9);
-    rotateX.set((0.5 - py) * 7);
-  }
-
-  function onPointerLeave() {
-    rotateX.set(0);
-    rotateY.set(0);
-  }
-
   return (
-    <motion.div
-      ref={frameRef}
-      onPointerMove={onPointerMove}
-      onPointerLeave={onPointerLeave}
-      style={{ rotateX, rotateY, transformPerspective: 1100 }}
+    <div
       className={cn(
-        "group/stage relative w-full max-w-[420px] overflow-hidden border border-white/[0.08] bg-[#121212]/85 shadow-[0_0_0_1px_rgba(201,168,76,0.05)_inset,0_30px_80px_-30px_rgba(0,0,0,0.9)] backdrop-blur-md transition-colors duration-500 hover:border-[#c9a84c]/30",
+        "relative w-full max-w-[420px] overflow-hidden border border-white/[0.08] bg-[#101010]",
         className
       )}
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-500 group-hover/stage:opacity-100"
-        style={{ background: "radial-gradient(320px circle at var(--mx, 50%) var(--my, 50%), rgba(201,168,76,0.12), transparent 65%)" }}
-      />
 
       <div className="relative flex h-9 items-center justify-between border-b border-white/[0.06] pl-3.5 pr-1.5">
         <span className="flex items-center gap-2 font-body text-[10px] uppercase tracking-[0.18em] text-text-secondary">
@@ -528,6 +469,6 @@ export function StepStage({
       <div aria-hidden="true" className="relative h-[204px]">
         <Scene key={round} run={run} instant={instant} />
       </div>
-    </motion.div>
+    </div>
   );
 }

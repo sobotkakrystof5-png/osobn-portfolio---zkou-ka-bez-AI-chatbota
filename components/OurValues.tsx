@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { Check } from "lucide-react";
 import { fadeUp, revealInstant, viewport } from "@/lib/animations";
 import { usePrefersReducedMotion } from "@/components/automation/usePrefersReducedMotion";
 import { Vizeon } from "@/components/brand/BrandName";
@@ -58,8 +59,14 @@ export default function OurValues() {
               initial="hidden"
               whileInView="visible"
               viewport={viewport}
-              className="grid gap-x-10 gap-y-1.5 border-b border-white/[0.09] py-7 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] md:items-baseline"
+              className="grid grid-cols-[auto_minmax(0,1fr)] gap-x-4 gap-y-1.5 border-b border-white/[0.09] py-7 md:grid-cols-[auto_minmax(0,0.9fr)_minmax(0,1.1fr)] md:items-baseline md:gap-x-10"
             >
+              <span
+                aria-hidden="true"
+                className="row-span-2 mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center self-start rounded-full border border-[#c9a84c]/40 bg-[#c9a84c]/[0.08] md:row-span-1 md:self-auto md:translate-y-[1px]"
+              >
+                <Check size={15} strokeWidth={2.25} className="text-[#c9a84c]" />
+              </span>
               <span className="font-body text-[18px] font-medium text-[#f0ece6]">{promise}</span>
               <span className="font-body text-[15px] leading-[1.6] text-text-secondary">{deed}</span>
             </motion.li>
