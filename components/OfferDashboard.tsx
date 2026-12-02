@@ -11,6 +11,7 @@ import { EASE, EshopScene, Stage, WebScene } from "@/components/offer/OfferScene
 import { fadeUp, viewport } from "@/lib/animations";
 import { t } from "@/lib/ui";
 import { cn } from "@/lib/utils";
+import { SOLUTION_PAGES, solutionHref } from "@/lib/data/solution-pages";
 
 // Nabídka na homepage (12/2026): jen tři hlavní služby, na které cílíme,
 // tedy weby, e-shopy a řešení na míru pro živnostníky a malé i střední
@@ -25,6 +26,8 @@ type Service = {
   points: string;
   hint: string;
   href: string;
+  /** Podstránky služby jako klikací štítky místo textu `points`. */
+  subLinks?: { label: string; href: string }[];
   Scene: ComponentType<{ reduced: boolean }>;
 };
 
@@ -57,11 +60,35 @@ const SERVICES: Service[] = [
     points: "CRM · Aplikace · Dashboardy · Automatizace",
     hint: "Účetní kancelář, proklikejte sekce v menu.",
     href: "/reseni-na-miru",
+    subLinks: SOLUTION_PAGES.map((p) => ({ label: p.name, href: solutionHref(p.slug) })),
     Scene: AccountingScene,
   },
 ];
 
 const PANEL_ID = "nabidka-ukazka";
+
+// Body služby: u Řešení na míru klikací štítky na podstránky, jinak text.
+function Points({ item }: { item: Service }) {
+  if (!item.subLinks) {
+    return <p className="mt-4 font-mono text-[10px] uppercase tracking-[0.12em] text-text-muted">{item.points}</p>;
+  }
+  return (
+    <ul className="mt-4 flex flex-wrap gap-2">
+      {item.subLinks.map((link) => (
+        <li key={link.href}>
+          <Link
+            href={link.href}
+            onClick={(event) => event.stopPropagation()}
+            className="inline-flex items-center gap-1 border border-white/[0.1] px-2.5 py-1.5 font-body text-[12px] text-text-secondary transition-colors duration-300 hover:border-[#c9a84c]/50 hover:text-[#f0ece6]"
+          >
+            {link.label}
+            <ArrowUpRight size={12} strokeWidth={1.75} aria-hidden="true" className="text-[#c9a84c]" />
+          </Link>
+        </li>
+      ))}
+    </ul>
+  );
+}
 
 export default function OfferDashboard() {
   const reduced = usePrefersReducedMotion();
@@ -174,7 +201,7 @@ export default function OfferDashboard() {
                       <p className={cn("mt-2 font-body text-[15px] leading-[1.65] transition-colors duration-300", on ? "text-text-secondary" : "text-text-muted")}>
                         {item.short}
                       </p>
-                      <p className="mt-4 font-mono text-[10px] uppercase tracking-[0.12em] text-text-muted">{item.points}</p>
+                      <Points item={item} />
                     </div>
                   </div>
                 </li>
@@ -208,7 +235,7 @@ export default function OfferDashboard() {
             <div className="mt-6 border-t border-white/[0.08] pt-6 lg:hidden">
               <h3 className="font-display font-light text-[24px] leading-tight text-[#f0ece6]">{service.title}</h3>
               <p className="mt-2 font-body text-[15px] leading-[1.65] text-text-secondary">{service.short}</p>
-              <p className="mt-3 font-mono text-[10px] uppercase tracking-[0.12em] text-text-muted">{service.points}</p>
+              <Points item={service} />
               <Link
                 href={service.href}
                 className="mt-4 inline-flex items-center gap-1.5 font-body text-[12px] font-medium uppercase tracking-[0.1em] text-[#c9a84c]"

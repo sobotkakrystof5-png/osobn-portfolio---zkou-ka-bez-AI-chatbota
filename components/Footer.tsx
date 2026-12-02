@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Mail } from "lucide-react";
 import { Reveal } from "@/components/Reveal";
-import { FOOTER_LINKS } from "@/lib/nav";
+import { FOOTER_LINKS, FOOTER_SOLUTIONS } from "@/lib/nav";
 import { Vizeon } from "@/components/brand/BrandName";
 import PhoneReveal from "@/components/PhoneReveal";
 
@@ -22,7 +22,7 @@ export default function Footer() {
       <div className="h-[1px]" style={{ background: "rgba(201,168,76,0.2)" }} aria-hidden="true" />
 
       <div className="max-w-7xl mx-auto px-6 md:px-12 py-14 md:py-16">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
 
           {/* Brand */}
           <Reveal>
@@ -59,6 +59,22 @@ export default function Footer() {
               ))}
             </nav>
 
+          </Reveal>
+
+          {/* Řešení na míru */}
+          <Reveal>
+            <p className="font-mono font-normal text-[10px] uppercase tracking-[0.14em] text-[#c9a84c] mb-5">Řešení na míru</p>
+            <nav className="flex flex-col gap-3" aria-label="Řešení na míru">
+              {FOOTER_SOLUTIONS.map((link) => (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  className="font-body font-normal text-[13px] text-text-secondary hover:text-[#f0ece6] transition-colors duration-300 w-fit"
+                >
+                  {link.label}
+                </Link>
+              ))}
+            </nav>
           </Reveal>
 
           {/* Contact */}
