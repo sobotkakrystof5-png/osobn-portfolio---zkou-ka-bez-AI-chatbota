@@ -4,6 +4,7 @@ import { ORG_REF } from "@/lib/schema";
 import { PageShell } from "@/components/layout/PageShell";
 import { ClosingCTA } from "@/components/layout/ClosingCTA";
 import AnalyticsTracker from "@/components/AnalyticsTracker";
+import LegacyAutomationAnchor from "@/components/LegacyAutomationAnchor";
 import AutomationFAQ from "@/components/AutomationFAQ";
 import { CTAButton } from "@/components/CTAButton";
 import { SectionHead } from "@/components/services/SectionHead";
@@ -88,6 +89,7 @@ export default function ReseniNaMiruPage() {
   return (
     <PageShell jsonLd={jsonLd}>
       <AnalyticsTracker page="/reseni-na-miru" />
+      <LegacyAutomationAnchor />
 
       <div className={cn(t.container.wide, "pt-16 md:pt-24")}>
         {/* Hero: postup místo technologií, vpravo zápis z analýzy. */}
@@ -98,7 +100,7 @@ export default function ReseniNaMiruPage() {
               className="hero-in max-w-2xl font-display font-light text-[44px] leading-[1.04] text-[#f0ece6] md:text-[68px]"
               style={heroIn(60)}
             >
-              Najdeme, kde vaše firma ztrácí čas. <span className="italic">A postavíme řešení přesně pro ni.</span>
+              Najdeme, co vaši firmu brzdí. <span className="italic">A postavíme řešení přesně pro ni.</span>
             </h1>
             <p className={cn(t.lead, "hero-in mt-7 max-w-xl")} style={heroIn(140)}>
               Přijdeme za vámi, projdeme, jak u vás práce opravdu běží, a navrhneme to, co vám ušetří nejvíc:

@@ -4,12 +4,12 @@ import type { CSSProperties } from "react";
 import { useReveal } from "@/hooks/useReveal";
 
 // Pruh důvěry hned pod hero. Záměrně tichý: tři konkrétní
-// položky (klienti, rychlost odpovědi, garance úprav), bez ikon a bez počítání
+// položky (klienti, garance úprav, rychlost odpovědi), bez ikon a bez počítání
 // od nuly. Sedí v samostatném pásu s vlasovou linkou nahoře i dole.
 const ITEMS = [
   { value: "10+", title: "Spokojených klientů", sub: "Od řemeslníků po malé firmy" },
-  { value: "do 1 h", title: "Odpovídáme na poptávku", sub: "A navrhneme dva termíny hovoru" },
   { value: "Garance úprav", title: "Dokud nejste spokojeni", sub: "Dolaďujeme, dokud web sedí přesně podle vás" },
+  { value: "do 1 h", title: "Odpovídáme na poptávku", sub: "A navrhneme dva termíny hovoru" },
 ];
 
 export default function SocialProof() {
