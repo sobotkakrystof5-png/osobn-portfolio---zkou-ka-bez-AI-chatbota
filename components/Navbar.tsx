@@ -94,7 +94,7 @@ export default function Navbar() {
         <div className="max-w-[92rem] mx-auto px-6 md:px-12 2xl:px-16 h-16 md:h-20 flex items-center justify-between gap-6">
           {/* Logo */}
           <Link href="/" className="flex flex-col leading-none group shrink-0" aria-label="VIZEON">
-            <span className="font-cormorant font-light text-[22px] tracking-widest text-[#f0ece6] group-hover:text-[#c9a84c] transition-colors duration-300">VIZEON</span>
+            <span className="font-cormorant font-light text-[24px] md:text-[25px] [-webkit-text-stroke:0.3px_currentColor] tracking-widest text-[#f0ece6] group-hover:text-[#c9a84c] transition-colors duration-300">VIZEON</span>
             <span className="font-body font-normal text-[9px] uppercase tracking-[0.25em] text-text-secondary">Vize. Vývoj. Výsledky.</span>
           </Link>
 
