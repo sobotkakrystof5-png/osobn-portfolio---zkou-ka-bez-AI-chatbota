@@ -7,7 +7,7 @@ import { motion, useScroll, useSpring, useTransform } from "framer-motion";
 import { ArrowDown } from "lucide-react";
 import { heroIn } from "@/lib/animations";
 import { usePrefersReducedMotion } from "@/components/automation/usePrefersReducedMotion";
-import { Alteno, Vizeon } from "@/components/brand/BrandName";
+import { Vizeon } from "@/components/brand/BrandName";
 import { CTAButton } from "@/components/CTAButton";
 import { t } from "@/lib/ui";
 import { cn } from "@/lib/utils";
@@ -56,7 +56,7 @@ function PhotoCard({ reduced }: { reduced: boolean }) {
         <div className="relative aspect-[4/5] overflow-hidden bg-[#16130e]" style={{ transform: "translateZ(0)" }}>
           <Image
             src="/avatar.jpg"
-            alt="Kryštof, zakladatel VIZEON a ALTENO: ilustrovaný avatar"
+            alt="Kryštof, zakladatel VIZEON: ilustrovaný avatar"
             fill
             priority
             sizes="(min-width: 1024px) 420px, 90vw"
@@ -67,7 +67,7 @@ function PhotoCard({ reduced }: { reduced: boolean }) {
         <div className="absolute -left-3 bottom-6 bg-[#0b0906] px-5 py-4 md:-left-10 md:bottom-10" style={{ transform: "translateZ(80px)" }}>
           <p className="font-display text-[26px] font-light leading-none text-[#f0ece6] md:text-[30px]">Kryštof</p>
           <p className="mt-2 font-body text-[14px] text-text-secondary">
-            zakladatel <Vizeon /> a <Alteno />
+            zakladatel <Vizeon />
           </p>
         </div>
         <p className="absolute -right-3 top-6 bg-[#f0ece6] px-4 py-2.5 font-body text-[14px] font-medium text-[#080808] md:-right-8 md:top-10" style={{ transform: "translateZ(55px)" }}>
@@ -98,7 +98,7 @@ export default function AboutHero() {
             Míříme vysoko.
           </h1>
           <p style={heroIn(180, 45)} className="hero-in mt-8 max-w-xl font-body text-[17px] leading-[1.7] text-[#f0ece6]/90 md:text-[19px]">
-            Jsem Kryštof. Programovat jsem začal ve 14 letech, dnes studuji v Německu a stojím za značkami <Vizeon /> a <Alteno />.
+            Jsem Kryštof. Programovat jsem začal ve 14 letech, dnes studuji v Německu a stojím za značkou <Vizeon />.
             Každý projekt řeším osobně, od prvního nápadu po poslední detail.
           </p>
 

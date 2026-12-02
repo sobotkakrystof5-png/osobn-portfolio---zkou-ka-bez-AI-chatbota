@@ -1,5 +1,5 @@
 // Milníky příběhu na stránce O nás (/o-mne). Stringy procházejí při
-// renderu přes brandText, VIZEON/ALTENO se tak sází jako logo.
+// renderu přes brandText, VIZEON se tak sází jako logo.
 export type Milestone = {
   id: string;
   /** Datum u uzlu na čáře. */
@@ -39,12 +39,6 @@ export const MILESTONES: Milestone[] = [
     title: "Vzniká VIZEON",
     text: "Weby na míru pod vlastní značkou. Od té doby jsem sám dokončil víc než 15 projektů.",
     stat: { value: "15+", label: "dokončených projektů" },
-  },
-  {
-    id: "alteno",
-    when: "Září 2026",
-    title: "Vzniká ALTENO",
-    text: "Sesterská značka pro zavádění umělé inteligence do firem a pro e‑commerce.",
   },
   {
     id: "tym",

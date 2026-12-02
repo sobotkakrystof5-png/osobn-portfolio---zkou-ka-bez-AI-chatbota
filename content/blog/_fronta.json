@@ -252,7 +252,7 @@
       "serpFormat": "úvodní průvodce „kde začít“ s konkrétními procesy, nástroji, cenami a příkladem úspory, 2 600–3 300 slov",
       "workingTitle": "Automatizace pro malé firmy: 6 příkladů, které ušetří hodiny týdně",
       "category": "Automatizace",
-      "targetPage": "/automatizace",
+      "targetPage": "/reseni-na-miru",
       "interest": "automatizace",
       "outline": [
         "Co může malá firma automatizovat?",
@@ -270,14 +270,14 @@
         "Je automatizace v souladu s GDPR?"
       ],
       "internalLinks": [
-        "/automatizace",
+        "/reseni-na-miru",
         "/automatizace/automatizace-procesu",
         "/automatizace/ai-agenti",
         "/blog/chatbot-na-web-cena"
       ],
       "facts": [
         "Automatizace od 4 999 Kč, pevná cena předem, 14 dní podpory po spuštění zdarma (lib/data/pricing.ts, AUTOMATION_PACKAGE)",
-        "realizace pod sesterskou značkou ALTENO (lib/data/pricing.ts, kategorie Automatizace a AI)",
+        "realizuje VIZEON jako řešení na míru (lib/data/pricing.ts, kategorie Řešení na míru)",
         "případy použití v lib/data/automation-pages.ts (automatizace-procesu, ai-agenti)",
         "ceny Make, Zapier, n8n jen z oficiálních ceníků s datem ověření; dotace pro MSP zmínit jen po ověření na oficiálním webu ministerstva"
       ],
@@ -320,11 +320,11 @@
       "internalLinks": [
         "/sluzby/ai-chatbot",
         "/automatizace/chatboti-rag",
-        "/automatizace"
+        "/reseni-na-miru"
       ],
       "facts": [
         "AI Chatbot Starter a AI Chatbot Pro: cena individuální podle rozsahu (lib/data/pricing.ts), na stránce /sluzby/ai-chatbot „cena je vždy na dotaz“, žádnou naši částku nevymýšlet",
-        "Chatboti a RAG pod značkou ALTENO: odpovídá z vlastních podkladů, uvádí zdroj, co nevyřeší, předá s kontextem (lib/data/automation-pages.ts, slug chatboti-rag)",
+        "Chatboti a RAG: odpovídá z vlastních podkladů, uvádí zdroj, co nevyřeší, předá s kontextem (lib/data/automation-pages.ts, slug chatboti-rag)",
         "ceny nástrojů (OpenAI API, n8n) jen z oficiálních ceníků s datem ověření"
       ],
       "publishAt": "2026-11-27T14:00:00+01:00",

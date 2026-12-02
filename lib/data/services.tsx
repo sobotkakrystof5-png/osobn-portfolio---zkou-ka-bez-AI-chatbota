@@ -86,9 +86,6 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
     pricing: ["E-shopy"],
     href: "/sluzby/tvorba-e-shopu",
   },
-  // Automatizace (značka ALTENO) hned za weby a e-shopy: web přivede
-  // zákazníky, automatizace obslouží, co přijde. Patří sem i AI chatbot na
-  // web, ceník ho vede jako samostatnou skupinu. Čipy = 4 podstránky
   // Řešení na míru (12/2026): sloučilo Automatizaci a AI s Webovými
   // aplikacemi. Id `automatizace` zůstává kvůli kotvě /sluzby#automatizace
   // a zájmu ve formuláři (lib/lead.ts).

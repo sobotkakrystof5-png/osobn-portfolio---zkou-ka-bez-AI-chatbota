@@ -28,7 +28,7 @@ důvěru ve VIZEON, nepouštěj.
    k prodejní stránce?
 4. **Jazyk.** Česky a přirozeně, bez frází typických pro AI, bez pomlček jako
    spojek, krátké odstavce (pravidla v `.claude/skills/blog-clanek/SKILL.md`
-   a `.claude/skills/humanize-text-cs`). VIZEON a ALTENO verzálkami, neskloňovat.
+   a `.claude/skills/humanize-text-cs`). VIZEON verzálkami, neskloňovat. ALTENO se nezmiňuje (značka z webu zmizela 12/2026).
 5. **SEO.** Titulek a popis lákají ke kliknutí a obsahují slovo, H2 jsou
    otázky, odkazy dávají smysl.
 

@@ -2,9 +2,7 @@ import Link from "next/link";
 import { Mail } from "lucide-react";
 import { Reveal } from "@/components/Reveal";
 import { FOOTER_LINKS } from "@/lib/nav";
-import { BrandLockup } from "@/components/brand/BrandLockup";
-import { altenoUrl } from "@/lib/alteno";
-import { Alteno, Vizeon } from "@/components/brand/BrandName";
+import { Vizeon } from "@/components/brand/BrandName";
 import PhoneReveal from "@/components/PhoneReveal";
 
 function InstagramIcon({ size = 16 }: { size?: number }) {
@@ -44,21 +42,6 @@ export default function Footer() {
               <Vizeon /> je české studio, které tvoří weby, e-shopy, rezervační systémy a webové aplikace na míru pro živnostníky a malé firmy. Komunikujete přímo s tím, kdo web staví.
             </p>
 
-            {/* Rodina značek sedí pod Brand sloupcem, ne v navigaci: lišta má
-                nejvýš 7 prvků (viz lib/nav.ts). */}
-            <div className="mt-8 pt-6 border-t border-white/[0.05] max-w-xs">
-              <p className="font-mono font-normal text-[10px] uppercase tracking-[0.14em] text-[#c9a84c] mb-3">
-                Rodina značek
-              </p>
-              <BrandLockup size="sm" altenoHref={altenoUrl("/", "footer")} className="mb-3" />
-              <p className="font-body font-normal text-[12px] text-text-secondary leading-[1.7]">
-                Weby děláme pod značkou <Vizeon />,{" "}
-                <Link href="/reseni-na-miru" className="text-[#c9a84c] hover:underline">
-                  automatizaci firemních procesů
-                </Link>{" "}
-                dodává sesterská značka <Alteno />.
-              </p>
-            </div>
           </Reveal>
 
           {/* Navigation */}

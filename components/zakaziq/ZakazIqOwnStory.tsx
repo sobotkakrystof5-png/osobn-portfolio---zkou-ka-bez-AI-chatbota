@@ -291,7 +291,7 @@ export function ZakazIqFlow() {
     <div className="mt-8 grid grid-cols-1 items-stretch gap-3 lg:grid-cols-[minmax(0,1fr)_32px_minmax(0,1fr)_32px_minmax(0,1.25fr)]">
       <FlowNode step="01 · Web" title="Poptávky a rezervace">
         <div className="flex flex-wrap gap-2">
-          {["vizeon.cz", "alteno.cz"].map((d) => (
+          {["vizeon.cz"].map((d) => (
             <span key={d} className={cn("rounded-full border border-[#1b3868] bg-[#0c1a36] px-3 py-1 text-[13px] text-[#dce7f7]", zq.data)}>
               {d}
             </span>

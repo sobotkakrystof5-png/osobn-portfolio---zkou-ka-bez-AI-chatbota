@@ -19,10 +19,8 @@ import { ProcessSteps } from "@/components/automation/ProcessSteps";
 import AutomationFAQ from "@/components/AutomationFAQ";
 import { CTAButton } from "@/components/CTAButton";
 import { SectionHead } from "@/components/services/SectionHead";
-import { BrandLockup } from "@/components/brand/BrandLockup";
 import { automationPages, getAutomationPage } from "@/lib/data/automation-pages";
 import { getServiceDemo, type ServiceDemo } from "@/lib/data/automation-demos";
-import { altenoUrl, type AltenoCampaign } from "@/lib/alteno";
 import { t } from "@/lib/ui";
 import { cn, firstSentence } from "@/lib/utils";
 
@@ -103,14 +101,6 @@ function ToolChip({ children }: { children: ReactNode }) {
     <span className={cn(chip, "border-white/[0.06] text-[#b8b0a2]")}>{children}</span>
   );
 }
-
-// Kampaň odkazu ALTENO v lockupu nad H1 (kampaně jsou v lib/alteno.ts).
-const ALTENO_CAMPAIGN: Record<string, AltenoCampaign> = {
-  "ai-agenti": "automatizace-ai-agenti",
-  "automatizace-procesu": "automatizace-automatizace-procesu",
-  "chatboti-rag": "automatizace-chatboti-rag",
-  "voice-agenti": "automatizace-voice-agenti",
-};
 
 export function generateStaticParams() {
   return automationPages.map((page) => ({ slug: page.slug }));
@@ -208,11 +198,6 @@ export default async function AutomationServicePage({ params }: Props) {
                   </span>
                 ) : null}
               </div>
-              <BrandLockup
-                size="sm"
-                altenoHref={altenoUrl("/", ALTENO_CAMPAIGN[page.slug] ?? "automatizace-hero")}
-                className="self-start sm:self-auto"
-              />
             </div>
 
             <h1 className="max-w-2xl font-display font-light text-[44px] leading-[1.04] text-[#f0ece6] md:text-[68px]">

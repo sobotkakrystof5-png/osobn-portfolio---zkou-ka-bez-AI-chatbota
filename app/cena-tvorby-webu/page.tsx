@@ -9,7 +9,7 @@ import { ESHOP_PACKAGE, PRICE_BY_NAME, PRICING_UPDATED } from "@/lib/data/pricin
 import AnalyticsTracker from "@/components/AnalyticsTracker";
 import { t } from "@/lib/ui";
 import { cn } from "@/lib/utils";
-import { Alteno, Vizeon } from "@/components/brand/BrandName";
+import { Vizeon } from "@/components/brand/BrandName";
 
 // Stránka o ceně webu. Kompletní ceník všech služeb je od 11/2026 v přehledu
 // Služby a ceník (/sluzby), tady zůstávají jen weby a texty k ceně.
@@ -78,10 +78,10 @@ const jsonLd = {
         },
         {
           "@type": "Question",
-          name: "Kolik stojí automatizace a AI?",
+          name: "Kolik stojí řešení na míru, třeba CRM nebo automatizace?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Automatizace začíná na 4 999 Kč a pevnou cenu znáte předem. Prvních 14 dní po spuštění máte podporu zdarma, potom si můžete vzít průběžnou podporu jako měsíční paušál. Cenu AI agentů a chatbotů určuje rozsah, dostanete ji v nabídce po konzultaci. Tuhle část realizuje sesterská značka ALTENO.",
+            text: "Nejdřív zdarma projdeme vaši firmu a zjistíme, kde ztrácí čas. Podle toho navrhneme řešení, třeba CRM, interní aplikaci nebo automatizaci, a cenu dostanete v nabídce pevně a předem. Záleží na tom, co se staví a kolik systémů se propojuje.",
           },
         },
       ],
@@ -236,15 +236,13 @@ export default function CenaTvorbyWebuPage() {
                 </p>
               </div>
               <div>
-                <h3 className={cn(t.h3, "mb-1.5")}>Kolik stojí automatizace a AI?</h3>
+                <h3 className={cn(t.h3, "mb-1.5")}>Kolik stojí řešení na míru, třeba CRM nebo automatizace?</h3>
                 <p className={t.body}>
-                  Automatizace začíná na 4 999 Kč a pevnou cenu znáte předem. Prvních 14 dní po
-                  spuštění máte podporu zdarma, potom si můžete vzít průběžnou podporu jako měsíční
-                  paušál. Cenu AI agentů a chatbotů určuje rozsah, dostanete ji v nabídce po
-                  konzultaci. Tuhle část realizuje sesterská značka <Alteno />, podrobnosti najdete
-                  na stránce{" "}
-                  <Link href="/automatizace" className={t.link}>
-                    automatizace a AI
+                  Nejdřív zdarma projdeme vaši firmu a zjistíme, kde ztrácí čas. Podle toho navrhneme
+                  řešení, třeba CRM, interní aplikaci nebo automatizaci, a cenu dostanete v nabídce
+                  pevně a předem. Jak to probíhá, najdete na stránce{" "}
+                  <Link href="/reseni-na-miru" className={t.link}>
+                    řešení na míru
                   </Link>
                   .
                 </p>

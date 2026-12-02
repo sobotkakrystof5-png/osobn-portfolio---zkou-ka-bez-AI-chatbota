@@ -9,8 +9,7 @@ import { SERVICE_CATEGORIES } from "@/lib/data/services";
 import { startingPrice } from "@/lib/data/pricing";
 import { PriceTable, ServiceBadge, TableHead } from "@/components/services/PriceTable";
 import { CTAButton } from "@/components/CTAButton";
-import { altenoUrl } from "@/lib/alteno";
-import { Alteno, brandText } from "@/components/brand/BrandName";
+import { brandText } from "@/components/brand/BrandName";
 import { fadeUp, viewport } from "@/lib/animations";
 import { cn } from "@/lib/utils";
 
@@ -190,22 +189,6 @@ export default function ServicesDashboard() {
                     </p>
                   </div>
                 </div>
-              )}
-
-              {service.id === "automatizace" && (
-                <p className="mt-5 max-w-2xl font-body font-normal text-[13px] leading-[1.8] text-text-secondary">
-                  Automatizace má pevnou cenu předem, u AI agentů a chatbotů záleží na rozsahu. Kolik vám
-                  rutina bere času, spočítáte v{" "}
-                  <a
-                    href={altenoUrl("/cenik#kalkulacka", "sluzby")}
-                    target="_blank"
-                    rel="noopener"
-                    className="text-[#c9a84c] hover:underline"
-                  >
-                    kalkulačce na <Alteno /> ↗
-                  </a>
-                  .
-                </p>
               )}
 
               {service.links && (

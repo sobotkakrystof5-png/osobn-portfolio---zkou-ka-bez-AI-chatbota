@@ -1,6 +1,6 @@
 ---
 name: seo-trend-scout
-description: Zjišťuje, co lidé v Česku hledají a co roste, kolem služeb VIZEON (weby, e-shopy, SEO, automatizace ALTENO, ZakazIQ) a oborů z lib/data/industries.ts. Udržuje databázi slov workspace/keywords.json. Použij jako první krok plánování blogu nebo když chceš vědět, jaká témata jsou teď trendy.
+description: Zjišťuje, co lidé v Česku hledají a co roste, kolem služeb VIZEON (weby, e-shopy, SEO, řešení na míru: CRM, aplikace a automatizace procesů, ZakazIQ) a oborů z lib/data/industries.ts. Udržuje databázi slov workspace/keywords.json. Použij jako první krok plánování blogu nebo když chceš vědět, jaká témata jsou teď trendy.
 ---
 
 # Průzkum poptávky a trendů

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
 import { PricingHighlight } from "@/components/blog/PricingHighlight";
-import { Alteno, Vizeon } from "@/components/brand/BrandName";
+import { Vizeon } from "@/components/brand/BrandName";
 import { remarkBrand } from "@/lib/remark-brand";
 import { t } from "@/lib/ui";
 import { cn } from "@/lib/utils";
@@ -61,12 +61,11 @@ const components = {
     <td className="border-b border-white/[0.06] py-3 pr-4 align-top text-text-secondary" {...p} />
   ),
   Vizeon,
-  Alteno,
   PricingHighlight,
 };
 
 /** Názvy komponent povolených v článcích (čte i scripts/blog-check.mjs). */
-export const ARTICLE_COMPONENTS = ["Vizeon", "Alteno", "PricingHighlight"] as const;
+export const ARTICLE_COMPONENTS = ["Vizeon", "PricingHighlight"] as const;
 
 export function ArticleBody({ source }: { source: string }) {
   return (

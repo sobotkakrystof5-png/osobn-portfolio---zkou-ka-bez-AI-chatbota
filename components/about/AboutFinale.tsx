@@ -6,9 +6,8 @@ import type { Variants } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { fadeUp, revealInstant, viewport } from "@/lib/animations";
 import { usePrefersReducedMotion } from "@/components/automation/usePrefersReducedMotion";
-import { Alteno, Vizeon } from "@/components/brand/BrandName";
+import { Vizeon } from "@/components/brand/BrandName";
 import { CTAButton } from "@/components/CTAButton";
-import { altenoUrl } from "@/lib/alteno";
 import { t } from "@/lib/ui";
 import { cn } from "@/lib/utils";
 
@@ -78,16 +77,13 @@ export default function AboutFinale() {
             />
           </svg>
           <p className="mt-2 font-body text-[14px] text-text-secondary">
-            zakladatel <Vizeon /> a <Alteno />
+            zakladatel <Vizeon />
           </p>
           <p className="mt-8 font-body text-[15px] leading-[1.7] text-[#f0ece6]/85">
-            Automatizaci a umělou inteligenci pro firmy řeší{" "}
-            <a href={altenoUrl("/", "o-mne")} target="_blank" rel="noopener" className={t.link}>
-              <Alteno /> ↗
-            </a>
-            . Co všechno se dá zautomatizovat, popisuje stránka{" "}
-            <Link href="/automatizace" className={t.link}>
-              automatizace a AI
+            Kromě webů stavím i řešení na míru: CRM, aplikace a automatizace, které firmám šetří čas. Jak
+            to probíhá, popisuje stránka{" "}
+            <Link href="/reseni-na-miru" className={t.link}>
+              řešení na míru
             </Link>
             .
           </p>

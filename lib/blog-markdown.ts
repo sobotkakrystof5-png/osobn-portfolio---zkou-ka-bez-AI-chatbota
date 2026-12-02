@@ -15,7 +15,7 @@ export function postToMarkdown(post: BlogPost): string {
   const url = `${BASE}/blog/${post.slug}`;
   const body = post.body
     .replace(/<PricingHighlight\s*\/>/g, pricingMarkdown())
-    .replace(/<(Vizeon|Alteno)[^>]*\/>/g, (_, n: string) => n.toUpperCase())
+    .replace(/<Vizeon[^>]*\/>/g, "VIZEON")
     .replace(/\]\((\/[^)]*)\)/g, `](${BASE}$1)`);
 
   const meta = [

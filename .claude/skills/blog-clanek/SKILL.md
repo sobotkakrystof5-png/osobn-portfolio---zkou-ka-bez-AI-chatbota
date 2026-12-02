@@ -1,6 +1,6 @@
 ---
 name: blog-clanek
-description: Napíše nebo aktualizuje článek na blog vizeon.cz (content/blog/*.mdx) podle schváleného tématu z fronty content/blog/_fronta.json. Pevná struktura pro SEO i GEO (přímá odpověď, V kostce, H2 jako otázky, FAQ, interní odkazy), jen ověřená fakta, pravidlo značek VIZEON/ALTENO. Použij vždy, když se píše, upravuje nebo kontroluje článek na blog, i když to spouští GitHub Actions (blog-write.yml).
+description: Napíše nebo aktualizuje článek na blog vizeon.cz (content/blog/*.mdx) podle schváleného tématu z fronty content/blog/_fronta.json. Pevná struktura pro SEO i GEO (přímá odpověď, V kostce, H2 jako otázky, FAQ, interní odkazy), jen ověřená fakta, pravidlo značky VIZEON. Použij vždy, když se píše, upravuje nebo kontroluje článek na blog, i když to spouští GitHub Actions (blog-write.yml).
 ---
 
 # Článek na blog VIZEON
@@ -91,8 +91,8 @@ faq:
   řadě“, „je důležité poznamenat“, „hraje klíčovou roli“…), bez pomlček jako
   spojek, bez tučného uprostřed věty, bez trojic přívlastků. Při pochybnostech
   projdi text skillem `humanize-text-cs`.
-- Značka: piš prosté **VIZEON** a **ALTENO** verzálkami, web je sám vysází
-  jako logo. Nikdy je neskloňuj („pod značkou VIZEON“, ne „od VIZEONU“).
+- Značka: piš prosté **VIZEON** verzálkami, web ho sám vysází
+  jako logo. Nikdy ho neskloňuj („pod značkou VIZEON“, ne „od VIZEONU“).
   Adresy (`vizeon.cz`, `info@vizeon.cz`) zůstávají malými písmeny.
 
 ## 6. Propojení
