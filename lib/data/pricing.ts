@@ -21,7 +21,7 @@ export type PricingCategory = {
 };
 
 /** Kdy se naposledy změnily ceny. Ukazuje se u srovnávací tabulky a v článku o cenách. */
-export const PRICING_UPDATED = "2026-11-02";
+export const PRICING_UPDATED = "2026-12-03";
 
 /** Název jediného balíčku e-shopu (stránka /sluzby/tvorba-e-shopu bere cenu podle něj). */
 export const ESHOP_PACKAGE = "E-shop na míru";
@@ -36,7 +36,7 @@ export const PRICING_CATEGORIES: PricingCategory[] = [
         name: "Micro Page",
         subtitle:
           "Jedna stránka na jeden účel: coming soon, link-in-bio nebo redirect. Vyberete si jednu ze tří variant, ne balíček všech tří.",
-        price: "od 4 999 Kč",
+        price: "od 6 990 Kč",
         badge: "Nejlevnější",
         variants: ["Coming soon", "Link-in-bio", "Redirect"],
         includeInQuickInquiry: true,
@@ -45,14 +45,14 @@ export const PRICING_CATEGORIES: PricingCategory[] = [
         id: "promo",
         name: "Promo Page",
         subtitle: "Landing page: jedna stránka, maximální dojem",
-        price: "od 9 999 Kč",
+        price: "od 12 499 Kč",
         includeInQuickInquiry: true,
       },
       {
         id: "proweb",
         name: "Pro Web",
         subtitle: "Více stránek, pokročilé animace a systémy na míru",
-        price: "od 14 999 Kč",
+        price: "od 17 999 Kč",
         featured: true,
         badge: "Nejoblíbenější",
         includeInQuickInquiry: true,
@@ -254,7 +254,7 @@ function oneOffAmount(price: string): number | null {
   return match ? Number(match[1].replace(/\s/g, "")) : null;
 }
 
-/** Nejnižší jednorázová cena napříč kategoriemi („od 4 999 Kč“), nebo null. */
+/** Nejnižší jednorázová cena napříč kategoriemi („od 6 990 Kč“), nebo null. */
 export function startingPrice(names: string[]): string | null {
   const amounts = pricingGroups(names)
     .flatMap((group) => group.items.map((item) => oneOffAmount(item.price)))

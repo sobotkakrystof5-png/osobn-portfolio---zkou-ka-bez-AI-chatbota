@@ -136,7 +136,7 @@ export default function TvorbaWebuProFirmyPage() {
           <section aria-labelledby="cena">
             <h2 id="cena" className={cn(t.h2Page, "mb-4")}>Kolik stojí web pro firmu</h2>
             <p className={t.body}>
-              Pro firemní web s víc podstránkami se nejčastěji hodí Pro Web od 14 999 Kč, u rozsáhlejší
+              Pro firemní web s víc podstránkami se nejčastěji hodí Pro Web od 17 999 Kč, u rozsáhlejší
               struktury s víc odděleními cenu upřesníme podle rozsahu. Kompletní ceník najdete na{" "}
               <Link href="/cena-tvorby-webu" className={t.link}>samostatné stránce s ceníkem</Link>.
             </p>

@@ -19,7 +19,7 @@ export function generateMetadata(): Metadata {
   return {
     title: "Tvorba webových stránek na míru ve 3 variantách",
     description:
-      "Tvorba webových stránek na míru pro živnostníky a firmy: Micro Page od 4 999 Kč, landing page od 9 999 Kč a vícestránkový Pro Web od 14 999 Kč.",
+      "Tvorba webových stránek na míru pro živnostníky a firmy: Micro Page od 6 990 Kč, landing page od 12 499 Kč a vícestránkový Pro Web od 17 999 Kč.",
     alternates: { canonical: "https://vizeon.cz/sluzby/tvorba-webovych-stranek" },
     openGraph: {
       title: "Tvorba webových stránek na míru | VIZEON",
@@ -30,7 +30,7 @@ export function generateMetadata(): Metadata {
   };
 }
 
-/** „od 9 999 Kč“ → 9999 pro strukturovaná data. */
+/** „od 12 499 Kč“ → 12499 pro strukturovaná data. */
 function minPrice(price: string) {
   const match = price.match(/(\d[\d\s]*)\s*Kč/);
   return match ? Number(match[1].replace(/\s/g, "")) : undefined;

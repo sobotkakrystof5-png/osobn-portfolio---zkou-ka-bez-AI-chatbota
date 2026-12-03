@@ -44,9 +44,9 @@ export const REMESLA: IndustryPage[] = [
     name: "Řemeslníci",
     forWhom: "řemeslníky",
     meta: {
-      title: "Webové stránky pro řemeslníky od 9 999 Kč",
+      title: "Webové stránky pro řemeslníky od 12 499 Kč",
       description:
-        "Tvorba webu pro řemeslníky: galerie realizací, poptávka s fotkou z mobilu a nalezení na Googlu i Seznamu. Promo Page od 9 999 Kč, hotovo do 10 pracovních dní.",
+        "Tvorba webu pro řemeslníky: galerie realizací, poptávka s fotkou z mobilu a nalezení na Googlu i Seznamu. Promo Page od 12 499 Kč, hotovo do 10 pracovních dní.",
     },
     serviceType: "Tvorba webových stránek pro řemeslníky",
     h1: { lead: "Web pro řemeslníky", accent: "s galerií realizací a poptávkou s fotkou." },
@@ -139,9 +139,9 @@ export const REMESLA: IndustryPage[] = [
     name: "Zámečníci",
     forWhom: "zámečníky",
     meta: {
-      title: "Webové stránky pro zámečníky od 9 999 Kč",
+      title: "Webové stránky pro zámečníky od 12 499 Kč",
       description:
-        "Web pro zámečnictví s nonstop tlačítkem na odemčení, ceníkem úkonů, galerií kovovýroby a poptávkou z mobilu. Od 9 999 Kč, hotovo do 10 pracovních dní.",
+        "Web pro zámečnictví s nonstop tlačítkem na odemčení, ceníkem úkonů, galerií kovovýroby a poptávkou z mobilu. Od 12 499 Kč, hotovo do 10 pracovních dní.",
     },
     serviceType: "Tvorba webových stránek pro zámečníky a zámečnictví",
     h1: { lead: "Web pro zámečníky a zámečnictví", accent: "s nonstop tlačítkem volání a ceníkem." },
@@ -212,9 +212,9 @@ export const REMESLA: IndustryPage[] = [
     name: "Kováři",
     forWhom: "kováře",
     meta: {
-      title: "Web pro kováře a kovářství od 9 999 Kč",
+      title: "Web pro kováře a kovářství od 12 499 Kč",
       description:
-        "Tvorba webu pro kováře a umělecké kovářství: velké fotky detailů, zakázková výroba, restaurování a poptávka s rozměry. Od 9 999 Kč, hotovo do 10 pracovních dní.",
+        "Tvorba webu pro kováře a umělecké kovářství: velké fotky detailů, zakázková výroba, restaurování a poptávka s rozměry. Od 12 499 Kč, hotovo do 10 pracovních dní.",
     },
     serviceType: "Tvorba webových stránek pro kováře a umělecké kovářství",
     h1: { lead: "Web pro kováře a kovářství", accent: "s galerií výrobků a poptávkou podle rozměrů." },
@@ -287,9 +287,9 @@ export const REMESLA: IndustryPage[] = [
     name: "Řezbáři",
     forWhom: "řezbáře",
     meta: {
-      title: "Webové stránky pro řezbáře od 9 999 Kč",
+      title: "Webové stránky pro řezbáře od 12 499 Kč",
       description:
-        "Web pro řezbáře: galerie podle stylu a materiálu, příběh každé práce a poptávka podle inspirace zákazníka. Od 9 999 Kč, hotovo do 10 pracovních dní.",
+        "Web pro řezbáře: galerie podle stylu a materiálu, příběh každé práce a poptávka podle inspirace zákazníka. Od 12 499 Kč, hotovo do 10 pracovních dní.",
     },
     serviceType: "Tvorba webových stránek pro řezbáře",
     h1: { lead: "Web pro řezbáře a řezbářství", accent: "s galerií a poptávkou podle předlohy." },
@@ -361,9 +361,9 @@ export const REMESLA: IndustryPage[] = [
     name: "Studnaři",
     forWhom: "studnaře",
     meta: {
-      title: "Web pro studnaře a studnařství od 9 999 Kč",
+      title: "Web pro studnaře a studnařství od 12 499 Kč",
       description:
-        "Web pro studnaře: typy studní a povolení srozumitelně, oblast působnosti, reference a poptávka s lokalitou pozemku. Od 9 999 Kč, hotovo do 10 dní.",
+        "Web pro studnaře: typy studní a povolení srozumitelně, oblast působnosti, reference a poptávka s lokalitou pozemku. Od 12 499 Kč, hotovo do 10 dní.",
     },
     serviceType: "Tvorba webových stránek pro studnaře a studnařské firmy",
     h1: { lead: "Web pro studnaře a vrtání studní", accent: "s poptávkou podle lokality." },
@@ -439,9 +439,9 @@ export const REMESLA: IndustryPage[] = [
     name: "Malíři pokojů",
     forWhom: "malíře pokojů",
     meta: {
-      title: "Webové stránky pro malíře pokojů od 9 999 Kč",
+      title: "Webové stránky pro malíře pokojů od 12 499 Kč",
       description:
-        "Tvorba webu pro malíře a natěrače: fotky před a po, přehled prací a poptávka s fotkou místnosti. Promo Page od 9 999 Kč, hotovo do 10 pracovních dní.",
+        "Tvorba webu pro malíře a natěrače: fotky před a po, přehled prací a poptávka s fotkou místnosti. Promo Page od 12 499 Kč, hotovo do 10 pracovních dní.",
     },
     serviceType: "Tvorba webových stránek pro malíře a natěrače",
     h1: { lead: "Web pro malíře pokojů a natěrače", accent: "s fotkami před a po." },
@@ -513,9 +513,9 @@ export const REMESLA: IndustryPage[] = [
     name: "Sanační firmy",
     forWhom: "sanační firmy",
     meta: {
-      title: "Webové stránky pro sanační firmy od 9 999 Kč",
+      title: "Webové stránky pro sanační firmy od 12 499 Kč",
       description:
-        "Tvorba webu pro sanaci vlhkého zdiva: příčiny vlhkosti srozumitelně, metody sanace, fotky před a po a poptávka s fotkou zdiva. Od 9 999 Kč.",
+        "Tvorba webu pro sanaci vlhkého zdiva: příčiny vlhkosti srozumitelně, metody sanace, fotky před a po a poptávka s fotkou zdiva. Od 12 499 Kč.",
     },
     serviceType: "Tvorba webových stránek pro sanační firmy",
     h1: { lead: "Web pro sanační firmy a sanaci zdiva", accent: "s poptávkou s fotkou zdiva." },
@@ -587,9 +587,9 @@ export const REMESLA: IndustryPage[] = [
     name: "Truhláři a tesaři",
     forWhom: "truhláře a tesaře",
     meta: {
-      title: "Web pro truhláře a tesaře od 9 999 Kč",
+      title: "Web pro truhláře a tesaře od 12 499 Kč",
       description:
-        "Tvorba webu pro truhlářství a tesařství: galerie kuchyní a nábytku na míru, materiály a poptávka s fotkou a rozměry prostoru. Od 9 999 Kč, hotovo do 10 dní.",
+        "Tvorba webu pro truhlářství a tesařství: galerie kuchyní a nábytku na míru, materiály a poptávka s fotkou a rozměry prostoru. Od 12 499 Kč, hotovo do 10 dní.",
     },
     serviceType: "Tvorba webových stránek pro truhláře a tesaře",
     h1: { lead: "Web pro truhláře a tesaře", accent: "s galerií zakázek a poptávkou s rozměry." },
@@ -662,9 +662,9 @@ export const REMESLA: IndustryPage[] = [
     name: "Zahradníci",
     forWhom: "zahradníky",
     meta: {
-      title: "Webové stránky pro zahradníky od 9 999 Kč",
+      title: "Webové stránky pro zahradníky od 12 499 Kč",
       description:
-        "Tvorba webu pro zahradníky a zahradní firmy: proměny zahrad před a po, služby podle sezóny, pravidelná údržba a poptávka s adresou pozemku. Od 9 999 Kč.",
+        "Tvorba webu pro zahradníky a zahradní firmy: proměny zahrad před a po, služby podle sezóny, pravidelná údržba a poptávka s adresou pozemku. Od 12 499 Kč.",
     },
     serviceType: "Tvorba webových stránek pro zahradníky a zahradní firmy",
     h1: { lead: "Web pro zahradníky a údržbu zahrad", accent: "s proměnami před a po a nabídkou podle sezóny." },
@@ -736,9 +736,9 @@ export const REMESLA: IndustryPage[] = [
     name: "Instalatéři",
     forWhom: "instalatéry",
     meta: {
-      title: "Webové stránky pro instalatéry od 9 999 Kč",
+      title: "Webové stránky pro instalatéry od 12 499 Kč",
       description:
-        "Tvorba webu pro instalatéry a topenáře: nonstop tlačítko na havárie, přehled specializací, oprávnění na plyn a rychlá poptávka. Od 9 999 Kč, hotovo do 10 dní.",
+        "Tvorba webu pro instalatéry a topenáře: nonstop tlačítko na havárie, přehled specializací, oprávnění na plyn a rychlá poptávka. Od 12 499 Kč, hotovo do 10 dní.",
     },
     serviceType: "Tvorba webových stránek pro instalatéry a topenáře",
     h1: { lead: "Web pro instalatéry a topenáře", accent: "s nonstop havarijní linkou a ceníkem úkonů." },
@@ -809,9 +809,9 @@ export const REMESLA: IndustryPage[] = [
     name: "Elektrikáři",
     forWhom: "elektrikáře",
     meta: {
-      title: "Webové stránky pro elektrikáře od 9 999 Kč",
+      title: "Webové stránky pro elektrikáře od 12 499 Kč",
       description:
-        "Web pro elektrikáře: nonstop kontakt na havárie, objednávka revize, oprávnění na očích a fotovoltaika. Od 9 999 Kč, hotovo do 10 pracovních dní.",
+        "Web pro elektrikáře: nonstop kontakt na havárie, objednávka revize, oprávnění na očích a fotovoltaika. Od 12 499 Kč, hotovo do 10 pracovních dní.",
     },
     serviceType: "Tvorba webových stránek pro elektrikáře",
     h1: { lead: "Web pro elektrikáře", accent: "s nonstop kontaktem a objednávkou revize." },

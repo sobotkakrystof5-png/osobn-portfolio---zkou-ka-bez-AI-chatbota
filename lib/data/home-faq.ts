@@ -16,7 +16,7 @@ export const HOME_FAQ: HomeFaqGroup[] = [
       {
         question: "Kolik stojí web?",
         answer:
-          "Micro Page od 4 999 Kč, Promo Page od 9 999 Kč a Pro Web od 14 999 Kč. Cenu znáte předem a bez vašeho souhlasu se nezmění.",
+          "Micro Page od 6 990 Kč, Promo Page od 12 499 Kč a Pro Web od 17 999 Kč. Cenu znáte předem a bez vašeho souhlasu se nezmění.",
       },
       {
         question: "Jak dlouho trvá, než bude web hotový?",

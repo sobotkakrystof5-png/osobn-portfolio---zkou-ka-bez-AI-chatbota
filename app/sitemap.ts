@@ -20,19 +20,19 @@ const BASE = "https://vizeon.cz";
 /** Šablona detailu projektu (/ukazky-webu/<slug>) se naposledy měnila tehdy. */
 const PORTFOLIO_TEMPLATE_UPDATED = "2026-11-22";
 /** Oborové stránky (/web-pro-*) sdílejí šablonu components/industry a data v lib/data/industry-pages. */
-const INDUSTRY_PAGES_UPDATED = "2026-11-22";
+const INDUSTRY_PAGES_UPDATED = "2026-12-03";
 /** Podstránky automatizace (/automatizace/<slug>) z lib/data/automation-pages.ts. Mimo menu, ale dál pro vyhledávače. */
 const AUTOMATION_PAGES_UPDATED = "2026-11-22";
 
 const STATIC_PAGES: { path: string; updated: string }[] = [
-  { path: "", updated: "2026-11-22" },
-  { path: "/tvorba-webu-pro-zivnostniky", updated: "2026-11-22" },
-  { path: "/cena-tvorby-webu", updated: "2026-11-23" },
-  { path: "/sluzby", updated: "2026-11-22" },
+  { path: "", updated: "2026-12-03" },
+  { path: "/tvorba-webu-pro-zivnostniky", updated: "2026-12-03" },
+  { path: "/cena-tvorby-webu", updated: "2026-12-03" },
+  { path: "/sluzby", updated: "2026-12-03" },
   { path: "/spoluprace", updated: "2026-11-22" },
-  { path: "/sluzby/tvorba-webovych-stranek", updated: "2026-11-23" },
+  { path: "/sluzby/tvorba-webovych-stranek", updated: "2026-12-03" },
   { path: "/sluzby/tvorba-e-shopu", updated: "2026-11-22" },
-  { path: "/sluzby/tvorba-webu-pro-firmy", updated: "2026-11-22" },
+  { path: "/sluzby/tvorba-webu-pro-firmy", updated: "2026-12-03" },
   { path: "/sluzby/seo-optimalizace", updated: "2026-11-22" },
   { path: "/sluzby/seo-optimalizace/audit", updated: "2026-11-22" },
   { path: "/sluzby/seo-optimalizace/lokalni-seo", updated: "2026-11-22" },

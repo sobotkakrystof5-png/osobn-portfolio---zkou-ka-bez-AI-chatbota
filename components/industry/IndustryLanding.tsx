@@ -77,7 +77,7 @@ const ALWAYS_INCLUDED = [
   "Poptávkový formulář",
 ];
 
-/** „od 9 999 Kč“ → 9999 pro strukturovaná data. */
+/** „od 12 499 Kč“ → 12499 pro strukturovaná data. */
 function minPrice(price: string) {
   const match = price.match(/(\d[\d\s]*)\s*Kč/);
   return match ? Number(match[1].replace(/\s/g, "")) : undefined;

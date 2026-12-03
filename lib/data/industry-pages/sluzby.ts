@@ -46,7 +46,7 @@ export const SLUZBY: IndustryPage[] = [
     meta: {
       title: "Webové stránky pro kadeřnictví s rezervací",
       description:
-        "Tvorba webu pro kadeřnictví a barbershopy s online rezervací, ceníkem a galerií účesů. Klientky se objednají samy, i když zrovna stříháte. Pro Web od 14 999 Kč.",
+        "Tvorba webu pro kadeřnictví a barbershopy s online rezervací, ceníkem a galerií účesů. Klientky se objednají samy, i když zrovna stříháte. Pro Web od 17 999 Kč.",
     },
     serviceType: "Tvorba webových stránek pro kadeřnictví",
     h1: { lead: "Web pro kadeřnictví", accent: "s online rezervací a připomínkou termínu." },
@@ -125,7 +125,7 @@ export const SLUZBY: IndustryPage[] = [
     meta: {
       title: "Web pro maséry a wellness s online rezervací",
       description:
-        "Tvorba webu pro maséry, masážní salony a wellness: klidný design, online rezervace podle délky procedury a dárkové poukazy. Pro Web od 14 999 Kč.",
+        "Tvorba webu pro maséry, masážní salony a wellness: klidný design, online rezervace podle délky procedury a dárkové poukazy. Pro Web od 17 999 Kč.",
     },
     serviceType: "Tvorba webových stránek pro maséry a wellness studia",
     h1: { lead: "Web pro maséry a wellness", accent: "s rezervací podle délky masáže." },
@@ -200,7 +200,7 @@ export const SLUZBY: IndustryPage[] = [
     meta: {
       title: "Webové stránky pro kosmetičky s rezervací",
       description:
-        "Tvorba webu pro kosmetičky a kosmetické salony: online rezervace ošetření, ceník, galerie proměn a dárkové poukazy. Pro Web od 14 999 Kč.",
+        "Tvorba webu pro kosmetičky a kosmetické salony: online rezervace ošetření, ceník, galerie proměn a dárkové poukazy. Pro Web od 17 999 Kč.",
     },
     serviceType: "Tvorba webových stránek pro kosmetičky a kosmetické salony",
     h1: { lead: "Web pro kosmetičky a kosmetické salony", accent: "s online rezervací a ceníkem." },
@@ -275,7 +275,7 @@ export const SLUZBY: IndustryPage[] = [
     meta: {
       title: "Web pro fitness trenéry s rezervací tréninků",
       description:
-        "Tvorba webu pro osobní a fitness trenéry: rezervace tréninků, balíčky a ceník, skupinové lekce s kapacitou a představení vašeho stylu. Pro Web od 14 999 Kč.",
+        "Tvorba webu pro osobní a fitness trenéry: rezervace tréninků, balíčky a ceník, skupinové lekce s kapacitou a představení vašeho stylu. Pro Web od 17 999 Kč.",
     },
     serviceType: "Tvorba webových stránek pro fitness a osobní trenéry",
     h1: { lead: "Web pro fitness a osobní trenéry", accent: "s rezervací tréninků a lekcí." },
@@ -350,7 +350,7 @@ export const SLUZBY: IndustryPage[] = [
     meta: {
       title: "Webové stránky pro účetní kanceláře",
       description:
-        "Tvorba webu pro účetní a účetní kanceláře: služby lidsky, poptávka s formou podnikání a počtem dokladů a důvěryhodný design. Promo Page od 9 999 Kč.",
+        "Tvorba webu pro účetní a účetní kanceláře: služby lidsky, poptávka s formou podnikání a počtem dokladů a důvěryhodný design. Promo Page od 12 499 Kč.",
     },
     serviceType: "Tvorba webových stránek pro účetní a účetní kanceláře",
     h1: { lead: "Web pro účetní a účetní kanceláře", accent: "s orientační cenou podle počtu dokladů." },
@@ -427,9 +427,9 @@ export const SLUZBY: IndustryPage[] = [
     name: "Realitní makléři",
     forWhom: "realitní makléře",
     meta: {
-      title: "Web pro realitní makléře na míru od 9 999 Kč",
+      title: "Web pro realitní makléře na míru od 12 499 Kč",
       description:
-        "Tvorba webu pro realitní makléře: osobní značka, reference prodejů, aktuální nabídky a formulář na ocenění nemovitosti, který přivádí prodávající. Od 9 999 Kč.",
+        "Tvorba webu pro realitní makléře: osobní značka, reference prodejů, aktuální nabídky a formulář na ocenění nemovitosti, který přivádí prodávající. Od 12 499 Kč.",
     },
     serviceType: "Tvorba webových stránek pro realitní makléře",
     h1: { lead: "Web pro realitní makléře a kanceláře", accent: "s oceněním nemovitosti a referencemi." },
@@ -505,9 +505,9 @@ export const SLUZBY: IndustryPage[] = [
     name: "Fotografové",
     forWhom: "fotografy",
     meta: {
-      title: "Web pro fotografy: portfolio na míru od 9 999 Kč",
+      title: "Web pro fotografy: portfolio na míru od 12 499 Kč",
       description:
-        "Tvorba webu pro fotografy: rychlé portfolio ve vysokém rozlišení, specializace zvlášť, poptávka termínu a předání fotek klientům. Od 9 999 Kč.",
+        "Tvorba webu pro fotografy: rychlé portfolio ve vysokém rozlišení, specializace zvlášť, poptávka termínu a předání fotek klientům. Od 12 499 Kč.",
     },
     serviceType: "Tvorba webových stránek a portfolia pro fotografy",
     h1: { lead: "Webové stránky pro fotografy", accent: "s portfoliem a poptávkou termínu." },
@@ -583,7 +583,7 @@ export const SLUZBY: IndustryPage[] = [
     meta: {
       title: "Webové stránky pro autoservis s objednávkou",
       description:
-        "Tvorba webu pro autoservisy a pneuservisy: online objednávka servisu i přezutí, ceník základních úkonů a připomínky termínů. Pro Web od 14 999 Kč.",
+        "Tvorba webu pro autoservisy a pneuservisy: online objednávka servisu i přezutí, ceník základních úkonů a připomínky termínů. Pro Web od 17 999 Kč.",
     },
     serviceType: "Tvorba webových stránek pro autoservisy a pneuservisy",
     h1: { lead: "Web pro autoservis a pneuservis", accent: "s online objednávkou servisu i přezutí." },
