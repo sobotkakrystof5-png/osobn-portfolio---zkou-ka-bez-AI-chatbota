@@ -8,7 +8,7 @@ import { ArrowUpRight } from "lucide-react";
 import { CTAButton } from "@/components/CTAButton";
 import { pill, PillInner } from "@/components/PillButton";
 import { WebPackages, WEB_PACKAGES } from "@/components/services/WebPackages";
-import { WebComparison } from "@/components/services/WebComparison";
+import { WebCaseStudy } from "@/components/services/WebCaseStudy";
 import { WebGuaranteeBand } from "@/components/services/WebGuarantees";
 import { INDUSTRIES } from "@/lib/data/industries";
 import { PRICE_BY_NAME } from "@/lib/data/pricing";
@@ -19,7 +19,7 @@ export function generateMetadata(): Metadata {
   return {
     title: "Tvorba webových stránek na míru ve 3 variantách",
     description:
-      "Tvorba webových stránek na míru pro živnostníky a firmy: Micro Page od 4 999 Kč, landing page od 9 999 Kč a vícestránkový Pro Web od 14 999 Kč.",
+      "Tvorba webových stránek na míru pro živnostníky a firmy: Micro Page od 6 990 Kč, landing page od 12 499 Kč a vícestránkový Pro Web od 17 999 Kč.",
     alternates: { canonical: "https://vizeon.cz/sluzby/tvorba-webovych-stranek" },
     openGraph: {
       title: "Tvorba webových stránek na míru | VIZEON",
@@ -30,7 +30,7 @@ export function generateMetadata(): Metadata {
   };
 }
 
-/** „od 9 999 Kč“ → 9999 pro strukturovaná data. */
+/** „od 12 499 Kč“ → 12499 pro strukturovaná data. */
 function minPrice(price: string) {
   const match = price.match(/(\d[\d\s]*)\s*Kč/);
   return match ? Number(match[1].replace(/\s/g, "")) : undefined;
@@ -137,13 +137,15 @@ export default function TvorbaWebovychStranekPage() {
       <div className={cn(t.container.wide, "pb-16 md:pb-24")}>
         <section aria-labelledby="srovnani" className="mt-24 md:mt-32">
           <div className={sectionHead}>
-            <p className={cn(t.eyebrow, "mb-4")}>Srovnání</p>
-            <h2 id="srovnani" className={cn(t.h2Page, "max-w-2xl")}>Web sami s AI, nebo s námi?</h2>
+            <p className={cn(t.eyebrow, "mb-4")}>Rozdíl v praxi</p>
+            <h2 id="srovnani" className={cn(t.h2Page, "max-w-3xl")}>
+              AI vám udělá web za minutu. <em>Zákazníky vám nepřivede.</em>
+            </h2>
             <p className={cn(t.lead, "mt-4 max-w-2xl")}>
-              Web si dnes s AI poskládá skoro každý. Rozdíl je v tom, co pak dělá pro váš byznys.
+              Chyťte jezdec a porovnejte. Vlevo web z jedné věty, vpravo web, který jsme postavili pro svatební statek U Cerhů.
             </p>
           </div>
-          <WebComparison />
+          <WebCaseStudy />
         </section>
 
         <section aria-labelledby="obor" className="mt-24 md:mt-32">

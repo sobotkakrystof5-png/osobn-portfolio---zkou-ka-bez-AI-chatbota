@@ -7,6 +7,6 @@ export const contentType = "image/png";
 export default function Image() {
   return buildOgImage(
     "Cena tvorby webu na míru",
-    "Transparentní ceník · Od 4 999 Kč · Bez skrytých poplatků"
+    "Transparentní ceník · Od 6 990 Kč · Bez skrytých poplatků"
   );
 }

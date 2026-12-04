@@ -43,7 +43,7 @@
         "/cena-tvorby-webu"
       ],
       "facts": [
-        "ceník webů od 4 999 Kč (lib/data/pricing.ts)",
+        "ceník webů od 6 990 Kč (lib/data/pricing.ts)",
         "reference řemeslníků jen z lib/data/portfolio.ts, výsledky klientů nevymýšlet (content/blog/_fakta.md je zatím prázdné)",
         "ZakazIQ 249 Kč měsíčně pro poptávky z webu, obor Stavba a řemesla (lib/data/zakaziq.ts) jen okrajově",
         "čísla portálů (např. „recenze zvedne šanci až šestkrát“, nejremeslnici.cz) jen s označením zdroje a datem, nebo vůbec"
@@ -94,7 +94,7 @@
         "/sluzby/seo-optimalizace/technicke-seo"
       ],
       "facts": [
-        "ceník webů: Micro Page od 4 999 Kč, Promo Page od 9 999 Kč, Pro Web od 14 999 Kč (lib/data/pricing.ts)",
+        "ceník webů: Micro Page od 6 990 Kč, Promo Page od 12 499 Kč, Pro Web od 17 999 Kč (lib/data/pricing.ts)",
         "Přesměrování domény 1 499 Kč, Přelinkování domény (migrace bez ztráty provozu) 1 499 Kč (lib/data/pricing.ts, ids redirect, relink)",
         "ceny Webnode a Wix jen z oficiálních ceníků s datem ověření a údajem s/bez DPH, čísla recenzních webů a Shopify blogu necitovat",
         "postup přesměrování 301 při přesunu webu jen z Google Search Central (změna adresy webu)"

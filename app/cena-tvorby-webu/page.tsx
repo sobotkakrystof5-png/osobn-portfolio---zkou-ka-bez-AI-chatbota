@@ -16,9 +16,9 @@ import { Vizeon } from "@/components/brand/BrandName";
 
 export function generateMetadata(): Metadata {
   return {
-    title: "Cena tvorby webu na míru od 4 999 Kč",
+    title: "Cena tvorby webu na míru od 6 990 Kč",
     description:
-      "Cena tvorby webu na míru pro živnostníky a malé firmy. Transparentní ceník od 4 999 Kč bez skrytých poplatků, co je v ceně a co ne.",
+      "Cena tvorby webu na míru pro živnostníky a malé firmy. Transparentní ceník od 6 990 Kč bez skrytých poplatků, co je v ceně a co ne.",
     alternates: { canonical: "https://vizeon.cz/cena-tvorby-webu" },
     openGraph: {
       title: "Ceník — cena tvorby webu na míru | VIZEON",
@@ -47,7 +47,7 @@ const jsonLd = {
       areaServed: { "@type": "Country", name: "Česká republika" },
       url: "https://vizeon.cz/cena-tvorby-webu",
       description:
-        "Tvorba webu na míru pro živnostníky a malé firmy, transparentní ceník od 4 999 Kč bez skrytých poplatků.",
+        "Tvorba webu na míru pro živnostníky a malé firmy, transparentní ceník od 6 990 Kč bez skrytých poplatků.",
     },
     {
       "@type": "FAQPage",

@@ -331,7 +331,7 @@ export default function TvorbaWebuProZivnostnikyPage() {
             </h2>
             <p>
               Cena se odvíjí od rozsahu, ne od toho, jak dobře umíte vyjednávat. Ceník je
-              veřejný a stejný pro každého. Jednostránková Promo Page (landing page) začíná na 9 999 Kč a Pro Web s více podstránkami na 14 999 Kč.
+              veřejný a stejný pro každého. Jednostránková Promo Page (landing page) začíná na 12 499 Kč a Pro Web s více podstránkami na 17 999 Kč.
               Přesný aktuální ceník i to, co je v ceně zahrnuté, najdete{" "}
               <Link href="/cena-tvorby-webu" className="text-[#c9a84c] hover:underline">
                 v ceníku

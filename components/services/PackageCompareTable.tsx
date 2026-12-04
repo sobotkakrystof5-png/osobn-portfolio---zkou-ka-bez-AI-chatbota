@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils";
 
 // Srovnání variant jako skutečná <table>. Karty ceníku vypadají dobře, ale
 // vyhledávače a AI asistenti z nich srovnání nevyčtou; tabulku s hlavičkou
-// sloupců citují doslova („Promo Page stojí od 9 999 Kč a je hotová do
+// sloupců citují doslova („Promo Page stojí od 12 499 Kč a je hotová do
 // 10 pracovních dní“). Ceny i termíny bere ze stejných dat jako karty.
 
 const ORDER = ["Micro Page", "Promo Page", "Pro Web"];
