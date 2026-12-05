@@ -43,7 +43,7 @@ export default function PodminkyPage() {
           Obchodní podmínky
         </h1>
         <p className="font-body font-normal text-[13px] text-text-muted mb-14">
-          Platnost od 1. 1. 2026 · Tyto obchodní podmínky upravují vztahy mezi poskytovatelem a klientem.
+          Platnost od 1. 1. 2026, poslední změna 5. 12. 2026 · Tyto obchodní podmínky upravují vztahy mezi poskytovatelem a klientem.
         </p>
 
         <div className="space-y-12 font-body font-normal text-[14px] text-text-secondary leading-[1.85]">
@@ -126,12 +126,12 @@ export default function PodminkyPage() {
             <p>Cena za Služby je splatná ve dvou splátkách:</p>
             <ul className="mt-4 space-y-3 list-disc list-inside">
               <li>
-                <span className="text-[#f0ece6]">Záloha 30 %</span> z celkové ceny zakázky, splatná
+                <span className="text-[#f0ece6]">Záloha 50 %</span> z celkové ceny zakázky, splatná
                 před zahájením prací, na základě zálohové faktury. Zahájení
                 prací je podmíněno připsáním zálohy na účet poskytovatele.
               </li>
               <li>
-                <span className="text-[#f0ece6]">Doplatek 70 %</span> z celkové ceny zakázky, splatný
+                <span className="text-[#f0ece6]">Doplatek 50 %</span> z celkové ceny zakázky, splatný
                 po dokončení a předání díla klientovi, na základě konečné
                 faktury. Splatnost faktury je 14 dnů.
               </li>
@@ -361,6 +361,13 @@ export default function PodminkyPage() {
               Čl. 9 (Hosting a technická správa) byl do těchto podmínek
               doplněn s účinností od{" "}
               <span className="text-[#f0ece6]">1. 9. 2026</span>.
+            </p>
+            <p className="mt-4">
+              Čl. 4 (Platební podmínky) byl změněn s účinností od{" "}
+              <span className="text-[#f0ece6]">5. 12. 2026</span>: záloha
+              činí 50 % a doplatek 50 % z celkové ceny zakázky (dříve 30 %
+              a 70 %). Na zakázky uzavřené před tímto dnem se vztahuje
+              předchozí rozdělení plateb.
             </p>
             <p className="mt-4">
               Pokud je nebo se stane jakékoli ustanovení těchto podmínek
