@@ -73,7 +73,7 @@ const jsonLd = {
           name: "Platí se záloha?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Ano, 30 % zálohou při zahájení práce a 70 % doplatek po dokončení a schválení webu. Před tím proběhne nezávazná konzultace zdarma, kde probereme rozsah a cenu.",
+            text: "Ano, 50 % zálohou při zahájení práce a 50 % doplatek po dokončení a schválení webu. Před tím proběhne nezávazná konzultace zdarma, kde probereme rozsah a cenu.",
           },
         },
         {
@@ -126,7 +126,7 @@ export default function CenaTvorbyWebuPage() {
               .
             </p>
             <p className={cn(t.body, "mt-6")}>
-              Cenu i termín znáte před začátkem práce, platí se 30 % záloha a 70 % po schválení.
+              Cenu i termín znáte před začátkem práce, platí se 50 % záloha a 50 % po schválení.
               Ceník je stejný pro každého klienta. Pokud řešíte konkrétní obor, mrkněte i na{" "}
               <Link href="/tvorba-webu-pro-zivnostniky" className={t.link}>
                 tvorbu webu pro živnostníky
@@ -231,7 +231,7 @@ export default function CenaTvorbyWebuPage() {
               <div>
                 <h3 className={cn(t.h3, "mb-1.5")}>Platí se záloha?</h3>
                 <p className={t.body}>
-                  Ano, 30 % zálohou při zahájení práce a 70 % doplatek po dokončení a schválení
+                  Ano, 50 % zálohou při zahájení práce a 50 % doplatek po dokončení a schválení
                   webu. Před tím proběhne nezávazná konzultace zdarma, kde probereme rozsah a cenu.
                 </p>
               </div>

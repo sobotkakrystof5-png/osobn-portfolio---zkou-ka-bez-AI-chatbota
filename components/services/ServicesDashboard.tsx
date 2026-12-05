@@ -20,7 +20,7 @@ import { cn } from "@/lib/utils";
 // Kotva v URL (/sluzby#seo) otevře rovnou daný panel, dlaždice na homepage
 // na ni odkazují.
 
-const TERMS = ["Konzultace zdarma", "Záloha 30 %, doplatek 70 %", "Stejný ceník pro všechny"];
+const TERMS = ["Konzultace zdarma", "Záloha 50 %, doplatek 50 %", "Stejný ceník pro všechny"];
 
 const ARROW_STEP: Record<string, number> = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 };
 
