@@ -134,19 +134,18 @@ export default async function SolutionPage({ params }: Props) {
         </div>
 
         <section aria-labelledby="bolesti-nadpis" className={sectionGap}>
-          <SectionHead id="bolesti-nadpis" eyebrow="Poznáváte se?" title="Kde to dnes drhne" />
+          <SectionHead id="bolesti-nadpis" title="Kde to dnes drhne" />
           <PainCards pains={page.pains} />
         </section>
 
         <section aria-labelledby="funguje-nadpis" id="jak-to-funguje" className={cn(sectionGap, "scroll-mt-24")}>
-          <SectionHead id="funguje-nadpis" eyebrow="Jak to funguje" title={page.flowTitle} />
+          <SectionHead id="funguje-nadpis" title={page.flowTitle} />
           <FlowSteps steps={page.flow} />
         </section>
 
         <section aria-labelledby="umi-nadpis" className={sectionGap}>
           <SectionHead
             id="umi-nadpis"
-            eyebrow="Co to umí"
             title={`${page.name}: co dostanete`}
             lead="Jen to, co u vás dává smysl. Přesný rozsah navrhneme po analýze."
           />
@@ -154,13 +153,12 @@ export default async function SolutionPage({ params }: Props) {
         </section>
 
         <section aria-labelledby="rozdil-nadpis" className={sectionGap}>
-          <SectionHead id="rozdil-nadpis" eyebrow="Rozdíl" title="Dnes a s řešením na míru" lead="Přepněte si to sami." />
+          <SectionHead id="rozdil-nadpis" title="Dnes a s řešením na míru" lead="Přepněte si to sami." />
           <BeforeAfter rows={page.compare} autoLabel="Běží to samo" />
         </section>
 
         <section aria-labelledby="pro-koho-nadpis" className={cn(sectionGap, "grid gap-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:items-end lg:gap-16")}>
           <div>
-            <p className={cn(t.eyebrow, "mb-4")}>Pro koho</p>
             <h2 id="pro-koho-nadpis" className="font-display font-light text-[34px] leading-[1.08] text-[#f0ece6] md:text-[52px]">
               Komu to nejvíc pomáhá
             </h2>
@@ -171,7 +169,6 @@ export default async function SolutionPage({ params }: Props) {
         <section aria-labelledby="postup-nadpis" className={sectionGap}>
           <SectionHead
             id="postup-nadpis"
-            eyebrow="Postup"
             title="Nejdřív vaše firma. Potom technologie."
             lead="Nevnucujeme hotový program. Řešení navrhujeme až podle toho, co u vás uvidíme."
           />
@@ -180,7 +177,6 @@ export default async function SolutionPage({ params }: Props) {
 
         <section aria-labelledby="faq-nadpis" className={cn(sectionGap, "grid gap-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-16")}>
           <div>
-            <p className={cn(t.eyebrow, "mb-4")}>Otázky</p>
             <h2 id="faq-nadpis" className="font-display font-light text-[34px] leading-[1.08] text-[#f0ece6] md:text-[52px]">
               {page.name}: časté otázky
             </h2>
@@ -189,7 +185,7 @@ export default async function SolutionPage({ params }: Props) {
         </section>
 
         <section aria-labelledby="souvisi-nadpis" className={sectionGap}>
-          <SectionHead id="souvisi-nadpis" eyebrow="Často se kombinuje" title="Co k tomu dává smysl" />
+          <SectionHead id="souvisi-nadpis" title="Co k tomu dává smysl" />
           <RelatedSolutions slugs={page.related} />
         </section>
       </div>

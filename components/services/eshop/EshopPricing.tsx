@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowRight, Boxes, Check, Code2, ShoppingBag, SlidersHorizontal, Truck, Warehouse } from "lucide-react";
+import { ArrowRight, Boxes, Check, ShoppingBag, SlidersHorizontal, Truck, Warehouse } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { PriceLabel } from "@/components/PriceLabel";
 import { CTAButton } from "@/components/CTAButton";
@@ -171,65 +171,6 @@ export function EshopPricing() {
           })}
         </ul>
       </div>
-    </div>
-  );
-}
-
-const PLATFORMS = [
-  {
-    icon: ShoppingBag,
-    name: "Shopify",
-    when: "Pro většinu e-shopů",
-    text: "Osvědčený systém s rychlým startem, který si snadno spravujete sami.",
-    points: ["Rychlé spuštění", "Snadná správa", "Doplňky na míru"],
-  },
-  {
-    icon: Code2,
-    name: "Vlastní kód",
-    when: "Když šablona nestačí",
-    text: "E-shop napsaný přesně pro váš byznys, s funkcemi, které žádný systém nemá.",
-    points: ["Funkce na míru", "Maximální rychlost", "Napojení na vaše systémy"],
-  },
-];
-
-/** Shopify, nebo vlastní kód: dvě cesty vedle sebe, výběr necháváme na konzultaci. */
-export function PlatformChoice() {
-  const reduced = usePrefersReducedMotion();
-  const reveal = reduced ? revealInstant : fadeUp;
-
-  return (
-    <div className="grid gap-5 md:grid-cols-2 lg:gap-6">
-      {PLATFORMS.map((platform) => {
-        const Icon = platform.icon;
-        return (
-          <motion.div
-            key={platform.name}
-            variants={reveal}
-            initial="hidden"
-            whileInView="visible"
-            viewport={viewport}
-            className="group border border-white/[0.07] bg-[#0b0b0b] p-7 transition-[border-color,box-shadow] duration-500 hover:border-[#c9a84c]/35 md:p-9"
-          >
-            <div className="flex items-center gap-4">
-              <span className="flex h-12 w-12 items-center justify-center border border-[#c9a84c]/35 bg-[#100e09]" aria-hidden="true">
-                <Icon size={22} strokeWidth={1.25} className="text-[#c9a84c]" />
-              </span>
-              <div>
-                <h3 className="font-display font-light text-[30px] leading-none text-[#f0ece6]">{platform.name}</h3>
-                <p className="mt-1 font-body text-[12px] uppercase tracking-[0.12em] text-[#c9a84c]">{platform.when}</p>
-              </div>
-            </div>
-            <p className="mt-6 font-body text-[16px] leading-[1.7] text-text-secondary">{platform.text}</p>
-            <ul className="mt-6 flex flex-wrap gap-2">
-              {platform.points.map((point) => (
-                <li key={point} className="border border-white/[0.08] bg-white/[0.02] px-3 py-1.5 font-body text-[13px] text-text-secondary">
-                  {point}
-                </li>
-              ))}
-            </ul>
-          </motion.div>
-        );
-      })}
     </div>
   );
 }

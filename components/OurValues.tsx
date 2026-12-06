@@ -30,9 +30,6 @@ export default function OurValues() {
     >
       <div className={cn(t.container.wide, "grid items-start gap-14 lg:grid-cols-12 lg:gap-20")}>
         <div className="lg:col-span-5">
-          <motion.p variants={reveal} initial="hidden" whileInView="visible" viewport={viewport} className={cn(t.eyebrow, "mb-5")}>
-            Naše hodnoty
-          </motion.p>
           <motion.h2
             id="hodnoty-nadpis"
             variants={reveal}

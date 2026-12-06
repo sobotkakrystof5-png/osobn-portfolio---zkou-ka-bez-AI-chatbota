@@ -60,10 +60,6 @@ export default function FAQ() {
   return (
     <section id="faq" className="py-28 md:py-40 bg-[#080808]" aria-label="Časté dotazy">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
-        <p style={heroIn(0, 45)}
-          className="hero-in font-mono font-normal text-[11px] uppercase tracking-[0.14em] text-[#c9a84c] mb-4">
-          Časté dotazy
-        </p>
         <h1 style={heroIn(80, 45)}
           className="hero-in font-display font-light text-[32px] md:text-[56px] leading-[1.1] text-[#f0ece6] mb-14 max-w-2xl">
           Odpovědi na vaše otázky.

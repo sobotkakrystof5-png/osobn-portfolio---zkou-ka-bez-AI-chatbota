@@ -61,7 +61,6 @@ export default function GrafickeDesignyPage() {
 
       <div className={cn(t.container.page, "pt-16 md:pt-24 pb-16 md:pb-24")}>
         <PageHeader
-          eyebrow="Grafické designy"
           h1="Grafický design: logo a vizuál, kterému zákazníci uvěří"
           lead="Grafiku navrhuju od loga pro začínajícího živnostníka až po jednotný vizuál pro celou firmu tak, aby zvyšovala důvěru a bylo poznat, že za ní stojí profesionál."
         />

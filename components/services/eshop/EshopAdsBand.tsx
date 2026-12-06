@@ -47,7 +47,6 @@ export function EshopAdsBand() {
 
       <div className={cn(t.container.wide, "relative grid items-center gap-14 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-20")}>
         <div>
-          <p className={cn(t.eyebrow, "mb-4")}>Po spuštění</p>
           <h2 id="reklamy" className="font-display font-light text-[40px] leading-[1.05] text-[#f0ece6] md:text-[60px]">
             E-shop je základ. <span className="italic">Reklama</span> ho rozjede.
           </h2>

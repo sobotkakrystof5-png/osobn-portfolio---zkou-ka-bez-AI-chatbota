@@ -67,7 +67,6 @@ export default function TechnickeSeoPage() {
 
       <div className={cn(t.container.page, "pt-16 md:pt-24 pb-16 md:pb-24")}>
         <PageHeader
-          eyebrow="Technické SEO"
           h1="Technické SEO, bez kterého žádná jiná SEO práce nefunguje"
           lead="Technické SEO je základ, na kterém stojí všechno ostatní. Sebelepší obsah nepomůže, pokud web pomalu načítá nebo ho vyhledávače nedokážou správně přečíst."
         />

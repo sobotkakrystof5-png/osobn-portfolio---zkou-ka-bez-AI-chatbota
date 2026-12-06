@@ -12,9 +12,6 @@ export default function NotFound() {
   return (
     <div className="min-h-screen bg-[#080808] flex flex-col items-center justify-center px-6 text-center relative overflow-hidden">
 
-      <p className="font-mono font-normal text-[11px] uppercase tracking-[0.14em] text-[#c9a84c] mb-6 relative">
-        Chyba 404
-      </p>
       <h1 className="font-display font-light text-[100px] md:text-[160px] leading-none text-[#f0ece6] mb-4 relative" style={{ opacity: 0.12 }}>
         404
       </h1>

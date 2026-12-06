@@ -214,9 +214,6 @@ export default function TvorbaWebuProZivnostnikyPage() {
       </header>
 
       <main className="max-w-4xl mx-auto px-6 md:px-12 py-16 md:py-24">
-        <p className="font-mono font-normal text-[11px] uppercase tracking-[0.14em] text-[#c9a84c] mb-4">
-          Web na míru pro živnostníky
-        </p>
         <h1 className="font-display font-light text-[36px] md:text-[56px] leading-[1.1] text-[#f0ece6] mb-6 max-w-2xl">
           Tvorba webu pro živnostníky, který vám přivádí zákazníky
         </h1>

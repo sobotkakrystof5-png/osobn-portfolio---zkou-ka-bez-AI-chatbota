@@ -83,9 +83,6 @@ export default function HomeFAQ() {
 
       <div className={cn(t.container.wide, "relative grid items-start gap-12 lg:grid-cols-12 lg:gap-16")}>
         <div className="lg:sticky lg:top-32 lg:col-span-4">
-          <motion.p variants={reveal} initial="hidden" whileInView="visible" viewport={viewport} className={cn(t.eyebrow, "mb-5")}>
-            Časté dotazy
-          </motion.p>
           <motion.h2
             id="faq-nadpis"
             variants={reveal}

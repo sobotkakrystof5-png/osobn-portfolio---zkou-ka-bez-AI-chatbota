@@ -106,7 +106,6 @@ export default function SeoOptimalizacePage() {
 
       <div className={cn(t.container.page, "pt-16 md:pt-24 pb-16 md:pb-24")}>
         <PageHeader
-          eyebrow="SEO optimalizace"
           h1="SEO optimalizace, po které vás najdou na Googlu i Seznamu"
           lead="V Česku nestačí optimalizovat jen pro Google. Seznam má vlastní fulltextový vyhledávač a spoustu lidí, kteří ho pořád používají. SEO řeším pro oba, ne jen pro jeden z nich."
         />

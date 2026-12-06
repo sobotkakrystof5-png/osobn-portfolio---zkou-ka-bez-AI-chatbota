@@ -75,7 +75,6 @@ export default function LokalniSeoPage() {
 
       <div className={cn(t.container.page, "pt-16 md:pt-24 pb-16 md:pb-24")}>
         <PageHeader
-          eyebrow="Lokální SEO"
           h1="Lokální SEO, díky kterému vás najdou lidé z okolí"
           lead="V Česku lokální SEO neznamená jen Google Maps. Seznam má vlastní vyhledávač i vlastní mapy, a spousta lidí ho pořád používá jako první volbu. Proto řeším obojí, ne jen jedno z toho."
         />

@@ -124,7 +124,6 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         )}
 
         <PageHeader
-          eyebrow={post.category}
           h1={brandText(post.title, "display")}
           lead={brandText(post.excerpt)}
         />

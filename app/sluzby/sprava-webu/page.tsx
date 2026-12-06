@@ -65,7 +65,6 @@ export default function SpravaWebuPage() {
 
       <div className={cn(t.container.wide, "pt-16 md:pt-24 pb-16 md:pb-24")}>
         <PageHeader
-          eyebrow="Měsíční správa webu"
           h1={
             <>
               Web, o který se <span className="italic">nemusíte starat.</span>
@@ -80,7 +79,6 @@ export default function SpravaWebuPage() {
 
         <section aria-labelledby="srovnani" className="mt-24 md:mt-32">
           <div className="mb-10 md:mb-12">
-            <p className={cn(t.eyebrow, "mb-4")}>Srovnání</p>
             <h2 id="srovnani" className={cn(t.h2Page, "max-w-2xl")}>Bez správy, nebo se správou?</h2>
           </div>
           <MaintenanceComparison />

@@ -66,7 +66,6 @@ export default function AiChatbotPage() {
 
       <div className={cn(t.container.page, "pt-16 md:pt-24 pb-16 md:pb-24")}>
         <PageHeader
-          eyebrow="AI Chatbot na míru"
           h1="Chatbot, který odpovídá zákazníkům, i když zrovna nemůžete vy"
           lead="Nasadím vám chatbota přímo na web, který zvládne většinu opakovaných dotazů sám a poptávky, které potřebují vaši pozornost, vám předá s kontextem. Mimochodem, přesně tuhle technologii vidíte i v chatu vpravo dole na tomto webu."
         />

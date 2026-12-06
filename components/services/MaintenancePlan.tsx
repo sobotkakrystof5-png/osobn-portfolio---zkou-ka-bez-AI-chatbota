@@ -88,7 +88,6 @@ export function MaintenancePlan() {
 
       {/* Co se vejde do hodiny */}
       <div>
-        <p className="mb-4 font-mono font-normal text-[11px] uppercase tracking-[0.14em] text-[#c9a84c]">Příklady</p>
         <h2 className="font-display font-light text-[30px] leading-tight text-[#f0ece6] md:text-[38px]">
           Co za hodinu stihneme
         </h2>

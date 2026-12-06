@@ -9,7 +9,7 @@ import { cn } from "@/lib/utils";
 // „Jak to funguje“: kroky se po najetí rozsvěcují jeden po druhém, v aktivním
 // běží proužek průběhu. Po posledním kroku zůstane vše hotové a za chvíli
 // to proběhne znovu. Text je v SSR celý, animace jen zvýrazňuje.
-const STEP_MS = 1700;
+const STEP_MS = 900;
 const EASE: [number, number, number, number] = [0.22, 1, 0.36, 1];
 
 export function FlowSteps({ steps }: { steps: { title: string; text: string }[] }) {
@@ -21,7 +21,7 @@ export function FlowSteps({ steps }: { steps: { title: string; text: string }[] 
   useEffect(() => {
     if (reduced || !inView) return;
     const done = active >= steps.length;
-    const id = window.setTimeout(() => setActive((a) => (a >= steps.length ? 0 : a + 1)), done ? 4200 : active < 0 ? 300 : STEP_MS);
+    const id = window.setTimeout(() => setActive((a) => (a >= steps.length ? 0 : a + 1)), done ? 2400 : active < 0 ? 150 : STEP_MS);
     return () => window.clearTimeout(id);
   }, [active, inView, reduced, steps.length]);
 

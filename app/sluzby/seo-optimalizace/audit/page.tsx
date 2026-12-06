@@ -75,7 +75,6 @@ export default function SeoAuditPage() {
 
       <div className={cn(t.container.page, "pt-16 md:pt-24 pb-16 md:pb-24")}>
         <PageHeader
-          eyebrow="SEO audit"
           h1="SEO audit webu, který ukáže přesně, co brzdí vaše pozice"
           lead="SEO audit je diagnostika, ne oprava. Proberu web ze všech úhlů a dostanete přehledný report s tím, co konkrétně upravit a v jakém pořadí."
         />

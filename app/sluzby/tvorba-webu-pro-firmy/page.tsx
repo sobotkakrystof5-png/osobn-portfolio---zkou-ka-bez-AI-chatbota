@@ -75,7 +75,6 @@ export default function TvorbaWebuProFirmyPage() {
 
       <div className={cn(t.container.page, "pt-16 md:pt-24 pb-16 md:pb-24")}>
         <PageHeader
-          eyebrow="Tvorba webu pro firmy"
           h1="Web pro firmu, který působí důvěryhodně na první schůzce i naposled"
           lead={
             <>
