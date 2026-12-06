@@ -25,7 +25,6 @@ Totéž hlídá i `design-taste-frontend` („No eyebrows“), tady jsou pravidl
 
 - číslo kroku („Krok 1 · …“, „01 / 05 · Sklad“),
 - typ balíčku nebo tarifu na kartě ceníku,
-- kategorie na kartě článku v přehledu blogu,
 - popisky sloupců srovnání („Jako náš klient“ / „Vaši zákazníci u vás“).
 
 Takový štítek označ o řádek výš komentářem, aby ho kontrola přeskočila:
@@ -56,7 +55,7 @@ bez verzálek a zlaté, `font-body font-medium text-[14px] text-[#f0ece6]`.
    |---|---|
    | Popisek nad H1/H2 | Smazat. U nadpisu pod ním zrušit `mt-*`, který dorovnával mezeru. |
    | Popisek je jediný nadpis bloku (pod ním seznam, ne H2) | Udělat z něj skutečný nadpis ve stylu sousedních H2 (vzor: „Co jsme vytvořili“ v `app/ukazky-webu/[slug]/page.tsx`). |
-   | Popisek je zároveň H1 se SEO frází | Viditelně smazat, frázi nechat v `<h1 className="sr-only">`, viditelné motto zůstává (vzor: `app/sluzby/tvorba-webovych-stranek/page.tsx`). |
+   | Popisek je zároveň H1 se SEO frází | Udělat z fráze velký viditelný H1 a motto dát pod něj jako menší odstavec (vzor: `app/sluzby/tvorba-webovych-stranek/page.tsx`). |
    | Popisek sdílí obal s odznakem („Připravujeme“) | Smazat popisek i zbytečný obal, odznak nechat. |
    | Strukturní nadpis (patička, sloupce) | Přestylovat podle odstavce výše, ne mazat. |
    | Funkční štítek v kartě nebo seznamu | Nechat a označit `ne-eyebrow`. |

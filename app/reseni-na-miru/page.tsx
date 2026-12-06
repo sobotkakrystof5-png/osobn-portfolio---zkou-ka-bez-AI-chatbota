@@ -13,7 +13,7 @@ import { CustomHeroVisual } from "@/components/services/custom/CustomHeroVisual"
 import { PainGrid } from "@/components/services/custom/PainGrid";
 import { CustomSteps } from "@/components/services/custom/CustomSteps";
 import { SolutionGrid } from "@/components/services/custom/SolutionGrid";
-import { BeforeAfter } from "@/components/services/custom/BeforeAfter";
+import { OrderRace } from "@/components/services/custom/OrderRace";
 import { CUSTOM_SOLUTIONS_FAQ } from "@/lib/data/custom-solutions";
 import { SOLUTION_PAGES, solutionHref } from "@/lib/data/solution-pages";
 import { ZAKAZIQ_OWN_RESULT } from "@/lib/data/zakaziq";
@@ -151,9 +151,9 @@ export default function ReseniNaMiruPage() {
           <SectionHead
             id="rozdil-nadpis"
             title="Stejná zakázka. Bez chaosu."
-            lead="Přepněte si to: jak to běží dnes a jak s řešením na míru."
+            lead="Pustili jsme obě verze proti sobě. Stejná zakázka, stejný start."
           />
-          <BeforeAfter />
+          <OrderRace />
         </section>
 
         {/* Důkaz: vlastní systém, který sami denně používáme. */}

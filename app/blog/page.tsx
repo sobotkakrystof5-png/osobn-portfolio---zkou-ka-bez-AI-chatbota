@@ -84,10 +84,6 @@ export default function BlogPage() {
                 href={`/blog/${post.slug}`}
                 className="group glass-panel glass-panel-hover flex flex-col p-6 md:p-8"
               >
-                {/* ne-eyebrow: kategorie na kartě článku */}
-                <p className="font-body font-medium text-[11px] uppercase tracking-[0.15em] text-[#c9a84c] mb-4">
-                  {post.category}
-                </p>
                 <h2 className={cn(t.h2Page, "mb-3 text-[22px] md:text-[26px] leading-snug")}>
                   {brandText(post.title, "display")}
                 </h2>

@@ -8,7 +8,7 @@ import { CTAButton } from "@/components/CTAButton";
 import { pill, PillInner } from "@/components/PillButton";
 import { PriceLabel } from "@/components/PriceLabel";
 import { EshopHeroVisual } from "@/components/services/eshop/EshopHeroVisual";
-import { EshopPricing, PlatformChoice } from "@/components/services/eshop/EshopPricing";
+import { EshopPricing } from "@/components/services/eshop/EshopPricing";
 import { LaunchTimeline } from "@/components/services/eshop/LaunchTimeline";
 import { OrderJourney } from "@/components/services/eshop/OrderJourney";
 import { EshopAdsBand } from "@/components/services/eshop/EshopAdsBand";
@@ -128,12 +128,6 @@ export default function TvorbaEshopuPage() {
             lead="Základ e-shopu za pevnou cenu. Kolik bude stát ten váš, záleží na čtyřech věcech a řekneme vám to předem."
           />
           <EshopPricing />
-        </section>
-
-        <section aria-labelledby="platforma-volba" className="mt-24 md:mt-32">
-          <h2 id="platforma-volba" className={cn(t.h2Page, "mb-3")}>Shopify, nebo vlastní kód?</h2>
-          <p className={cn(t.body, "mb-8 max-w-2xl")}>Obojí umíme. Co dává smysl pro váš e-shop, doporučíme na konzultaci.</p>
-          <PlatformChoice />
         </section>
 
         <section aria-labelledby="spusteni" className={sectionGap}>

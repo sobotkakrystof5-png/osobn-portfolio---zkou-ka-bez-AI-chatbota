@@ -89,12 +89,11 @@ export default function TvorbaWebovychStranekPage() {
       <AnalyticsTracker page="/sluzby/tvorba-webovych-stranek" />
 
       <div className={cn(t.container.wide, "pt-16 md:pt-24")}>
-        {/* H1 nese hledanou frázi jen pro vyhledávače a čtečky (popisek nad
-            nadpisem jsme z webu odstranili), viditelný nadpis je motto. */}
+        {/* H1 nese hledanou frázi, motto pod ním je menší odstavec. */}
         <div className="mb-16">
         <div>
-          <h1 className="sr-only">Tvorba webových stránek na míru</h1>
-          <p className={cn(t.h1, "mb-6 max-w-2xl")}>
+          <h1 className={cn(t.h1, "mb-4 max-w-2xl")}>Tvorba webových stránek na míru</h1>
+          <p className="mb-6 max-w-2xl font-display font-light text-[24px] leading-[1.2] text-[#f0ece6] md:text-[32px]">
             Nekupujete si web. Kupujete si <span className="italic">výsledky.</span>
           </p>
           <p className={cn(t.lead, "max-w-2xl")}>

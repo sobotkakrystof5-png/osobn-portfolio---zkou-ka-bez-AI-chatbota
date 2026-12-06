@@ -105,9 +105,9 @@ const EASE: [number, number, number, number] = [0.22, 1, 0.36, 1];
 // Časování smyčky: mezi zastávkami jede balíček STEP_MS, oblouk zpět trvá
 // RETURN_MS (po tu dobu je vidět Návrat). Klik dojede za SEEK_MS.
 const LAST = STEPS.length - 1;
-const STEP_MS = 3500;
+const STEP_MS = 1800;
 const FORWARD_MS = LAST * STEP_MS;
-const RETURN_MS = 3500;
+const RETURN_MS = 1800;
 const CYCLE_MS = FORWARD_MS + RETURN_MS;
 const SEEK_MS = 900;
 const PACKAGE = 36;

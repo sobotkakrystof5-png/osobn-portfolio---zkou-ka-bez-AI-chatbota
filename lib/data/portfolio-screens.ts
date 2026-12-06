@@ -1,17 +1,10 @@
 // Vygenerováno skriptem scripts/capture-portfolio.mjs, ručně neupravovat.
 // Rozměry celostránkového screenshotu (px) a počet mobilních obrazovek projektu.
 export const screenMeta: Record<string, { full: { width: number; height: number }; mobile: number }> = {
-  "studnarstvi-petran": {
+  "atelier-krivanek": {
     "full": {
       "width": 1800,
-      "height": 10782
-    },
-    "mobile": 3
-  },
-  "zamecnictvi-mb": {
-    "full": {
-      "width": 1800,
-      "height": 7429
+      "height": 5194
     },
     "mobile": 3
   },
@@ -19,6 +12,13 @@ export const screenMeta: Record<string, { full: { width: number; height: number 
     "full": {
       "width": 1800,
       "height": 4643
+    },
+    "mobile": 3
+  },
+  "zamecnictvi-mb": {
+    "full": {
+      "width": 1800,
+      "height": 7429
     },
     "mobile": 3
   },
@@ -63,6 +63,13 @@ export const screenMeta: Record<string, { full: { width: number; height: number 
       "height": 1169
     },
     "mobile": 1
+  },
+  "studnarstvi-petran": {
+    "full": {
+      "width": 1800,
+      "height": 10782
+    },
+    "mobile": 3
   },
   "auf-gehts": {
     "full": {
