@@ -517,6 +517,312 @@
       "brief": "serp/cookies-lista-povinnost.md",
       "publishAt": "2026-12-13T14:00:00+01:00",
       "notes": "Vybráno 23. 11. 2026: čtyři tvary v našeptávači, výsledky si protiřečí (průvodcepodnikanim.cz tvrdí, že lišta není povinná, v rozporu se stavem od 2022). Právní téma (YMYL): psát jen z ÚOOÚ a zákona, bez poradenství, redaktor musí ověřit každé tvrzení. Nižší blízkost k poptávce, proto na konci dvoutýdenního okna; vede na prověrku webu."
+    },
+    {
+      "slug": "crm-pro-male-firmy",
+      "status": "schvaleno",
+      "keyword": "crm pro malé firmy",
+      "secondaryKeywords": [
+        "crm cena",
+        "crm zdarma",
+        "jak vybrat crm",
+        "crm v excelu",
+        "crm systém co to je"
+      ],
+      "volume": null,
+      "kd": null,
+      "source": "našeptávač Googlu 6. 12. 2026 (seo-trend-scout), brief WebSearch + WebFetch 6. 12. 2026, bez DataForSEO: hledanost a obtížnost neznámé; „crm systém“ v našeptávači Seznamu 35 dotazů / 28 IP",
+      "intent": "srovnávací",
+      "serpFormat": "srovnávací průvodce „jak vybrat a kolik stojí“ s tabulkou nástrojů v Kč, 2 000–2 600 slov",
+      "workingTitle": "CRM pro malé firmy: stačí Excel, hotové CRM, nebo na míru?",
+      "category": "Řešení na míru",
+      "targetPage": "/reseni-na-miru/crm-na-miru",
+      "interest": "automatizace",
+      "outline": [
+        "Co je CRM a kdy ho malá firma potřebuje?",
+        "Stačí Excel nebo tabulka?",
+        "Kolik stojí hotové CRM?",
+        "Na co si dát pozor (skryté náklady)?",
+        "Jak vybrat CRM?",
+        "Kdy se vyplatí CRM na míru?",
+        "Jak převést data z Excelu?"
+      ],
+      "faq": [
+        "Potřebuji CRM, když mám 50 klientů?",
+        "Je CRM zdarma dost?",
+        "Kolik stojí CRM na uživatele?",
+        "Stačí Excel?",
+        "Kdy se vyplatí CRM na míru?"
+      ],
+      "internalLinks": [
+        "/reseni-na-miru/crm-na-miru",
+        "/reseni-na-miru",
+        "/reseni-na-miru/propojeni-systemu",
+        "/blog/chatbot-na-web-cena"
+      ],
+      "facts": [
+        "lib/data/solution-pages.ts (slug crm-na-miru: co CRM na míru dělá, bolesti, FAQ); cena až v nabídce po analýze zdarma, žádné „od“",
+        "ceny hotových CRM (Pipedrive, HubSpot, Zoho, Raynet) jen z oficiálních ceníků s datem ověření, u USD/EUR uvést kurz ČNB k datu psaní a zda je cena bez DPH",
+        "čísla z přehledů ClickUp, guru99 necitovat",
+        "hlavní slovo článku není „crm na míru“ (to drží prodejní stránka); článek je nezávislý průvodce výběrem"
+      ],
+      "brief": "serp/crm-pro-male-firmy.md",
+      "publishAt": "2026-12-16T14:00:00+01:00",
+      "notes": "Vybráno 6. 12. 2026: nejsilnější signál z nové části řešení na míru (5 tvarů v Googlu, CRM i v Seznamu), přímo vede na prodejní stránku CRM na míru. První stránku drží vendoři v USD, chybí české srovnání v Kč a úhel „tabulka vs. hotové vs. na míru“. Výhrada briefu: psát nezávisle, ne jako reklamu."
+    },
+    {
+      "slug": "shoptet-nebo-shopify",
+      "status": "schvaleno",
+      "keyword": "shoptet nebo shopify",
+      "secondaryKeywords": [
+        "je lepší shoptet nebo shopify",
+        "shoptet ceník",
+        "shoptet tarify",
+        "shoptet nebo upgates",
+        "woocommerce cena"
+      ],
+      "volume": null,
+      "kd": null,
+      "source": "našeptávač Googlu 6. 12. 2026 (seo-trend-scout), brief WebSearch + WebFetch 6. 12. 2026, bez DataForSEO: hledanost a obtížnost neznámé",
+      "intent": "srovnávací",
+      "serpFormat": "srovnání pro české e-shopy s tabulkou celkových nákladů a doporučením podle typu obchodu, 2 000–2 800 slov",
+      "workingTitle": "Shoptet nebo Shopify: co se vyplatí českému e-shopu",
+      "category": "E-shopy",
+      "targetPage": "/sluzby/tvorba-e-shopu",
+      "interest": "eshop",
+      "outline": [
+        "Pro koho je Shoptet a pro koho Shopify?",
+        "Kolik opravdu stojí (tarif, aplikace, poplatky)?",
+        "Jak je to s českými dopravci, Heurekou a účetnictvím?",
+        "Co prodej do zahraničí?",
+        "Jak vypadá přechod z jednoho na druhý?",
+        "A co Upgates nebo WooCommerce?",
+        "Kdy zvážit e-shop na míru?"
+      ],
+      "faq": [
+        "Co je levnější, Shoptet nebo Shopify?",
+        "Dá se přejít ze Shoptetu na Shopify?",
+        "Je Shopify v češtině a s českými dopravci?",
+        "Kolik jsou transakční poplatky?"
+      ],
+      "internalLinks": [
+        "/sluzby/tvorba-e-shopu",
+        "/blog/kolik-stoji-e-shop",
+        "/blog/webnode-nebo-web-na-miru",
+        "/kontakt"
+      ],
+      "facts": [
+        "lib/data/pricing.ts: E-shop na míru „od 29 990 Kč“, podtitul „Shopify nebo vlastní kód“ (VIZEON staví i na Shopify, uvést férově)",
+        "tarify a poplatky jen z shoptet.cz a shopify.com/cz k datu psaní, s DPH/bez DPH a kurzem ČNB",
+        "čísla Digismoothie (670/1 830/9 510 Kč) jsou rozporná, necitovat",
+        "neopakovat rozpis z kolik-stoji-e-shop, odkázat na něj"
+      ],
+      "brief": "serp/shoptet-nebo-shopify.md",
+      "publishAt": "2026-12-18T14:00:00+01:00",
+      "notes": "Vybráno 6. 12. 2026: srovnávací dotaz těsně před objednávkou e-shopu, v Googlu i varianty „shoptet ceník/tarify“. Srovnání dělají partneři Shopify s rozpornými čísly, neutrální celkové náklady chybí. Navazuje na kolik-stoji-e-shop, jiné hlavní slovo."
+    },
+    {
+      "slug": "jak-ziskat-recenze-google",
+      "status": "schvaleno",
+      "keyword": "jak získat recenze google",
+      "secondaryKeywords": [
+        "recenze google",
+        "google recenze",
+        "recenze na google",
+        "odkaz na recenzi google"
+      ],
+      "volume": null,
+      "kd": null,
+      "source": "našeptávač Googlu 6. 12. 2026 (seo-trend-scout), brief WebSearch + WebFetch 6. 12. 2026, bez DataForSEO: hledanost a obtížnost neznámé; „google recenze“ v našeptávači Seznamu 58 dotazů / 47 IP",
+      "intent": "návod",
+      "serpFormat": "praktický návod s odkazem a QR kódem, šablonami zpráv a pravidly Googlu, 1 600–2 200 slov",
+      "workingTitle": "Jak získat recenze na Googlu: odkaz, QR kód a šablony zpráv",
+      "category": "Lokální SEO",
+      "targetPage": "/sluzby/seo-optimalizace/lokalni-seo",
+      "interest": "marketing",
+      "outline": [
+        "Proč na recenzích na Googlu záleží?",
+        "Jak vytvořit odkaz na recenzi a QR kód?",
+        "Kdy a jak o recenzi požádat (šablony SMS a e-mailu)?",
+        "Co Google zakazuje?",
+        "Jak odpovídat, i na špatnou recenzi?",
+        "Co s falešnou recenzí?",
+        "Jak žádost o recenzi zautomatizovat?"
+      ],
+      "faq": [
+        "Jak získat odkaz na recenzi Google?",
+        "Smím za recenzi nabídnout slevu?",
+        "Jak smazat falešnou recenzi?",
+        "Kolik recenzí potřebuji?"
+      ],
+      "internalLinks": [
+        "/sluzby/seo-optimalizace/lokalni-seo",
+        "/blog/google-business-profile-vs-firmy-cz",
+        "/blog/lokalni-seo-pro-zivnostniky-v-cr",
+        "/reseni-na-miru/automatizace-procesu"
+      ],
+      "facts": [
+        "pravidla jen z nápovědy Google Business Profile (support.google.com/business/answer/7035772) a zásad obsahu Map Google, s datem ověření",
+        "vliv recenzí na pořadí jen podle dokumentace Googlu („relevance, vzdálenost, význam“), bez čísel z blogů",
+        "automatizace žádosti po zakázce: lib/data/solution-pages.ts (automatizace-procesu), bez ceny „od“",
+        "šablony zpráv vlastní, ne převzaté"
+      ],
+      "brief": "serp/jak-ziskat-recenze-google.md",
+      "publishAt": "2026-12-20T14:00:00+01:00",
+      "notes": "Vybráno 6. 12. 2026: jediné slovo s číslem v Seznamu i v Googlu (4 tvary), slabá konkurence (jen nápověda Googlu a anglické blogy). Doplňuje existující články o lokálním SEO, hlavní slovo nemá jiný článek. Dál od poptávky, ale každý lokální podnikatel; vede na lokální SEO a automatizaci."
+    },
+    {
+      "slug": "kolik-stoji-reklama-na-facebooku",
+      "status": "schvaleno",
+      "keyword": "kolik stojí reklama na facebooku",
+      "secondaryKeywords": [
+        "reklama na facebooku cena",
+        "kolik stojí facebook reklama",
+        "facebook reklama cena",
+        "jak se platí reklama na facebooku",
+        "jak funguje reklama na facebooku"
+      ],
+      "volume": null,
+      "kd": null,
+      "source": "našeptávač Googlu 6. 12. 2026 (seo-trend-scout), brief WebSearch + WebFetch 6. 12. 2026, bez DataForSEO: hledanost a obtížnost neznámé",
+      "intent": "cenový",
+      "serpFormat": "cenový průvodce (CPC, CPM, rozpočet malé firmy, kolik poptávek za rozpočet), 2 400–3 000 slov",
+      "workingTitle": "Kolik stojí reklama na Facebooku a jaký rozpočet stačí malé firmě",
+      "category": "Marketing",
+      "targetPage": "/sluzby",
+      "interest": "marketing",
+      "outline": [
+        "Kolik stojí reklama na Facebooku (CPC, CPM)?",
+        "Jak se reklama platí?",
+        "Jaký rozpočet zvolit pro malou firmu?",
+        "Co cenu ovlivňuje?",
+        "Kolik poptávek za rozpočet čekat?",
+        "Kolik stojí správa reklamy?",
+        "Vyplatí se, nebo je lepší web a SEO?"
+      ],
+      "faq": [
+        "Jaký je minimální rozpočet na reklamu na Facebooku?",
+        "Kolik stojí jedno kliknutí?",
+        "Vyplatí se reklama malé firmě?",
+        "Kolik si účtuje správce reklam?"
+      ],
+      "internalLinks": [
+        "/sluzby",
+        "/blog/kolik-stoji-seo",
+        "/blog/proc-web-neprivadi-zakazniky",
+        "/kontakt"
+      ],
+      "facts": [
+        "lib/data/services.tsx (meta-reklamy: co správa obsahuje; cena individuální podle rozsahu a rozpočtu, v ceníku není)",
+        "lib/data/faq.ts: spravujeme reklamy na Googlu i Meta, nejlíp fungují se SEO",
+        "fakturace, DPH a minimální rozpočet jen z Meta Business Help Center s datem ověření; kurz ČNB k datu psaní",
+        "benchmarky Shopify a Influee (CPC 0,768 USD, 0,70 USD) jen s datem, zdrojem a výhradou, že jde o zahraniční průměr; rozporný přepočet Shopify nepřebírat",
+        "výpočet poptávek jen jako označený příklad, ne slib"
+      ],
+      "brief": "serp/kolik-stoji-reklama-na-facebooku.md",
+      "publishAt": "2026-12-23T14:00:00+01:00",
+      "notes": "Vybráno 6. 12. 2026: cenový dotaz s 5 tvary v Googlu, VIZEON správu Meta reklam prodává (services.tsx), ale v blogu ji zatím nic nepokrývá. Konkurence má jen USD průměry. Prodejní stránka je jen rozcestník /sluzby, proto až ve druhé polovině okna."
+    },
+    {
+      "slug": "n8n-cena",
+      "status": "schvaleno",
+      "keyword": "n8n cena",
+      "secondaryKeywords": [
+        "n8n cloud cena",
+        "n8n pricing",
+        "jak funguje n8n",
+        "zapier cena",
+        "automatizace n8n"
+      ],
+      "volume": null,
+      "kd": null,
+      "source": "našeptávač Googlu 6. 12. 2026 (seo-trend-scout), brief WebSearch + WebFetch 6. 12. 2026, bez DataForSEO: hledanost a obtížnost neznámé",
+      "intent": "cenový",
+      "serpFormat": "srovnání n8n Cloud vs. vlastní server vs. Zapier a Make s kalkulací v Kč, 1 600–2 200 slov",
+      "workingTitle": "Kolik stojí n8n: Cloud, vlastní server, nebo Zapier",
+      "category": "Automatizace",
+      "targetPage": "/reseni-na-miru/automatizace-procesu",
+      "interest": "automatizace",
+      "outline": [
+        "Je n8n zdarma?",
+        "Kolik stojí n8n Cloud?",
+        "Kolik stojí n8n na vlastním serveru?",
+        "Co se počítá jako spuštění a kolik jich malá firma spotřebuje?",
+        "n8n, nebo Zapier a Make?",
+        "Kdy automatizaci nechat postavit a spravovat?"
+      ],
+      "faq": [
+        "Je n8n zdarma?",
+        "Kolik stojí n8n Cloud?",
+        "Je lepší n8n nebo Zapier?",
+        "Kolik stojí server pro n8n?"
+      ],
+      "internalLinks": [
+        "/reseni-na-miru/automatizace-procesu",
+        "/reseni-na-miru/propojeni-systemu",
+        "/blog/chatbot-na-web-cena",
+        "/blog/crm-pro-male-firmy"
+      ],
+      "facts": [
+        "ceny a limity jen z n8n.io/pricing a docs.n8n.io v den psaní (čísla z briefu jsou z přehledů, neověřená); licence Sustainable Use License z n8n.io",
+        "ceny Zapier a Make jen z jejich oficiálních ceníků, kurz ČNB k datu psaní",
+        "lib/data/solution-pages.ts (automatizace-procesu, tech „n8n · Python“): VIZEON automatizace v n8n staví; cena až po analýze zdarma, žádné „od“",
+        "příklad spotřeby spuštění jen jako označený vlastní výpočet"
+      ],
+      "brief": "serp/n8n-cena.md",
+      "publishAt": "2026-12-25T14:00:00+01:00",
+      "notes": "Vybráno 6. 12. 2026: cenový dotaz s variantami v Googlu, česky téměř nic, a n8n je nástroj, ve kterém VIZEON automatizace staví. Výhrada briefu (úzké publikum) přijata: téma míří na firmy, které o automatizaci už uvažují, proto termín na svátek s nižší návštěvností. Odkazuje na CRM článek z 16. 12."
+    },
+    {
+      "slug": "obchodni-podminky-eshop",
+      "status": "schvaleno",
+      "keyword": "obchodní podmínky eshop vzor",
+      "secondaryKeywords": [
+        "obchodní podmínky pro eshop",
+        "všeobecné obchodní podmínky eshop vzor",
+        "eshop obchodní podmínky",
+        "obchodní podmínky eshop fyzická osoba"
+      ],
+      "volume": null,
+      "kd": null,
+      "source": "našeptávač Googlu 6. 12. 2026 (seo-trend-scout), brief WebSearch + WebFetch 6. 12. 2026, bez DataForSEO: hledanost a obtížnost neznámé",
+      "intent": "návod",
+      "serpFormat": "kontrolní seznam povinných náležitostí podle zákona s odkazem na ověřený vzor (APEK), 1 800–2 400 slov",
+      "workingTitle": "Obchodní podmínky pro e-shop: co musí obsahovat a kde vzít vzor",
+      "category": "E-shopy",
+      "targetPage": "/sluzby/tvorba-e-shopu",
+      "interest": "eshop",
+      "outline": [
+        "Musí e-shop mít obchodní podmínky?",
+        "Co musí obsahovat?",
+        "Kde je na e-shopu zveřejnit?",
+        "Stačí vzor z internetu?",
+        "Čím se liší prodej spotřebiteli a podnikateli?",
+        "Kdy zajít za advokátem?",
+        "Co dalšího e-shop ze zákona potřebuje?"
+      ],
+      "faq": [
+        "Musí e-shop mít obchodní podmínky?",
+        "Stačí vzor z internetu?",
+        "Kolik stojí obchodní podmínky od advokáta?",
+        "Hrozí za chybějící obchodní podmínky pokuta?"
+      ],
+      "internalLinks": [
+        "/sluzby/tvorba-e-shopu",
+        "/blog/kolik-stoji-e-shop",
+        "/blog/shoptet-nebo-shopify",
+        "/blog/cookies-lista-povinnost",
+        "/gdpr"
+      ],
+      "facts": [
+        "jen primární zdroje s datem ověření na zakonyprolidi.cz: zákon č. 89/2012 Sb. (občanský zákoník), zákon č. 634/1992 Sb. (o ochraně spotřebitele); čísla paragrafů ověřit před psaním",
+        "vzor APEK a materiály ČOI (coi.cz, mimosoudní řešení sporů) s odkazem a datem",
+        "výši pokut uvádět jen z textu zákona; ceny advokátů ani placených vzorů nepřebírat jako fakt",
+        "na konci výhrada, že nejde o právní poradenství; money.cz (2020) necitovat jako platný stav"
+      ],
+      "brief": "serp/obchodni-podminky-eshop.md",
+      "publishAt": "2026-12-27T14:00:00+01:00",
+      "notes": "Vybráno 6. 12. 2026: nejsilnější signál celého běhu (6 tvarů v našeptávači), nejlepší český článek má ~600 slov z roku 2020 bez paragrafů. Právní téma (YMYL): jen zákon, APEK a ČOI, redaktor ověří každé tvrzení. Stejná targetPage jako shoptet-nebo-shopify, ale o 9 dní později."
     }
   ]
 }
