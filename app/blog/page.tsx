@@ -70,7 +70,6 @@ export default function BlogPage() {
 
       <div className={cn(t.container.page, "pt-16 md:pt-24 pb-16 md:pb-24")}>
         <PageHeader
-          eyebrow="Blog"
           h1="Blog o tvorbě webů, SEO a online prezentaci"
           lead="Ceny, postupy a zkušenosti z projektů pro živnostníky a malé firmy."
         />
@@ -85,6 +84,7 @@ export default function BlogPage() {
                 href={`/blog/${post.slug}`}
                 className="group glass-panel glass-panel-hover flex flex-col p-6 md:p-8"
               >
+                {/* ne-eyebrow: kategorie na kartě článku */}
                 <p className="font-body font-medium text-[11px] uppercase tracking-[0.15em] text-[#c9a84c] mb-4">
                   {post.category}
                 </p>

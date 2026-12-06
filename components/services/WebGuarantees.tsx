@@ -22,7 +22,6 @@ export function WebGuaranteeBand() {
     <section aria-labelledby="garance" className="relative border-y border-white/[0.07] bg-[#0b0906] py-24 md:py-32">
       <div className={cn(t.container.wide, "grid items-start gap-14 lg:grid-cols-12 lg:gap-20")}>
         <div className="lg:col-span-5">
-          <p className={cn(t.eyebrow, "mb-5")}>Co vám garantujeme</p>
           <h2 id="garance" className="font-display font-light text-[46px] leading-[1.02] text-[#f0ece6] md:text-[72px]">
             Platíte za <span className="italic">výsledek,</span> ne za hodiny.
           </h2>

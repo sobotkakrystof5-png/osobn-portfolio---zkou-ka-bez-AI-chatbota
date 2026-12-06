@@ -47,7 +47,6 @@ export default function SluzbyPage() {
 
       <div className={cn(t.container.wide, "pt-16 md:pt-24 pb-16 md:pb-24")}>
         <PageHeader
-          eyebrow="Služby a ceník"
           h1="Co pro vás uděláme a za kolik."
           lead={
             <>

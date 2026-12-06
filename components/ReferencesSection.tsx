@@ -59,15 +59,6 @@ export default function ReferencesSection() {
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between mb-12 md:mb-14">
           <div>
-            <motion.p
-              variants={fadeUp}
-              initial="hidden"
-              whileInView="visible"
-              viewport={viewport}
-              className="font-mono font-normal text-[11px] uppercase tracking-[0.14em] text-[#c9a84c] mb-4"
-            >
-              Upřímně
-            </motion.p>
             <motion.h2
               variants={fadeUp}
               initial="hidden"

@@ -96,7 +96,6 @@ export default function RezervacniSystemPage() {
 
       <div className={cn(t.container.page, "pt-16 md:pt-24 pb-16 md:pb-24")}>
         <PageHeader
-          eyebrow="ZakazIQ · Rezervace"
           h1="Rezervační systém, ve kterém potvrzujete vy"
           lead="Zákazník si vybere termín na webu, přes odkaz nebo QR kód. V kalendáři se objeví jako poptávka a vy ji jedním klikem potvrdíte."
         />

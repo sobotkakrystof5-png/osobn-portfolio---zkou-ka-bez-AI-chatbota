@@ -1,9 +1,11 @@
 // Opakované class stringy vnitřních stránek. Hodnoty jsou převzaté 1:1 ze
 // stávajících oborových stránek (app/web-pro-remeslniky/page.tsx a spol.),
-// kde byla tahle trojice eyebrow/H1/lead ručně opsaná devětkrát.
+// kde byla trojice popisek/H1/lead ručně opsaná devětkrát.
 
 export const t = {
-  eyebrow:
+  // Štítek uvnitř boxu (např. „Stručná odpověď“). Nikdy nad nadpisem sekce,
+  // viz .claude/skills/bez-eyebrow.
+  label:
     "font-mono font-normal text-[11px] uppercase tracking-[0.14em] text-[#c9a84c]",
   h1: "font-display font-light text-[36px] md:text-[56px] leading-[1.1] text-[#f0ece6]",
   h2Page: "font-display font-light text-[26px] md:text-[36px] text-[#f0ece6]",

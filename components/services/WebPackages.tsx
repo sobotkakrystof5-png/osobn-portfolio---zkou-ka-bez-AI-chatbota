@@ -75,6 +75,7 @@ export function WebPackages() {
             />
           </span>
 
+          {/* ne-eyebrow: typ balíčku na kartě ceníku */}
           <p className="mt-8 border border-[#c9a84c]/25 bg-[#c9a84c]/[0.07] px-3 py-1.5 font-body font-medium text-[11px] uppercase tracking-[0.16em] text-[#c9a84c]">
             {pkg.kind}
           </p>

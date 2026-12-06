@@ -95,7 +95,6 @@ export default function CenaTvorbyWebuPage() {
       <AnalyticsTracker page="/cena-tvorby-webu" />
       <div className={cn(t.container.page, "pt-16 md:pt-24 pb-16 md:pb-24")}>
         <PageHeader
-          eyebrow="Cena webu"
           h1="Cena webu na míru."
           lead={
             <>

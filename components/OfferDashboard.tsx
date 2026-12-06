@@ -99,9 +99,6 @@ export default function OfferDashboard() {
   return (
     <section id="nabidka" className="py-24 md:py-32 bg-[#080808]" aria-labelledby="nabidka-nadpis">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
-        <motion.p variants={fadeUp} initial="hidden" whileInView="visible" viewport={viewport} className={cn(t.eyebrow, "mb-4")}>
-          Co děláme
-        </motion.p>
         <motion.h2
           id="nabidka-nadpis"
           variants={fadeUp}

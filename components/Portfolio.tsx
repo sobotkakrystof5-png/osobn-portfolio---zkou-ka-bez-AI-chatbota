@@ -182,10 +182,6 @@ export default function Portfolio() {
           <div className="mb-10 md:mb-12">
             {/* Úvod stránky se animuje v CSS (.hero-in), ne přes whileInView: je nad
                 ohybem a s framer-motion by čekal na hydrataci JS (LCP na mobilu). */}
-            <p style={heroIn(0, 45)}
-              className="hero-in font-mono font-normal text-[11px] uppercase tracking-[0.14em] text-[#c9a84c] mb-4">
-              Projekty
-            </p>
             <h1 style={heroIn(80, 45)}
               className="hero-in font-display font-light text-[40px] md:text-[64px] leading-[1.05] text-[#f0ece6] mb-5">
               Výsledky mluví za vše.

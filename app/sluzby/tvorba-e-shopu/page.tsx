@@ -81,7 +81,6 @@ export default function TvorbaEshopuPage() {
         {/* Hero: motto, cena hned nahoře a vpravo živá objednávka. */}
         <div className="grid items-center gap-14 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-16">
           <div>
-            <p className={cn(t.eyebrow, "mb-4")}>Tvorba e-shopu na míru</p>
             <h1 className="max-w-2xl font-display font-light text-[44px] leading-[1.04] text-[#f0ece6] md:text-[72px]">
               E-shop je <span className="italic">základ</span>{" "}
               <span className="whitespace-nowrap">e-commerce.</span>
@@ -116,7 +115,6 @@ export default function TvorbaEshopuPage() {
         <section aria-labelledby="jak-to-funguje-nadpis" id="jak-to-funguje" className={cn(sectionGap, "scroll-mt-24")}>
           <SectionHead
             id="jak-to-funguje-nadpis"
-            eyebrow="Jak to funguje"
             title="Cesta jedné objednávky"
             lead="Od kliknutí na Koupit po balík u dveří. Každou zastávku nastavíme za vás."
           />
@@ -126,7 +124,6 @@ export default function TvorbaEshopuPage() {
         <section aria-labelledby="cena" className={sectionGap}>
           <SectionHead
             id="cena"
-            eyebrow="Cena"
             title="Jedna cena, žádná překvapení"
             lead="Základ e-shopu za pevnou cenu. Kolik bude stát ten váš, záleží na čtyřech věcech a řekneme vám to předem."
           />
@@ -142,7 +139,6 @@ export default function TvorbaEshopuPage() {
         <section aria-labelledby="spusteni" className={sectionGap}>
           <SectionHead
             id="spusteni"
-            eyebrow="Spolupráce"
             title="Od konzultace po první objednávku"
             lead="Víte, co se děje a co přijde dál. Od prvního hovoru po e-shop, který prodává."
           />

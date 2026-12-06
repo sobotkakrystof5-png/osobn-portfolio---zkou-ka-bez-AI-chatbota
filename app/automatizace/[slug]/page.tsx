@@ -189,16 +189,11 @@ export default async function AutomationServicePage({ params }: Props) {
         {/* Hero: vlevo název a slib, vpravo 3D scéna služby. */}
         <div className="mt-8 grid items-center gap-12 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-16">
           <div>
-            <div className="mb-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-6">
-              <div className="flex flex-wrap items-center gap-3">
-                <p className={t.eyebrow}>Řešení na míru</p>
-                {page.comingSoon ? (
-                  <span className="font-body font-medium text-[10px] tracking-[0.1em] uppercase px-2.5 py-[3px] text-[#c9a84c] border border-[rgba(201,168,76,0.4)]">
-                    Připravujeme
-                  </span>
-                ) : null}
-              </div>
-            </div>
+            {page.comingSoon ? (
+              <span className="mb-4 inline-block font-body font-medium text-[10px] tracking-[0.1em] uppercase px-2.5 py-[3px] text-[#c9a84c] border border-[rgba(201,168,76,0.4)]">
+                Připravujeme
+              </span>
+            ) : null}
 
             <h1 className="max-w-2xl font-display font-light text-[44px] leading-[1.04] text-[#f0ece6] md:text-[68px]">
               {page.title}
@@ -227,7 +222,7 @@ export default async function AutomationServicePage({ params }: Props) {
             škubne (`group` + `.pain-jolt`). */}
         <Reveal className={sectionGap}>
           <section aria-labelledby="co-vas-zdrzuje">
-            <SectionHead id="co-vas-zdrzuje" eyebrow="Dnes" title="Co vás dnes zdržuje" />
+            <SectionHead id="co-vas-zdrzuje" title="Co vás dnes zdržuje" />
             <ul className="grid grid-cols-1 gap-4 lg:grid-cols-2">
               {page.pain.map((item, i) => (
                 <li
@@ -257,7 +252,6 @@ export default async function AutomationServicePage({ params }: Props) {
           <section aria-labelledby="jak-to-funguje-nadpis" id="jak-to-funguje" className="scroll-mt-24">
             <SectionHead
               id="jak-to-funguje-nadpis"
-              eyebrow="Jak to funguje"
               title="Čtyři kroky od vstupu po výsledek"
             />
             <ProcessSteps slug={page.slug} steps={page.how} />
@@ -269,7 +263,6 @@ export default async function AutomationServicePage({ params }: Props) {
           <section aria-labelledby="ukazka-nadpis" id="ukazka" className={cn(sectionGap, "scroll-mt-24")}>
             <SectionHead
               id="ukazka-nadpis"
-              eyebrow="Ukázka"
               title="Vyzkoušejte si to naživo"
               lead="Klikněte si a uvidíte, jak to vypadá v praxi."
             />
@@ -281,7 +274,7 @@ export default async function AutomationServicePage({ params }: Props) {
             firma, žádná úspora v číslech. Na kartě jen první věta. */}
         <Reveal className={sectionGap}>
           <section aria-labelledby="kde-se-to-vyplati">
-            <SectionHead id="kde-se-to-vyplati" eyebrow="Využití" title="Kde se to nejvíc vyplatí" />
+            <SectionHead id="kde-se-to-vyplati" title="Kde se to nejvíc vyplatí" />
             <div className={cn("grid grid-cols-1 gap-4 sm:grid-cols-2", useCaseCols)}>
               {page.useCases.map((useCase, i) => {
                 const wide = page.useCases.length % 2 === 1 && i === page.useCases.length - 1;
@@ -323,7 +316,7 @@ export default async function AutomationServicePage({ params }: Props) {
             v posledním řádku mezeru, pak se musí přepočítat tady. */}
         <Reveal className={sectionGap}>
           <section aria-labelledby="co-ziskate">
-            <SectionHead id="co-ziskate" eyebrow="Výsledek" title="Co získáte" />
+            <SectionHead id="co-ziskate" title="Co získáte" />
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-6">
               {page.benefits.map((benefit, i) => {
                 const featured = i === 0;
@@ -425,7 +418,6 @@ export default async function AutomationServicePage({ params }: Props) {
             vždy, takže text sedí 1:1 s FAQPage v JSON-LD. */}
         <section aria-labelledby="caste-otazky" className={cn(sectionGap, "grid gap-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-16")}>
           <div>
-            <p className={cn(t.eyebrow, "mb-4")}>Otázky</p>
             <h2 id="caste-otazky" className="font-display font-light text-[34px] leading-[1.08] text-[#f0ece6] md:text-[52px]">
               Časté otázky
             </h2>

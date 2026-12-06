@@ -67,7 +67,6 @@ export default function ObsahoveSeoPage() {
 
       <div className={cn(t.container.page, "pt-16 md:pt-24 pb-16 md:pb-24")}>
         <PageHeader
-          eyebrow="Obsahové SEO"
           h1="Obsahové SEO, které přivádí návštěvníky dlouhodobě"
           lead="Obsahové SEO znamená psát o tom, co lidé ve vašem oboru skutečně hledají, a propojit stránky tak, aby si navzájem posilovaly pozice, ne aby si konkurovaly."
         />

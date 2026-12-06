@@ -95,7 +95,6 @@ export default function ReseniNaMiruPage() {
         {/* Hero: postup místo technologií, vpravo zápis z analýzy. */}
         <div className="grid items-center gap-14 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-16">
           <div>
-            <p className={cn(t.eyebrow, "hero-in mb-4")} style={heroIn(0)}>Řešení na míru</p>
             <h1
               className="hero-in max-w-2xl font-display font-light text-[44px] leading-[1.04] text-[#f0ece6] md:text-[68px]"
               style={heroIn(60)}
@@ -124,7 +123,6 @@ export default function ReseniNaMiruPage() {
         <section aria-labelledby="bolesti-nadpis" className={sectionGap}>
           <SectionHead
             id="bolesti-nadpis"
-            eyebrow="Poznáváte se?"
             title="Kde firmy nejčastěji ztrácejí čas"
             lead="Žádná z těchhle věcí nevypadá jako problém. Dohromady vám ale berou dny každý měsíc."
           />
@@ -134,7 +132,6 @@ export default function ReseniNaMiruPage() {
         <section aria-labelledby="postup-nadpis" id="postup" className={cn(sectionGap, "scroll-mt-24")}>
           <SectionHead
             id="postup-nadpis"
-            eyebrow="Postup"
             title="Nejdřív vaše firma. Potom technologie."
             lead="Nevnucujeme hotový program. Řešení navrhujeme až podle toho, co u vás uvidíme."
           />
@@ -144,7 +141,6 @@ export default function ReseniNaMiruPage() {
         <section aria-labelledby="reseni-nadpis" className={sectionGap}>
           <SectionHead
             id="reseni-nadpis"
-            eyebrow="Co můžeme postavit"
             title="Co z analýzy obvykle vzejde"
             lead="Často jde o kombinaci. Vždy přesně podle toho, jak pracujete."
           />
@@ -154,7 +150,6 @@ export default function ReseniNaMiruPage() {
         <section aria-labelledby="rozdil-nadpis" className={sectionGap}>
           <SectionHead
             id="rozdil-nadpis"
-            eyebrow="Rozdíl"
             title="Stejná zakázka. Bez chaosu."
             lead="Přepněte si to: jak to běží dnes a jak s řešením na míru."
           />
@@ -165,7 +160,6 @@ export default function ReseniNaMiruPage() {
         <section aria-labelledby="dukaz-nadpis" className={sectionGap}>
           <div className="grid gap-10 border border-[#c9a84c]/25 bg-[#0b0b0b] p-8 md:p-12 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] lg:items-center lg:gap-16">
             <div>
-              <p className={cn(t.eyebrow, "mb-4")}>Děláme to i pro sebe</p>
               <h2 id="dukaz-nadpis" className="font-display font-light text-[32px] leading-[1.08] text-[#f0ece6] md:text-[44px]">
                 Vlastní systém ZakazIQ jsme postavili pro svůj provoz.
               </h2>
@@ -188,7 +182,6 @@ export default function ReseniNaMiruPage() {
 
         <section aria-labelledby="faq-reseni" className={cn(sectionGap, "grid gap-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-16")}>
           <div>
-            <p className={cn(t.eyebrow, "mb-4")}>Otázky</p>
             <h2 id="faq-reseni" className="font-display font-light text-[34px] leading-[1.08] text-[#f0ece6] md:text-[52px]">
               Časté otázky
             </h2>

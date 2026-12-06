@@ -33,7 +33,6 @@ export default function About() {
 
           {/* Text */}
           <motion.div variants={slideRight} className="md:col-span-3 space-y-6">
-            <p className="font-mono font-normal text-[11px] uppercase tracking-[0.14em] text-[#c9a84c]">O mně</p>
             <h1 className="font-display font-light text-[32px] md:text-[48px] leading-[1.1] text-[#f0ece6]">
               Za svou prací si stojím. Od začátku až do výsledku.
             </h1>

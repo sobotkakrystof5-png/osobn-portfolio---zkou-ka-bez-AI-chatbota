@@ -177,10 +177,6 @@ export default function HowItWorks({ variant = "page" }: { variant?: "home" | "p
     <section id="jak-to-funguje" className={cn("overflow-x-clip py-24 md:py-36", bg)} aria-label="Jak to probíhá">
       <div className="max-w-6xl mx-auto px-6 md:px-12">
         <div className="max-w-4xl md:mx-auto md:text-center">
-          <motion.p {...enter(0)}
-            className={enterClass + "font-mono font-normal text-[11px] uppercase tracking-[0.14em] text-[#c9a84c] mb-4"}>
-            Jak to probíhá
-          </motion.p>
           <Heading {...enter(80)}
             className={enterClass + "font-display font-light text-[36px] md:text-[60px] leading-[1.06] text-[#f0ece6] text-balance"}>
             Od konzultace <span className="italic">po&nbsp;spuštění.</span>
@@ -336,6 +332,7 @@ function StepRow({
         )}
       >
         <motion.div variants={textVariants} initial="hidden" whileInView="visible" viewport={viewport}>
+          {/* ne-eyebrow: číslo a štítek kroku v seznamu */}
           <p className="font-mono font-normal text-[11px] uppercase tracking-[0.14em] text-[#c9a84c] mb-3">
             Krok {step.number} <span className="text-[#c9a84c]/50">·</span> {step.tag}
           </p>

@@ -89,11 +89,11 @@ export default function TvorbaWebovychStranekPage() {
       <AnalyticsTracker page="/sluzby/tvorba-webovych-stranek" />
 
       <div className={cn(t.container.wide, "pt-16 md:pt-24")}>
-        {/* Vzhled jako PageHeader, ale H1 nese hledanou frázi (dřív byla jen
-            v eyebrow) a motto je velký odstavec. Na obrazovce se nic nemění. */}
+        {/* H1 nese hledanou frázi jen pro vyhledávače a čtečky (popisek nad
+            nadpisem jsme z webu odstranili), viditelný nadpis je motto. */}
         <div className="mb-16">
         <div>
-          <h1 className={cn(t.eyebrow, "mb-4")}>Tvorba webových stránek na míru</h1>
+          <h1 className="sr-only">Tvorba webových stránek na míru</h1>
           <p className={cn(t.h1, "mb-6 max-w-2xl")}>
             Nekupujete si web. Kupujete si <span className="italic">výsledky.</span>
           </p>
@@ -137,7 +137,6 @@ export default function TvorbaWebovychStranekPage() {
       <div className={cn(t.container.wide, "pb-16 md:pb-24")}>
         <section aria-labelledby="srovnani" className="mt-24 md:mt-32">
           <div className={sectionHead}>
-            <p className={cn(t.eyebrow, "mb-4")}>Rozdíl v praxi</p>
             <h2 id="srovnani" className={cn(t.h2Page, "max-w-3xl")}>
               AI vám udělá web za minutu. <em>Zákazníky vám nepřivede.</em>
             </h2>

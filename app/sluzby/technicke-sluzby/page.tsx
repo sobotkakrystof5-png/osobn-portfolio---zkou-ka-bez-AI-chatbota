@@ -62,7 +62,6 @@ export default function TechnickeSluzbyPage() {
 
       <div className={cn(t.container.page, "pt-16 md:pt-24 pb-16 md:pb-24")}>
         <PageHeader
-          eyebrow="Technické služby"
           h1="Technické zázemí webu, o které se nemusíte starat"
           lead="O přesměrování a přelinkování domény, DNS záznamy, bezpečnostní aktualizace nebo drobný technický zásah se postarám sám, ať se vy můžete věnovat byznysu."
         />

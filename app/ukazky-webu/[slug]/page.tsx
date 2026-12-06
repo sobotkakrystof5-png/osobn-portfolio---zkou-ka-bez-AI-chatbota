@@ -38,7 +38,6 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   };
 }
 
-const sectionLabel = "font-mono font-normal text-[11px] uppercase tracking-[0.14em] text-[#c9a84c] mb-4";
 const sectionTitle = "font-display font-light text-[32px] md:text-[44px] leading-[1.08] text-[#f0ece6]";
 
 export default async function ProjectDetailPage({ params }: { params: Promise<{ slug: string }> }) {
@@ -93,8 +92,7 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
 
           <header className="mt-10 grid gap-10 lg:grid-cols-12 lg:items-end lg:gap-14">
             <div className="lg:col-span-7">
-              <p className={t.eyebrow}>{project.kind}</p>
-              <h1 className="mt-4 mb-5 font-display font-light text-[44px] md:text-[72px] leading-[1.02] text-[#f0ece6]">
+              <h1 className="mb-5 font-display font-light text-[44px] md:text-[72px] leading-[1.02] text-[#f0ece6]">
                 {brandText(project.title, "display")}
               </h1>
               <p className="max-w-xl font-body font-normal text-[17px] md:text-[19px] leading-[1.65] text-text-secondary">
@@ -154,12 +152,11 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
         {/* O projektu a co jsme vytvořili */}
         <section className={cn(t.container.wide, "mt-24 md:mt-32 grid gap-12 lg:grid-cols-12 lg:gap-14")}>
           <div className="lg:col-span-5">
-            <p className={sectionLabel}>O projektu</p>
             <h2 className={cn(sectionTitle, "mb-6")}>Zadání a cíl</h2>
             <p className="font-body text-[16px] leading-[1.8] text-text-secondary">{project.description}</p>
           </div>
           <div className="lg:col-span-7">
-            <p className={sectionLabel}>Co jsme vytvořili</p>
+            <h2 className={cn(sectionTitle, "mb-6")}>Co jsme vytvořili</h2>
             <ul className="grid gap-px border border-white/[0.07] bg-white/[0.07] sm:grid-cols-2">
               {project.highlights.map((h, i) => (
                 <li key={h} className="flex flex-col gap-5 bg-[#080808] p-6 md:p-7">
@@ -180,7 +177,6 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
         {screens.mobile.length > 1 && (
           <section className={cn(t.container.wide, "mt-24 md:mt-32")}>
             <div className="mb-12 md:mb-16 text-center">
-              <p className={sectionLabel}>Mobilní verze</p>
               <h2 className={sectionTitle}>Stejně dobře i v telefonu.</h2>
             </div>
             <div className="relative overflow-hidden border border-white/[0.07] bg-[#0c0c0c] pt-14 pb-12 md:px-12 md:pt-24 md:pb-16">
@@ -207,7 +203,6 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
         {/* Reference klienta */}
         {quote && (
           <section className={cn(t.container.page, "mt-24 md:mt-32 text-center")}>
-            <p className={sectionLabel}>Slovo klienta</p>
             <blockquote className="font-display font-light italic text-[24px] md:text-[32px] leading-[1.4] text-[#f0ece6]">
               <span className="text-[#c9a84c]">„</span>
               {brandText(quote.quote, "display")}

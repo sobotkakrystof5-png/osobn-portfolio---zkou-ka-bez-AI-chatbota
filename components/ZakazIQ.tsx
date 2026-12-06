@@ -58,7 +58,6 @@ import { cn } from "@/lib/utils";
 
 const h2 = "font-display font-light text-[34px] leading-[1.08] text-[#f0ece6] md:text-[46px]";
 const h3 = "font-display text-[30px] font-light leading-[1.1] text-[#f0ece6] md:text-[38px]";
-const eyebrowNavy = "font-body text-[11px] font-normal uppercase tracking-[0.2em] text-[#8aaee3]";
 const sectionGap = "mt-24 md:mt-32";
 const pad = (n: number) => String(n).padStart(2, "0");
 
@@ -365,7 +364,6 @@ export default function ZakazIQ() {
 
           {/* ─── Tři přínosy ─── */}
           <Reveal className={sectionGap}>
-            <p className={cn(t.eyebrow, "mb-4")}>Admin a klientský prostor</p>
             <h2 className={cn(h2, "max-w-3xl")}>Proč s klienty pracujeme právě takhle.</h2>
             <ul className="mt-12 grid grid-cols-1 gap-5 md:grid-cols-3">
               {PILLARS.map((p, i) => (
@@ -474,7 +472,6 @@ export default function ZakazIQ() {
 
           {/* ─── Fakta, ne sliby ─── */}
           <Reveal className="mt-16 md:mt-24">
-            <p className={cn(eyebrowNavy, "mb-5")}>Fakta, ne sliby</p>
             <ul className="grid grid-cols-2 gap-px overflow-hidden rounded-[24px] border border-[#1b3868] bg-[#1b3868] lg:grid-cols-4">
               {ZAKAZIQ_PROOF.map((p) => (
                 <li key={p.label} className="bg-[#0a152b] p-6 md:p-8">
@@ -495,7 +492,6 @@ export default function ZakazIQ() {
 
           {/* ─── Zrcadlo ─── */}
           <Reveal className={sectionGap}>
-            <p className={cn(eyebrowNavy, "mb-4")}>Znáte to od nás</p>
             <h2 className={cn(h2, "max-w-3xl")}>Co zažijete u nás, mohou mít vaši zákazníci u vás.</h2>
             <div className="mt-10">
               <div className="hidden grid-cols-[1fr_56px_1fr] gap-6 px-6 pb-3 md:grid">
@@ -530,7 +526,6 @@ export default function ZakazIQ() {
           {/* ─── Funkce ─── */}
           <Reveal className={sectionGap}>
             <div id="funkce" className="scroll-mt-28">
-              <p className={cn(eyebrowNavy, "mb-4")}>Funkce</p>
               <h2 className={cn(h2, "max-w-3xl")}>Devět věcí, jedna aplikace.</h2>
               <p className={cn(t.body, "mt-4 max-w-2xl")}>
                 Jedna poptávka vede k termínu, k zákazníkovi a po zaplacení k příjmu. Nic se nepřepisuje ručně.
@@ -553,7 +548,6 @@ export default function ZakazIQ() {
               Příběh, čtyři přehledy a řetěz web → systém → služba: ZakazIqOwnStory. */}
           <Reveal className={sectionGap}>
             <div id="dukaz" className="scroll-mt-28">
-              <p className={cn(eyebrowNavy, "mb-4")}>Náš příběh</p>
               <h2 className={cn(h2, "max-w-3xl")}>Vzniklo z našeho vlastního chaosu.</h2>
               <p className={cn(t.body, "mt-4 max-w-2xl")}>
                 Nejdřív jsme ZakazIQ postavili pro sebe. Dnes ho dáváme svým klientům jako klientský prostor
@@ -621,7 +615,6 @@ export default function ZakazIQ() {
 
           {/* ─── Napojení webu ─── */}
           <Reveal className={sectionGap}>
-            <p className={cn(eyebrowNavy, "mb-4")}>Napojení</p>
             <h2 className={cn(h2, "max-w-3xl")}>Web vám postavíme a rovnou napojíme.</h2>
             <p className={cn(t.body, "mt-4 max-w-2xl")}>Tři cesty, vyberete tu, která sedí vašemu webu.</p>
             <ul className="mt-10 grid grid-cols-1 gap-4 md:grid-cols-3">
@@ -661,7 +654,6 @@ export default function ZakazIQ() {
           >
             <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center">
               <div className="lg:col-span-7">
-                <p className={cn(eyebrowNavy, "mb-4 text-[#b8ceef]")}>Spouštíme s prvními firmami</p>
                 <p className="font-display text-[34px] font-light leading-[1.08] text-white md:text-[46px]">
                   Buďte mezi prvními, kdo má poptávky v kalendáři.
                 </p>
@@ -689,7 +681,6 @@ export default function ZakazIQ() {
           <Reveal className={cn(sectionGap, zqCard, "overflow-hidden")}>
             <div id="cena" className="grid scroll-mt-28 grid-cols-1 lg:grid-cols-2">
               <div className="p-8 md:p-12">
-                <p className={cn(eyebrowNavy, "mb-4")}>Cena</p>
                 <h2 className={h2}>Všechny funkce za jednu cenu.</h2>
                 <p className="mt-8 flex items-baseline gap-3">
                   <span className="font-display text-[88px] font-light leading-none lining-nums text-white md:text-[112px]">
