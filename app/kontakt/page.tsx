@@ -50,14 +50,14 @@ export default function KontaktPage() {
   return (
     <PageShell jsonLd={jsonLd}>
       <AnalyticsTracker page="/kontakt" />
-      <Contact />
-
-      <div className={cn(t.container.page, "pb-16 md:pb-24")}>
-        <WhoYouTalkTo />
-        <Link href="/" className={cn(t.backLink, "mt-12 inline-block")}>
-          ← Zpět na hlavní stránku
-        </Link>
-      </div>
+      <Contact
+        aside={<WhoYouTalkTo />}
+        footer={
+          <Link href="/" className={cn(t.backLink, "mt-20 inline-block md:mt-28")}>
+            ← Zpět na hlavní stránku
+          </Link>
+        }
+      />
     </PageShell>
   );
 }

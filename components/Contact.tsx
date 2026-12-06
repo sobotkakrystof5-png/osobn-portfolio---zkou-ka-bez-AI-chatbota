@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import type { ReactNode } from "react";
 import { Mail } from "lucide-react";
 import { fadeUp, slideLeft, slideRight, stagger, viewport } from "@/lib/animations";
 import LeadForm from "@/components/LeadForm";
@@ -16,7 +17,17 @@ function InstagramIcon({ size = 16, className }: { size?: number; className?: st
   );
 }
 
-export default function Contact({ headingLevel = "h1" }: { headingLevel?: "h1" | "h2" }) {
+export default function Contact({
+  headingLevel = "h1",
+  aside,
+  footer,
+}: {
+  headingLevel?: "h1" | "h2";
+  /** Obsah pod slibem v pravém sloupci (na /kontakt blok „S kým mluvíte“). */
+  aside?: ReactNode;
+  /** Obsah pod mřížkou, uvnitř sekce (na /kontakt odkaz zpět). */
+  footer?: ReactNode;
+}) {
   const Heading = motion[headingLevel];
 
   return (
@@ -55,9 +66,11 @@ export default function Contact({ headingLevel = "h1" }: { headingLevel?: "h1" |
                   <span className="text-text-secondary">Hovor navrhneme ve dvou termínech.</span>
                 </p>
               </div>
+              {aside}
             </div>
           </motion.div>
         </motion.div>
+        {footer}
       </div>
     </section>
   );
