@@ -12,7 +12,7 @@ import { cn } from "@/lib/utils";
 export function AnswerBox({ answer }: { answer: string }) {
   return (
     <aside aria-label="Stručná odpověď" className="glass-panel mb-10 p-5 md:p-7">
-      <p className={cn(t.eyebrow, "mb-3")}>Stručná odpověď</p>
+      <p className={cn(t.label, "mb-3")}>Stručná odpověď</p>
       <p className="font-body text-[16px] leading-[1.75] text-[#f0ece6] md:text-[17px]">
         {brandText(answer)}
       </p>

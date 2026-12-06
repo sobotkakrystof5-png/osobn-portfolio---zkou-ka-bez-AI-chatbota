@@ -53,6 +53,7 @@ export function MaintenancePlan() {
       <div className="relative border border-[#c9a84c]/45 bg-[#120f09] px-7 pb-9 pt-10 md:px-10">
         <span aria-hidden="true" className="absolute inset-x-0 top-0 h-[3px] bg-[#c9a84c]" />
 
+        {/* ne-eyebrow: typ tarifu na kartě ceníku */}
         <p className="inline-block border border-[#c9a84c]/25 bg-[#c9a84c]/[0.07] px-3 py-1.5 font-body font-medium text-[11px] uppercase tracking-[0.16em] text-[#c9a84c]">
           Měsíční paušál
         </p>

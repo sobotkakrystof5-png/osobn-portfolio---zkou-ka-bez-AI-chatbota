@@ -79,6 +79,13 @@ anti-slop pravidla a kontrolu screenshotů, **ne** na výběr identity: `draw.mj
 ani písma. Identita VIZEON (Archivo + Chivo Mono, logo v Cormorantu, krémová `#f0ece6`, tmavé pozadí, pravidlo značek výše)
 je pevně daná. Fotky ze skillu (picsum, archivy) na produkční web jen se souhlasem.
 
+# Bez eyebrow
+
+Nad nadpisy sekcí a stránek nejsou drobné verzálkové popisky („ŘEŠENÍ NA MÍRU“, „POSTUP“
+zlatě v monu nad H1/H2). Majitel je 12/2026 z webu odstranil jako typický znak webů od AI a
+nepřidávají se zpět. Pravidla, výjimky (štítky v kartách) a postup: skill `bez-eyebrow`
+(`.claude/skills/bez-eyebrow/`). Kontrola: `node .claude/skills/bez-eyebrow/scripts/najdi.mjs`.
+
 # n8n-MCP — instrukce pro tento projekt
 
 Tento projekt má nakonfigurovaný [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) server (viz `.mcp.json`) —

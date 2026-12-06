@@ -35,7 +35,6 @@ export default function PodminkyPage() {
 
       {/* Content */}
       <main className="max-w-4xl mx-auto px-6 md:px-12 py-16 md:py-24">
-        {/* Page label */}
         <h1 className="font-display font-light text-[36px] md:text-[56px] leading-[1.1] text-[#f0ece6] mb-3">
           Obchodní podmínky
         </h1>

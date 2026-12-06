@@ -2,7 +2,7 @@ import { t } from "@/lib/ui";
 import { cn } from "@/lib/utils";
 
 // Hlavička sekce na stránkách služeb (E-shopy, Automatizace a její
-// podstránky): velký nadpis v Cormorantu a volitelně jedna věta.
+// podstránky): velký nadpis a volitelně jedna věta.
 export function SectionHead({ id, title, lead }: { id: string; title: string; lead?: string }) {
   return (
     <div className="mb-12 md:mb-16">
