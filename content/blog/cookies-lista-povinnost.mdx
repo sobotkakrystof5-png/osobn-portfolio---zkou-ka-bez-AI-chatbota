@@ -1,0 +1,122 @@
+---
+title: "Je cookies lišta povinná? Co platí pro malý web a e-shop"
+seoTitle: "Cookies lišta: povinnost pro malý web a e-shop"
+description: "Cookies lišta a povinnost souhlasu podle zákona a ÚOOÚ: kdy ji web musí mít, jak má vypadat, co spouštět až po souhlasu a kontrolní seznam."
+excerpt: "Starší články na internetu si odporují. Shrnujeme, co k cookies lištám říká zákon a Úřad pro ochranu osobních údajů, a jak má lišta na malém webu a e-shopu vypadat."
+keyword: "cookies lišta povinnost"
+secondaryKeywords: ["cookies lišta", "je cookies lišta povinná", "cookies lišta zdarma", "cookies lišta wordpress"]
+category: "Weby"
+date: "2026-12-13"
+publishAt: "2026-12-13T14:00:00+01:00"
+targetPage: "/sluzby/tvorba-webu-pro-firmy"
+interest: "proverka"
+answer: "Cookies lišta je povinná, když web používá cookies, které nejsou nutné pro jeho provoz, typicky Google Analytics, Meta Pixel nebo reklamní nástroje. Od 1. 1. 2022 je pro ně podle zákona o elektronických komunikacích potřeba předem prokazatelný souhlas. Web jen s technickými cookies lištu mít nemusí, informovat o cookies ale musí vždy."
+takeaways:
+  - "Od 1. 1. 2022 platí v Česku pro nepovinné cookies princip opt-in: bez aktivního souhlasu se nesmí spustit."
+  - "Web, který používá jen technické cookies (košík, přihlášení, uložení volby), cookies lištu mít nemusí. Informace o cookies ale zveřejnit musí."
+  - "Tlačítko Odmítnout má být ve stejné vrstvě lišty jako Přijmout. Zavření lišty křížkem ani prohlížení webu není souhlas."
+  - "Google Consent Mode souhlas nezískává, jen podle něj upravuje chování značek Googlu. Lištu potřebujete i s ním."
+  - "ÚOOÚ za chybné cookies ukládá pokuty. Pravomocné pokuty za cookies dosáhly podle úřadu do června 2024 zhruba 2 milionů Kč."
+faq:
+  - q: "Je cookies lišta povinná?"
+    a: "Ano, pokud web používá cookies pro analytiku, marketing nebo reklamu. Pro ty je od 1. 1. 2022 potřeba předem prokazatelný souhlas návštěvníka a lišta je obvyklý způsob, jak ho získat. Web jen s technickými cookies lištu nepotřebuje."
+  - q: "Kdy cookies lištu nepotřebuji?"
+    a: "Když web používá jen technické cookies, které jsou nutné pro jeho chod, například pro košík, přihlášení nebo uložení jazyka. Tak to uvádí i Úřad pro ochranu osobních údajů ve svých otázkách a odpovědích. Návštěvníky ale i tak musíte o cookies informovat, třeba na stránce o zpracování osobních údajů."
+  - q: "Co když návštěvník cookies odmítne?"
+    a: "Web musí fungovat dál a nepovinné cookies se nesmí spustit. Nemůžete mu zakázat přístup na web ani ho lištou blokovat. Analytika pak o jeho návštěvě nic neuloží, což je cena za dodržení pravidel."
+  - q: "Stačí cookies lišta z generátoru nebo pluginu zdarma?"
+    a: "Může stačit, ale jen když je správně nastavená. Za souhlas odpovídá provozovatel webu, ne autor pluginu. Ověřte, že tlačítko Odmítnout je hned vedle Přijmout, že se měřicí kódy před souhlasem opravdu nenačtou a že seznam cookies odpovídá skutečnosti."
+---
+
+Cookies lišta a povinnost souhlasu patří k tématům, kde si články na internetu odporují. Některé starší texty z let 2020 a 2021 tvrdí, že lišta povinná není. To dnes neplatí: od 1. ledna 2022 potřebuje web pro nepovinné cookies předem prokazatelný souhlas návštěvníka. Níže shrnujeme, co říká zákon a Úřad pro ochranu osobních údajů (ÚOOÚ), jak má lišta vypadat, co spouštět až po souhlasu a jak svůj web zkontrolovat.
+
+Zákon, materiály ÚOOÚ, dokumentaci Googlu a stav evropských změn jsme ověřili 9. 12. 2026. Článek je praktický přehled pro provozovatele webu, ne právní poradenství.
+
+## Je cookies lišta povinná?
+
+Ano, pokud web ukládá do zařízení návštěvníka cookies, které nejsou nutné pro jeho chod. Pravidlo vychází z [§ 89 odst. 3 zákona č. 127/2005 Sb.](https://www.zakonyprolidi.cz/cs/2005-127) o elektronických komunikacích.
+
+Podle něj musí každý, kdo ukládá údaje do koncového zařízení uživatele nebo k nim přistupuje, získat od uživatele předem prokazatelný souhlas s rozsahem a účelem zpracování. Výjimku mají jen údaje nutné k přenosu zprávy a ke službě, kterou si uživatel výslovně vyžádal.
+
+ÚOOÚ ve [své prezentaci o praxi v oblasti cookies](https://uoou.gov.cz/media/seminare-uoou/prezentace/2024-06-12-p04-praxe-uoou-v-oblasti-cookies.pdf) z června 2024 píše, že novela zákona s účinností od 1. 1. 2022 odstranila nejasnosti. Platí princip opt-in: osobní údaje návštěvníků jen s jejich prokazatelným souhlasem. Dřívější výklad, že stačí nastavení prohlížeče a možnost cookies odmítnout dodatečně, skončil.
+
+Zákon přitom nemluví o „liště“. Mluví o souhlasu. Lišta je jen nejběžnější způsob, jak ho na webu získat a později doložit.
+
+## Které cookies souhlas nepotřebují?
+
+Souhlas nepotřebují technické cookies, tedy ty nezbytné pro správný chod webu. Všechno ostatní, co slouží ke statistice, analýze nebo marketingu, ÚOOÚ označuje jako netechnické cookies a ty se smí spustit až po souhlasu.
+
+| Typ | Příklady | Souhlas |
+|---|---|---|
+| Technické | obsah košíku v e-shopu, přihlášení, uložení volby z cookies lišty | ne |
+| Analytické | Google Analytics 4, Microsoft Clarity, mapy kliknutí | ano |
+| Marketingové a reklamní | Meta Pixel, remarketing Google Ads, Sklik retargeting | ano |
+| Obsah třetích stran | vložené video nebo mapa, pokud ukládají vlastní cookies | ano, pokud nejde o nutnou funkci |
+
+Pozor na dvě věci. Pravidlo se netýká jen souborů cookies. ÚOOÚ v [otázkách a odpovědích o cookies](https://uoou.gov.cz/verejnost/qa-otazky-a-odpovedi/cookies) výslovně zahrnuje i podobné technologie, například objekty v místním úložišti prohlížeče (localStorage), protože zákon mluví obecně o ukládání údajů do zařízení. A rozhoduje účel, ne název nástroje: když analytický skript tvrdí, že je „nezbytný“, ÚOOÚ při kontrole posuzuje, jestli je pro chod stránek opravdu potřeba.
+
+Web, který má jen technické cookies, lištu mít nemusí. ÚOOÚ to říká přímo: „Pokud užíváte pouze technická cookies, nemusíte mít cookies lištu.“ Informační povinnost tím ale nemizí: návštěvník se musí dozvědět, kdo cookies zpracovává, k čemu a jak dlouho, a jaká má práva. Obvykle to řeší stránka o zpracování osobních údajů, jako je třeba [naše stránka GDPR](/gdpr).
+
+## Jak má cookies lišta vypadat?
+
+Lišta musí nabídnout souhlas i odmítnutí stejně snadno a nesmí návštěvníka do souhlasu tlačit. ÚOOÚ k tomu ve svých otázkách a odpovědích a v prezentaci uvádí konkrétní požadavky:
+
+1. Tlačítka pro souhlas a nesouhlas jsou ve stejné vrstvě lišty. Nejlépe obě hned v první vrstvě. Tlačítko Souhlasím by podle úřadu nemělo být výrazně větší ani výrazně barevnější než Odmítám.
+2. Žádná předem zaškrtnutá políčka. Ta souhlasem nejsou, k čemuž došel i Soudní dvůr EU ve věci Planet49 (C-673/17).
+3. Zavření lišty křížkem ani další prohlížení webu není souhlas. Souhlas vyžaduje aktivní úkon, například kliknutí na tlačítko.
+4. Lišta nesmí blokovat web. Návštěvník musí stránku používat, i když zatím nic nezvolil.
+5. Přístup na web nesmí být podmíněný souhlasem (takzvaná cookie wall).
+6. Odvolat souhlas musí být stejně snadné jako ho udělit. V praxi to řeší odkaz nebo tlačítko Nastavení cookies, typicky v patičce, který lištu znovu otevře.
+7. Kdo souhlas odmítl, toho se podle ÚOOÚ nemáte znovu ptát dřív než za 6 měsíců. Dřív jen tehdy, když se podstatně změní účely nebo nástroje.
+
+Mezi častými prohřešky ÚOOÚ ve své prezentaci jmenuje netechnické cookies spuštěné bez souhlasu, souhlas bez dostatečných informací a neúplný nebo cizojazyčný seznam cookies. V jednom ze svých rozhodnutí řešil i lištu, která nabízela v první vrstvě jen Povolit všechny a Upravit, zatímco Odmítnout schovala do druhé.
+
+## Co spouštět až po souhlasu (GA4, Meta Pixel, Consent Mode)?
+
+Až po souhlasu se smí spustit všechno, co ukládá netechnické cookies: Google Analytics 4, Meta Pixel, remarketing, mapy kliknutí a podobné nástroje. V praxi to znamená, že kód nástroje se do stránky buď vůbec nenačte, nebo se spustí v režimu bez cookies.
+
+U nástrojů Googlu se k tomu používá Consent Mode. Podle [dokumentace Googlu](https://developers.google.com/tag-platform/security/concepts/consent-mode) ale Consent Mode souhlas nezískává. Jen podle volby návštěvníka upravuje chování značek Googlu. Získat souhlas je povinnost provozovatele webu, takže lištu potřebujete i s ním. Google rozlišuje dvě varianty:
+
+| | Základní Consent Mode | Pokročilý Consent Mode |
+|---|---|---|
+| Před volbou v liště | značky Googlu se nenačtou | značky se načtou s výchozím stavem „odmítnuto“ |
+| Po odmítnutí | žádná data do Googlu | značky posílají pingy bez cookies |
+| Po souhlasu | plné měření | plné měření |
+
+Která varianta je pro váš web vhodná, záleží na tom, jak posuzujete i pingy bez cookies. Konzervativnější je základní režim, kde se před souhlasem nenačte nic.
+
+Meta Pixel slouží k měření reklam a cílení, je to tedy marketingový nástroj a patří za souhlas. Častá chyba e-shopů: pixel je vložený napevno v šabloně nebo přes plugin a spouští se hned, bez ohledu na to, co návštěvník zvolil v liště. Lišta pak vypadá správně, ale nic neblokuje.
+
+## Hrozí za chybnou lištu sankce?
+
+Ano. Dozor nad cookies vykonává ÚOOÚ. Provozovatelům webů nařizuje nápravu a ukládá pokuty.
+
+Pravomocné pokuty za cookies podle prezentace ÚOOÚ z června 2024 činily dohromady zhruba 2 miliony Kč. Výši pokuty úřad počítá podle pokynů Evropského sboru pro ochranu osobních údajů, záleží tedy na závažnosti a okolnostech, ne na pevném sazebníku. ÚOOÚ při šetření prochází podobu lišty, informace o cookies i to, jestli jsou „technické“ cookies opravdu nezbytné.
+
+Kromě pokuty hrozí i praktický problém: analytická data nasbíraná bez souhlasu nejsou spolehlivá, protože zahrnují lidi, kteří by měření odmítli.
+
+## Chystá se změna pravidel?
+
+Chystá, ale k 9. 12. 2026 není nic schválené a platí pravidla popsaná výše. Evropská komise v listopadu 2025 navrhla balík změn nazvaný digitální omnibus, který mimo jiné upravuje pravidla pro cookies.
+
+[Rada EU 21. 10. 2026 schválila svůj vyjednávací mandát](https://www.consilium.europa.eu/en/press/press-releases/2026/10/21/digital-rulebook-council-agrees-position-to-simplify-data-protection-privacy-and-cyber-reporting-rules/). Podle tiskové zprávy rozšiřuje okruh účelů, pro které nebude souhlas potřeba, například měření návštěvnosti, a má tak ubýt cookies lišt. Evropský parlament ale svou pozici zatím nepřijal a jednání mezi institucemi teprve začnou. Jaké výjimky nakonec projdou a od kdy budou platit, se neví.
+
+Lištu tedy kvůli omnibusu nerušte. Pokud změny projdou, upraví se její nastavení, ne povinnost řídit se pravidly.
+
+## Kontrolní seznam pro malý web
+
+Kontrolu zvládnete za půl hodiny sami. Stačí prohlížeč na počítači a jeho vývojářské nástroje (klávesa F12, záložka Application nebo Úložiště).
+
+1. Otevřete web v anonymním okně. Bez kliknutí na cokoli se podívejte do seznamu cookies a místního úložiště. Najdete tam `_ga`, `_fbp` nebo jiné měřicí cookies? Pak se spouštějí před souhlasem.
+2. Zkontrolujte, že lišta má Přijmout i Odmítnout v první vrstvě a že tlačítka vypadají podobně.
+3. Klikněte na Odmítnout, obnovte stránku a znovu se podívejte do cookies. Měřicí cookies tam být nesmí.
+4. Zavřete lištu křížkem, pokud ho má, a ověřte, že se nic nespustilo.
+5. Najděte v patičce odkaz, který lištu znovu otevře.
+6. Projděte stránku o cookies nebo zpracování osobních údajů. Je česky, uvádí všechny nástroje, účel a dobu uložení?
+7. Pokud máte e-shop, zkuste projít košík s odmítnutými cookies. Nákup musí fungovat.
+
+U WordPressu a hotových e-shopových platforem bývá chyba nejčastěji v kombinaci pluginů: lišta od jednoho dodavatele, měřicí kód vložený jiným pluginem nebo přímo v šabloně. Cookies lišta zdarma z generátoru může fungovat dobře, ale odpovědnost za souhlas nese provozovatel webu, ne autor pluginu.
+
+U nového webu je jednodušší vyřešit lištu a měření rovnou při stavbě než je dodatečně skládat z pluginů. Jak firemní web stavíme, popisuje stránka [tvorba webu pro firmy](/sluzby/tvorba-webu-pro-firmy). Pokud tápete, co váš současný web spouští, projdeme to při prověrce webu zdarma spolu s dalšími technickými vadami, které řeší [technické SEO](/sluzby/seo-optimalizace/technicke-seo). Proč může web ztrácet poptávky i z jiných důvodů, rozebírá článek [proč web nepřivádí zákazníky](/blog/proc-web-neprivadi-zakazniky).
+
+Tento článek shrnuje veřejně dostupné materiály ÚOOÚ a znění zákona k datu ověření. Nejde o právní poradenství. U složitějšího zpracování dat, například u velkého e-shopu s mnoha reklamními nástroji, se poraďte s advokátem.
