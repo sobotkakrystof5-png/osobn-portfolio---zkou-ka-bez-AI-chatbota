@@ -33,7 +33,7 @@ const BOTS: Record<string, string[]> = {
   CommonCrawl: ["CCBot"],
 };
 
-const disallow = ["/api/", "/admin", "/admin-setup", "/md/"];
+const disallow = ["/api/", "/md/"];
 
 export default function robots(): MetadataRoute.Robots {
   return {
