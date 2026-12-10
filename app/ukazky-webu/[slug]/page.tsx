@@ -92,7 +92,7 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
 
           <header className="mt-10 grid gap-10 lg:grid-cols-12 lg:items-end lg:gap-14">
             <div className="lg:col-span-7">
-              <h1 className="mt-4 mb-5 font-display font-light text-[44px] md:text-[72px] leading-[1.02] text-[#f0ece6]">
+              <h1 className="mb-5 font-display font-light text-[44px] md:text-[72px] leading-[1.02] text-[#f0ece6]">
                 {brandText(project.title, "display")}
               </h1>
               <p className="max-w-xl font-body font-normal text-[17px] md:text-[19px] leading-[1.65] text-text-secondary">
@@ -156,6 +156,7 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
             <p className="font-body text-[16px] leading-[1.8] text-text-secondary">{project.description}</p>
           </div>
           <div className="lg:col-span-7">
+            <h2 className={cn(sectionTitle, "mb-6")}>Co jsme vytvořili</h2>
             <ul className="grid gap-px border border-white/[0.07] bg-white/[0.07] sm:grid-cols-2">
               {project.highlights.map((h, i) => (
                 <li key={h} className="flex flex-col gap-5 bg-[#080808] p-6 md:p-7">

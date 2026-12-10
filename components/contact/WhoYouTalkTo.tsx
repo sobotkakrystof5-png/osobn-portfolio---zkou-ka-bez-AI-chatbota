@@ -3,7 +3,6 @@ import Link from "next/link";
 import { FileText, LayoutGrid } from "lucide-react";
 import { Vizeon } from "@/components/brand/BrandName";
 import { t } from "@/lib/ui";
-import { cn } from "@/lib/utils";
 
 // Blok „S kým mluvíte“ na /kontakt. Je to indexovatelné místo, kde je autor
 // blogu a zakladatel (Person #founder v layout JSON-LD má url sem), protože
@@ -18,8 +17,6 @@ export function WhoYouTalkTo() {
       aria-labelledby="s-kym-mluvite-nadpis"
       className="scroll-mt-28 border-t border-[#c9a84c]/20 pt-7"
     >
-      <p className={cn(t.eyebrow, "mb-5")}>S kým mluvíte</p>
-
       <div className="flex items-center gap-4">
         <span className="relative h-16 w-16 shrink-0 overflow-hidden rounded-full border border-[#c9a84c]/40">
           <Image

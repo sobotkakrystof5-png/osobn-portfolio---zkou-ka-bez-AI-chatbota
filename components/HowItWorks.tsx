@@ -332,6 +332,7 @@ function StepRow({
         )}
       >
         <motion.div variants={textVariants} initial="hidden" whileInView="visible" viewport={viewport}>
+          {/* ne-eyebrow: číslo a štítek kroku v seznamu */}
           <p className="font-mono font-normal text-[11px] uppercase tracking-[0.14em] text-[#c9a84c] mb-3">
             Krok {step.number} <span className="text-[#c9a84c]/50">·</span> {step.tag}
           </p>

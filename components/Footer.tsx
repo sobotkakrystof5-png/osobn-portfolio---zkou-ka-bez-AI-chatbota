@@ -46,7 +46,7 @@ export default function Footer() {
 
           {/* Navigation */}
           <Reveal>
-            <p className="font-mono font-normal text-[10px] uppercase tracking-[0.14em] text-[#c9a84c] mb-5">Navigace</p>
+            <p className="font-body font-medium text-[14px] text-[#f0ece6] mb-5">Navigace</p>
             <nav className="flex flex-col gap-3" aria-label="Patičková navigace">
               {FOOTER_LINKS.map((link) => (
                 <Link
@@ -63,7 +63,7 @@ export default function Footer() {
 
           {/* Řešení na míru */}
           <Reveal>
-            <p className="font-mono font-normal text-[10px] uppercase tracking-[0.14em] text-[#c9a84c] mb-5">Řešení na míru</p>
+            <p className="font-body font-medium text-[14px] text-[#f0ece6] mb-5">Řešení na míru</p>
             <nav className="flex flex-col gap-3" aria-label="Řešení na míru">
               {FOOTER_SOLUTIONS.map((link) => (
                 <Link
@@ -79,7 +79,7 @@ export default function Footer() {
 
           {/* Contact */}
           <Reveal>
-            <p className="font-mono font-normal text-[10px] uppercase tracking-[0.14em] text-[#c9a84c] mb-5">Kontakt</p>
+            <p className="font-body font-medium text-[14px] text-[#f0ece6] mb-5">Kontakt</p>
             <div className="flex flex-col gap-4">
               <a href="mailto:info@vizeon.cz" className="flex items-center gap-3 group" aria-label="Email">
                 <Mail size={13} className="text-[#c9a84c] shrink-0" />
