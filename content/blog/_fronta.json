@@ -272,17 +272,21 @@
       "internalLinks": [
         "/reseni-na-miru",
         "/reseni-na-miru/automatizace-procesu",
-        "/automatizace/ai-agenti",
+        "/reseni-na-miru/propojeni-systemu",
+        "/blog/n8n-cena",
+        "/blog/crm-pro-male-firmy",
+        "/blog/evidence-dochazky-excel",
         "/blog/chatbot-na-web-cena"
       ],
       "facts": [
         "cenu automatizace v článku neuvádět: řešení na míru se oceňuje až v nabídce po konzultaci (pevná cena balíčku neplatí; ceny uvádět jen u nástrojů Make, Zapier, n8n)",
         "realizuje VIZEON jako řešení na míru (lib/data/pricing.ts, kategorie Řešení na míru)",
-        "případy použití v lib/data/automation-pages.ts (automatizace-procesu, ai-agenti)",
+        "případy použití v lib/data/solution-pages.ts (automatizace-procesu, propojeni-systemu) a app/reseni-na-miru/page.tsx: přijdeme, zdarma analyzujeme, postavíme",
         "ceny Make, Zapier, n8n jen z oficiálních ceníků s datem ověření; dotace pro MSP zmínit jen po ověření na oficiálním webu ministerstva"
       ],
-      "publishAt": "2026-11-29T14:00:00+01:00",
-      "notes": "Vybráno 22. 11. 2026: „automatizace pro firmy“ v našeptávači, české zdroje řídké (vendor FlowHunt v USD, chybný výpočet návratnosti), mezera v příkladech z řemesel a služeb a v českých nástrojích (Fakturoid, iDoklad, Pohoda). Prodejní stránka /reseni-na-miru bez ceny (cena až v nabídce). Slovo „automatizace fakturace“ nechávám na samostatný článek."
+      "publishAt": "2027-01-06T14:00:00+01:00",
+      "notes": "Vybráno 22. 11. 2026: „automatizace pro firmy“ v našeptávači, české zdroje řídké (vendor FlowHunt v USD, chybný výpočet návratnosti), mezera v příkladech z řemesel a služeb a v českých nástrojích (Fakturoid, iDoklad, Pohoda). Prodejní stránka /reseni-na-miru bez ceny (cena až v nabídce). Slovo „automatizace fakturace“ nechávám na samostatný článek. | 14. 12. 2026 (strateg): přeplánováno z 29. 11. na st 6. 1. Článek v content/blog chybí, PR ani větev blog/automatizace-pro-male-firmy neexistuje (posudek 25. 11. SCHVÁLENO zůstal, článek se nesloučil), a s minulým termínem ho blog-write už nikdy nevybere. Téma má pořád nejbližší vazbu na poptávku řešení na míru. Odkaz /automatizace/ai-agenti nahrazen podstránkami /reseni-na-miru (staré podstránky jsou jen pro vyhledávače); odkazuje na n8n-cena (25. 12.) a evidence-dochazky-excel (1. 1.).",
+      "brief": "serp/automatizace-pro-male-firmy.md"
     },
     {
       "slug": "chatbot-na-web-cena",
@@ -332,14 +336,18 @@
     },
     {
       "slug": "jak-napsat-texty-na-web",
-      "status": "navrh",
+      "status": "schvaleno",
       "keyword": "jak napsat texty na web",
-      "secondaryKeywords": [],
+      "secondaryKeywords": [
+        "texty na web",
+        "jak psát texty na web",
+        "jak psát web"
+      ],
       "volume": null,
       "kd": null,
-      "source": "návrh 22. 11. 2026, ověřit v Ahrefs",
+      "source": "návrh 22. 11. 2026, brief WebSearch + WebFetch 23. 11. 2026, bez DataForSEO: hledanost a obtížnost neznámé, v našeptávači jen slabé tvary",
       "intent": "návod",
-      "serpFormat": null,
+      "serpFormat": "aktuální návod s příklady před a po (úvodní stránka, služby, ceny, reference), 1 600–2 200 slov; výsledky jsou staré články kolem roku 2012 a knihy",
       "workingTitle": "Jak napsat texty na web, aby z nich chodily poptávky",
       "category": "SEO",
       "targetPage": "/sluzby/seo-optimalizace/obsahove-seo",
@@ -348,7 +356,8 @@
         "Co musí být na úvodní stránce?",
         "Jak psát, aby rozuměl Google i zákazník?",
         "Kolik textu je dost?",
-        "Jak psát ceny a reference?",
+        "Jak psát o cenách a referencích?",
+        "Můžu texty napsat přes AI?",
         "Jak text otestovat?"
       ],
       "faq": [
@@ -358,13 +367,19 @@
       ],
       "internalLinks": [
         "/sluzby/seo-optimalizace/obsahove-seo",
+        "/blog/proc-web-neprivadi-zakazniky",
         "/blog/lokalni-seo-pro-zivnostniky-v-cr",
-        "/blog/jak-poznat-kvalitni-web-pro-remeslnika"
+        "/blog/jak-poznat-kvalitni-web-pro-remeslnika",
+        "/blog/kolik-stoji-seo"
       ],
-      "facts": [],
+      "facts": [
+        "žádná čísla o konverzích bez zdroje; doporučení Googlu k obsahu jen z developers.google.com (užitečný obsah tvořený pro lidi) s datem ověření",
+        "obsahové SEO VIZEON nacenění individuálně (lib/data/pricing.ts, content/blog/kolik-stoji-tvorba-webu-2026.mdx)",
+        "příklady textů označit jako ilustrační, ne jako skutečné klienty (_fakta.md: výsledky klientů zatím nejsou)"
+      ],
       "brief": "serp/jak-napsat-texty-na-web.md",
-      "publishAt": null,
-      "notes": "23. 11. 2026 (strateg): brief vhodné, ale v našeptávači jen slabé „texty na web“ / „jak psát web“, nižší blízkost k poptávce než schválená témata. Nechávám jako návrh na další okno."
+      "publishAt": "2027-01-03T14:00:00+01:00",
+      "notes": "23. 11. 2026 (strateg): brief vhodné, ale v našeptávači jen slabé „texty na web“ / „jak psát web“, nižší blízkost k poptávce než schválená témata. Nechávám jako návrh na další okno. | 14. 12. 2026 (strateg): schváleno na ne 3. 1. jako záloha: brief vhodné, konkurence zastaralá, článek doplňuje proc-web-neprivadi-zakazniky a vede na obsahové SEO. Poptávka slabá, proto na neděli mezi silnějšími tématy."
     },
     {
       "slug": "kolik-stoji-seo",
@@ -823,6 +838,209 @@
       "brief": "serp/obchodni-podminky-eshop.md",
       "publishAt": "2026-12-27T14:00:00+01:00",
       "notes": "Vybráno 6. 12. 2026: nejsilnější signál celého běhu (6 tvarů v našeptávači), nejlepší český článek má ~600 slov z roku 2020 bez paragrafů. Právní téma (YMYL): jen zákon, APEK a ČOI, redaktor ověří každé tvrzení. Stejná targetPage jako shoptet-nebo-shopify, ale o 9 dní později."
+    },
+    {
+      "slug": "kolik-stoji-domena-na-rok",
+      "status": "schvaleno",
+      "keyword": "kolik stojí doména na rok",
+      "secondaryKeywords": [
+        "kolik stojí doména cz",
+        "kolik stojí vlastní doména",
+        "kolik stojí doména a hosting",
+        "kolik stojí doména eu",
+        "kolik stojí webová doména"
+      ],
+      "volume": null,
+      "kd": null,
+      "source": "našeptávač Googlu 14. 12. 2026 (seo-trend-scout), brief WebSearch + WebFetch 14. 12. 2026, bez DataForSEO: hledanost a obtížnost neznámé",
+      "intent": "cenový",
+      "serpFormat": "cenový přehled .cz a .com u českých registrátorů (první rok vs. obnova, s DPH i bez, datum ověření) + skryté náklady a vlastnictví domény, 1 300–1 800 slov",
+      "workingTitle": "Kolik stojí doména na rok: .cz, .com a na co si dát pozor při obnově",
+      "category": "Weby",
+      "targetPage": "/sluzby/technicke-sluzby",
+      "interest": "web",
+      "outline": [
+        "Kolik stojí doména .cz a .com na rok?",
+        "Proč se ceny u registrátorů liší?",
+        "Proč je obnova dražší než první rok?",
+        "Kdo má být vlastníkem domény?",
+        "Jak vybrat registrátora?",
+        "Kolik stojí doména, hosting a web dohromady?"
+      ],
+      "faq": [
+        "Kolik stojí doména .cz na rok?",
+        "Jde doménu koupit navždy?",
+        "Proč je obnova domény dražší?",
+        "Komu má doména patřit?",
+        "Co se stane, když doménu zapomenu prodloužit?"
+      ],
+      "internalLinks": [
+        "/sluzby/technicke-sluzby",
+        "/cena-tvorby-webu",
+        "/blog/kolik-stoji-tvorba-webu-2026",
+        "/blog/webnode-nebo-web-na-miru"
+      ],
+      "facts": [
+        "velkoobchodní cenu a pravidla .cz jen z nic.cz s datem ověření (údaj 145 → 160 Kč bez DPH od 1. 3. 2025 je z briefu, neověřený)",
+        "ceny registrátorů (VEDOS, Active24, Forpsi, Wedos) jen z jejich ceníků v den psaní, vždy první rok i obnova, s DPH i bez; Shopify a Hostinger jen jako srovnání, ne zdroj čísel",
+        "lib/data/pricing.ts: Přesměrování domény a Přelinkování domény 1 499 Kč (kategorie Technické služby)",
+        "lib/data/home-faq.ts: doména, hosting i přístupy patří klientovi; content/blog/kolik-stoji-tvorba-webu-2026.mdx: doménu a hosting klient platí zvlášť registrátorovi a poskytovateli hostingu"
+      ],
+      "brief": "serp/kolik-stoji-domena-na-rok.md",
+      "publishAt": "2026-12-30T14:00:00+01:00",
+      "notes": "Vybráno 14. 12. 2026: nejsilnější signál běhu (6 tvarů v Googlu), cenový dotaz, konkurence jsou affiliate blogy a registrátoři bez data ověření. Výhrada briefu (slabá návaznost na zakázku) přijata: článek je vstup do „kolik stojí web“ a vede na technické služby (přesměrování, přelinkování domény). Levný na napsání, proto na sváteční týden. Hlavní slovo nemá žádný článek ani prodejní stránka."
+    },
+    {
+      "slug": "evidence-dochazky-excel",
+      "status": "schvaleno",
+      "keyword": "evidence docházky excel",
+      "secondaryKeywords": [
+        "evidence docházky vzor",
+        "evidence docházky ke stažení zdarma",
+        "evidence docházky formulář"
+      ],
+      "volume": null,
+      "kd": null,
+      "source": "našeptávač Googlu 14. 12. 2026 (seo-trend-scout), brief WebSearch + WebFetch 14. 12. 2026, bez DataForSEO: hledanost a obtížnost neznámé",
+      "intent": "návod",
+      "serpFormat": "návod krok za krokem na tabulku docházky v Excelu se vzorci + srozumitelná pravidla evidence pracovní doby ze zákoníku práce + kdy Excel přestane stačit, 1 400–1 900 slov",
+      "workingTitle": "Evidence docházky v Excelu: jak ji postavit, co říká zákon a kdy už nestačí",
+      "category": "Řešení na míru",
+      "targetPage": "/reseni-na-miru/aplikace-na-miru",
+      "interest": "automatizace",
+      "outline": [
+        "Je evidence docházky povinná?",
+        "Čím se liší docházka od evidence pracovní doby?",
+        "Jak vypadá dobrá tabulka docházky?",
+        "Jak ji v Excelu postavit krok za krokem?",
+        "Jaké chyby se v tabulkách dělají?",
+        "Kdy už Excel nestačí?",
+        "Co nasadit místo Excelu?"
+      ],
+      "faq": [
+        "Musí zaměstnavatel evidovat docházku?",
+        "Stačí na evidenci pracovní doby Excel?",
+        "Jak dlouho se evidence pracovní doby uchovává?",
+        "Jak v Excelu spočítat odpracované hodiny přes půlnoc?",
+        "Čím Excel nahradit?"
+      ],
+      "internalLinks": [
+        "/reseni-na-miru/aplikace-na-miru",
+        "/reseni-na-miru/dashboardy-a-reporty",
+        "/reseni-na-miru",
+        "/blog/crm-pro-male-firmy"
+      ],
+      "facts": [
+        "povinnosti a lhůty jen ze zákoníku práce (zákon č. 262/2006 Sb., zakonyprolidi.cz) a ze suip.cz, znění a čísla paragrafů ověřit v den psaní; na konci výhrada, že nejde o právní poradenství",
+        "pruvodcepodnikanim.cz (rozdíl docházka × evidence pracovní doby) jen jako odkaz s datem, ne zdroj pravidel",
+        "lib/data/solution-pages.ts (aplikace-na-miru, dashboardy-a-reporty): interní aplikace podle toho, jak práce probíhá; analýza zdarma, cena až v nabídce, žádné „od“",
+        "vzorce v Excelu jen funkční a otestované (součet přes půlnoc, přestávky, přesčasy); žádnou šablonu ke stažení neslibovat, pokud ji web nemá"
+      ],
+      "brief": "serp/evidence-dochazky-excel.md",
+      "publishAt": "2027-01-01T14:00:00+01:00",
+      "notes": "Vybráno 14. 12. 2026: silný signál (excel, vzor, formulář), výsledky jsou šablony a vendor blogy (ClickUp, text z 2020 bez zákonných lhůt). První článek pro /reseni-na-miru/aplikace-na-miru („Excel, který umí jen jeden člověk“ je bolest z prodejní stránky). Termín na Nový rok: firmy zakládají docházku na nový rok."
+    },
+    {
+      "slug": "kolik-stoji-webhosting",
+      "status": "schvaleno",
+      "keyword": "kolik stojí webhosting",
+      "secondaryKeywords": [
+        "kolik stojí webhosting na rok",
+        "kolik stojí hosting",
+        "webhosting cena"
+      ],
+      "volume": null,
+      "kd": null,
+      "source": "našeptávač Googlu 14. 12. 2026 (seo-trend-scout), brief WebSearch + WebFetch 14. 12. 2026, bez DataForSEO: hledanost a obtížnost neznámé",
+      "intent": "cenový",
+      "serpFormat": "přehled typů hostingu s cenami v Kč (s DPH, první rok i obnova, datum ověření) + co malá firma opravdu potřebuje a co je v ceně, 1 500–2 000 slov",
+      "workingTitle": "Kolik stojí webhosting pro firemní web a co z toho opravdu potřebujete",
+      "category": "Weby",
+      "targetPage": "/sluzby/sprava-webu",
+      "interest": "web",
+      "outline": [
+        "Kolik stojí webhosting v Kč?",
+        "Jaké typy hostingu existují?",
+        "Jaký hosting potřebuje malá firma?",
+        "Co se v ceně hostingu skrývá?",
+        "Stačí hosting zdarma?",
+        "Kdo má hosting platit a vlastnit?",
+        "Kolik stojí provoz webu za rok dohromady?"
+      ],
+      "faq": [
+        "Kolik stojí webhosting na rok?",
+        "Stačí hosting zdarma?",
+        "Jaký hosting pro e-shop?",
+        "Je dražší hosting rychlejší?",
+        "Komu má patřit účet u hostingu?"
+      ],
+      "internalLinks": [
+        "/sluzby/sprava-webu",
+        "/blog/kolik-stoji-domena-na-rok",
+        "/blog/kolik-stoji-tvorba-webu-2026",
+        "/cena-tvorby-webu",
+        "/sluzby/technicke-sluzby"
+      ],
+      "facts": [
+        "ceny jen z ceníků VEDOS, Active24, Wedos, Forpsi v den psaní, s DPH, první rok i obnova; čísla ze Shopify a websiteplanet (USD, 2020) necitovat jako fakt",
+        "POZOR na rozpor v briefu („hosting řešíme sami v ceně webu“): platí stav webu, tj. doménu a hosting klient platí zvlášť registrátorovi a poskytovateli hostingu (content/blog/kolik-stoji-tvorba-webu-2026.mdx) a patří klientovi (lib/data/home-faq.ts)",
+        "správa webu od 480 Kč měsíčně (lib/data/pricing.ts, /sluzby/sprava-webu)"
+      ],
+      "brief": "serp/kolik-stoji-webhosting.md",
+      "publishAt": "2027-01-08T14:00:00+01:00",
+      "notes": "Vybráno 14. 12. 2026: cenový dotaz (na rok, s doménou), nejlepší český výsledek má ceny v USD z roku 2020. Navazuje na kolik-stoji-domena-na-rok (30. 12.), jiná targetPage (správa webu). Výhrada briefu: úhel „co platí klient a co je jeho“ podle stavu webu, ne podle briefu."
+    },
+    {
+      "slug": "kolik-stoji-reklama-na-google",
+      "status": "schvaleno",
+      "keyword": "kolik stojí reklama na google",
+      "secondaryKeywords": [
+        "reklama na google cena",
+        "kolik stojí reklama na google ads",
+        "reklama na google zdarma",
+        "kolik stojí sklik",
+        "sklik cena"
+      ],
+      "volume": null,
+      "kd": null,
+      "source": "našeptávač Googlu 23. 11. a 14. 12. 2026 (seo-trend-scout), Seznam „kolik stojí sklik“ 9/9, brief WebSearch 14. 12. 2026, bez DataForSEO: hledanost a obtížnost neznámé",
+      "intent": "cenový",
+      "serpFormat": "vysvětlení aukce a ceny za klik + výpočet rozpočtu od ceny poptávky + srovnání Google Ads a Sklik, 1 500–2 000 slov",
+      "workingTitle": "Kolik stojí reklama na Googlu a Skliku: jak spočítat rozpočet pro malou firmu",
+      "category": "Marketing",
+      "targetPage": "/sluzby",
+      "interest": "marketing",
+      "outline": [
+        "Kolik stojí reklama na Googlu?",
+        "Jak se cena za klik tvoří?",
+        "Jak spočítat rozpočet od ceny poptávky?",
+        "Google Ads, nebo Sklik?",
+        "Kolik stojí správa reklamy?",
+        "Kdy reklama nepomůže?",
+        "Co udělat před spuštěním reklamy?"
+      ],
+      "faq": [
+        "Kolik stojí jeden klik na Googlu?",
+        "Jaký je minimální rozpočet na Google Ads?",
+        "Kolik stojí Sklik?",
+        "Vyplatí se Google reklama malé firmě?",
+        "Je reklama na Googlu zdarma?"
+      ],
+      "internalLinks": [
+        "/sluzby",
+        "/blog/kolik-stoji-reklama-na-facebooku",
+        "/blog/proc-web-neprivadi-zakazniky",
+        "/blog/kolik-stoji-seo",
+        "/blog/jak-napsat-texty-na-web"
+      ],
+      "facts": [
+        "ceny za klik uvádět jen s ověřeným zdrojem a datem (business.google.com/cz, nápověda Google Ads, ceník a nápověda Sklik na seznam.cz); slovenské a polské zdroje z briefu nepoužívat; bez zdroje jen vzorec, žádný odhad",
+        "příklady výpočtu (cena za klik × konverzní poměr = cena poptávky) jasně označit jako ilustrační vlastní výpočet",
+        "co VIZEON z marketingu prodává jen z lib/data/pricing.ts a /sluzby, bez ceny, která tam není"
+      ],
+      "brief": "serp/kolik-stoji-reklama-na-google.md",
+      "publishAt": "2027-01-10T14:00:00+01:00",
+      "notes": "Vybráno 14. 12. 2026: cenový dotaz s 5 tvary v Googlu a Sklikem v Seznamu, česká konkurence slabá (oficiální stránka bez čísel, jinak SK a PL zdroje). Výhrada briefu (službu prodáváme okrajově) přijata, proto poslední termín okna. Stejná targetPage /sluzby jako článek o Facebooku (23. 12.), ale o 18 dní později."
     }
   ]
 }
