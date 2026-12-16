@@ -363,6 +363,7 @@ export function OrderJourney() {
                 animate={{ opacity: isActive ? 1 : 0, y: isActive || reduced ? 0 : 10 }}
                 transition={{ duration: reduced ? 0 : 0.5, delay: isActive && !reduced ? 0.2 : 0, ease: EASE }}
               >
+                {/* ne-eyebrow: číslo kroku v cestě objednávky */}
                 <p className="font-body text-[12px] uppercase tracking-[0.14em] text-[#c9a84c] tabular-nums">
                   {String(index + 1).padStart(2, "0")} / {String(STEPS.length).padStart(2, "0")} · {step.station}
                 </p>

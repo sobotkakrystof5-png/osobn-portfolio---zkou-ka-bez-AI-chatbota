@@ -189,15 +189,11 @@ export default async function AutomationServicePage({ params }: Props) {
         {/* Hero: vlevo název a slib, vpravo 3D scéna služby. */}
         <div className="mt-8 grid items-center gap-12 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-16">
           <div>
-            <div className="mb-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-6">
-              <div className="flex flex-wrap items-center gap-3">
-                {page.comingSoon ? (
-                  <span className="font-body font-medium text-[10px] tracking-[0.1em] uppercase px-2.5 py-[3px] text-[#c9a84c] border border-[rgba(201,168,76,0.4)]">
-                    Připravujeme
-                  </span>
-                ) : null}
-              </div>
-            </div>
+            {page.comingSoon ? (
+              <span className="mb-4 inline-block font-body font-medium text-[10px] tracking-[0.1em] uppercase px-2.5 py-[3px] text-[#c9a84c] border border-[rgba(201,168,76,0.4)]">
+                Připravujeme
+              </span>
+            ) : null}
 
             <h1 className="max-w-2xl font-display font-light text-[44px] leading-[1.04] text-[#f0ece6] md:text-[68px]">
               {page.title}

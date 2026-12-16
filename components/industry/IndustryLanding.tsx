@@ -508,6 +508,7 @@ export function IndustryLanding({ page }: { page: IndustryPage }) {
                 )}
                 <div className="flex items-start justify-between gap-6">
                   <div>
+                    {/* ne-eyebrow: typ balíčku na kartě ceníku */}
                     <p className="font-body text-[13px] font-medium uppercase tracking-[0.14em] text-[#c9a84c]">{pkg.kind}</p>
                     <h3 className="mt-3 font-display text-[38px] font-light leading-none text-[#f0ece6]">{pkg.name}</h3>
                   </div>
