@@ -1041,6 +1041,307 @@
       "brief": "serp/kolik-stoji-reklama-na-google.md",
       "publishAt": "2027-01-10T14:00:00+01:00",
       "notes": "Vybráno 14. 12. 2026: cenový dotaz s 5 tvary v Googlu a Sklikem v Seznamu, česká konkurence slabá (oficiální stránka bez čísel, jinak SK a PL zdroje). Výhrada briefu (službu prodáváme okrajově) přijata, proto poslední termín okna. Stejná targetPage /sluzby jako článek o Facebooku (23. 12.), ale o 18 dní později."
+    },
+    {
+      "slug": "cenova-nabidka-vzor",
+      "status": "schvaleno",
+      "keyword": "cenová nabídka vzor",
+      "secondaryKeywords": [
+        "cenová nabídka vzor zdarma",
+        "cenová nabídka vzor xls",
+        "formulář cenová nabídka vzor",
+        "jak napsat cenovou nabídku"
+      ],
+      "volume": null,
+      "kd": null,
+      "source": "našeptávač Googlu (10 tvarů) a Seznamu (36/28) 20. 12. 2026 (seo-trend-scout), brief WebSearch + WebFetch 20. 12. 2026, bez DataForSEO: hledanost a obtížnost neznámé",
+      "intent": "návod",
+      "serpFormat": "návod krok za krokem + vzor rozepsaný v textu (ne obrázek) s příkladem pro službu, DPH a platností, 1 600–2 000 slov",
+      "workingTitle": "Cenová nabídka: vzor a jak ji napsat, aby ji zákazník přijal",
+      "category": "Řešení na míru",
+      "targetPage": "/reseni-na-miru/crm-na-miru",
+      "interest": "automatizace",
+      "outline": [
+        "Co je cenová nabídka a je závazná?",
+        "Co musí cenová nabídka obsahovat?",
+        "Jak cenovou nabídku sestavit krok za krokem?",
+        "Jak v nabídce řešit DPH a platnost?",
+        "Jak vypadá nabídka na službu v praxi (vzor)?",
+        "Jak nabídky sledovat, aby žádná nezapadla?",
+        "Jaké chyby v nabídkách stojí zakázky?"
+      ],
+      "faq": [
+        "Je cenová nabídka závazná?",
+        "Jak dlouho cenová nabídka platí?",
+        "Musí cenová nabídka obsahovat DPH?",
+        "Jaký je rozdíl mezi nabídkou a objednávkou?",
+        "Jak cenovou nabídku poslat?"
+      ],
+      "internalLinks": [
+        "/reseni-na-miru/crm-na-miru",
+        "/blog/crm-pro-male-firmy",
+        "/zakaziq",
+        "/reseni-na-miru"
+      ],
+      "facts": [
+        "právní rámec jen z občanského zákoníku (zákon č. 89/2012 Sb., návrh smlouvy § 1731 a násl.), znění ověřit v den psaní; bez právního poradenství",
+        "CRM na míru: poptávky, zákazníci, nabídky a úkoly na jednom místě, nabídka ze šablony a systém hlídá, kdy se ozvat (lib/data/solution-pages.ts, crm-na-miru); cena individuální, analýza firmy zdarma (lib/data/pricing.ts)",
+        "ZakazIQ 249 Kč měsíčně, neomezené poptávky a zákazníci, faktury (lib/data/zakaziq.ts); netvrdit, že ZakazIQ umí cenové nabídky, v datech to není",
+        "vzor nabídky sestavit jako obecný příklad služby, ne jako vymyšleného klienta; čísla konkurence (Fakturoid, ClickUp) necitovat jako fakt"
+      ],
+      "brief": "serp/cenova-nabidka-vzor.md",
+      "publishAt": "2027-01-13T14:00:00+01:00",
+      "notes": "Vybráno 20. 12. 2026: druhý nejsilnější signál běhu (10 tvarů v Googlu, Seznam 36/28), konkurence jsou účetní nástroje a šablony bez DPH, platnosti a příkladu služby. Kdo řeší nabídky v Excelu, je přesně zákazník CRM na míru; targetPage naposledy 16. 12."
+    },
+    {
+      "slug": "google-search-console-navod",
+      "status": "schvaleno",
+      "keyword": "google search console",
+      "secondaryKeywords": [
+        "google search console co to je",
+        "google search console sitemap",
+        "google search console cena",
+        "jak nastavit google search console"
+      ],
+      "volume": null,
+      "kd": null,
+      "source": "našeptávač Googlu a Seznamu (20/19) 20. 12. 2026 (seo-trend-scout), brief WebSearch 20. 12. 2026, bez DataForSEO: hledanost a obtížnost neznámé",
+      "intent": "návod",
+      "serpFormat": "návod pro majitele webu bez znalosti SEO: nastavení, čtení výkonu, chyby indexování, měsíční kontrola, se snímky postupu popsanými textem, 1 800–2 300 slov",
+      "workingTitle": "Google Search Console: návod pro majitele webu, který není SEO specialista",
+      "category": "SEO",
+      "targetPage": "/sluzby/seo-optimalizace/technicke-seo",
+      "interest": "proverka",
+      "outline": [
+        "Co je Google Search Console a je zdarma?",
+        "Jak Search Console nastavit krok za krokem?",
+        "Jak číst přehled výkonu (kliknutí, zobrazení, CTR, pozice)?",
+        "Co dělat, když stránka není indexovaná?",
+        "Jaký je rozdíl mezi Search Console a Google Analytics?",
+        "Co v Search Console kontrolovat jednou za měsíc?"
+      ],
+      "faq": [
+        "Je Google Search Console zdarma?",
+        "Jak ověřím vlastnictví webu?",
+        "Proč se moje stránka nezobrazuje v Googlu?",
+        "Jaký je rozdíl mezi Search Console a GA4?",
+        "Jak do Search Console přidat sitemapu?"
+      ],
+      "internalLinks": [
+        "/sluzby/seo-optimalizace/technicke-seo",
+        "/sluzby/seo-optimalizace/audit",
+        "/blog/kolik-stoji-seo",
+        "/blog/proc-web-neprivadi-zakazniky"
+      ],
+      "facts": [
+        "postupy a názvy přehledů jen z oficiální nápovědy support.google.com/webmasters a developers.google.com/search, s datem ověření (rozhraní se mění)",
+        "Technické SEO a SEO audit webu: cena individuální (lib/data/pricing.ts); prověrka webu zdarma je hlavní konverze (lib/lead.ts, interest proverka)",
+        "výsledky klientů ze Search Console v _fakta.md nejsou, žádné nevymýšlet"
+      ],
+      "brief": "serp/google-search-console-navod.md",
+      "publishAt": "2027-01-15T14:00:00+01:00",
+      "notes": "Vybráno 20. 12. 2026: silný našeptávač a číslo v Seznamu (20/19), výsledky jsou oficiální dokumentace a anglické články, česky pro laika nic. Návod je daleko od nákupu, ale kdo v Search Console vidí chyby, je kandidát na prověrku a technické SEO (targetPage zatím bez článku). Hlavní slovo nemá žádný článek ani stránka."
+    },
+    {
+      "slug": "prevod-domeny",
+      "status": "schvaleno",
+      "keyword": "převod domény",
+      "secondaryKeywords": [
+        "převod domény k jinému registrátorovi",
+        "převod domény na jiného majitele",
+        "jak dlouho trvá převod domény",
+        "převod domény cz nic"
+      ],
+      "volume": null,
+      "kd": null,
+      "source": "našeptávač Googlu (11 tvarů) 20. 12. 2026 (seo-trend-scout), brief WebSearch 20. 12. 2026, bez DataForSEO: hledanost a obtížnost neznámé",
+      "intent": "návod",
+      "serpFormat": "návod krok za krokem pro doménu .cz (změna registrátora vs. změna držitele), převod bez výpadku webu a e-mailu, kontrolní seznam, 1 400–1 900 slov",
+      "workingTitle": "Převod domény .cz: jak změnit registrátora nebo držitele a nepřijít o web ani e-mail",
+      "category": "Weby",
+      "targetPage": "/sluzby/technicke-sluzby",
+      "interest": "web",
+      "outline": [
+        "Co je převod domény a kdy ho potřebuji?",
+        "Jak převést doménu .cz k jinému registrátorovi?",
+        "Jak nepřijít při převodu o web a e-maily?",
+        "Kolik převod domény stojí a jak dlouho trvá?",
+        "Jak převést doménu na jiného držitele?",
+        "Co dělat, když doménu drží agentura nebo bývalý dodavatel?"
+      ],
+      "faq": [
+        "Jak dlouho trvá převod domény?",
+        "Kolik stojí převod domény?",
+        "Přijdu při převodu o e-maily?",
+        "Kde získám autorizační kód (heslo pro převod)?",
+        "Jaký je rozdíl mezi změnou registrátora a změnou držitele?"
+      ],
+      "internalLinks": [
+        "/sluzby/technicke-sluzby",
+        "/blog/kolik-stoji-domena-na-rok",
+        "/blog/kolik-stoji-webhosting",
+        "/sluzby/sprava-webu"
+      ],
+      "facts": [
+        "postup pro .cz jen z oficiální dokumentace CZ.NIC (nic.cz) a nápovědy registrátorů v den psaní; globální postup (zámek, EPP kód, 60 dní) pro .cz neplatí, nepřebírat",
+        "Přesměrování domény 1 499 Kč, Přelinkování domény 1 499 Kč, Technický zásah na dotaz (lib/data/pricing.ts, /sluzby/technicke-sluzby)",
+        "doména, hosting i všechny přístupy patří klientovi (lib/data/home-faq.ts)",
+        "ceny převodu u registrátorů jen z ceníků v den psaní, s DPH a datem"
+      ],
+      "brief": "serp/prevod-domeny.md",
+      "publishAt": "2027-01-17T14:00:00+01:00",
+      "notes": "Vybráno 20. 12. 2026: 11 tvarů v našeptávači, výsledky ovládají registrátoři s globálním postupem, který pro .cz neplatí. Navazuje na kolik-stoji-domena-na-rok (30. 12.) a kolik-stoji-webhosting (8. 1.); úhel „doménu drží bývalý dodavatel“ vede k technickým službám. Hlavní slovo jiné než u článku o ceně domény. targetPage naposledy 30. 12."
+    },
+    {
+      "slug": "jak-vytvorit-ai-agenta",
+      "status": "schvaleno",
+      "keyword": "jak vytvořit ai agenta",
+      "secondaryKeywords": [
+        "ai agent co to je",
+        "ai agent zdarma",
+        "kolik stojí ai agent",
+        "ai agent cena"
+      ],
+      "volume": null,
+      "kd": null,
+      "source": "našeptávač Googlu a Seznamu (13/9) 20. 12. 2026 (seo-trend-scout), brief WebSearch 20. 12. 2026, bez DataForSEO: hledanost a obtížnost neznámé",
+      "intent": "návod",
+      "serpFormat": "vysvětlení a postup pro malou firmu (co agent dělá, kdy stačí pravidla, kroky, rizika, náklady), ne technický tutoriál pro vývojáře, 1 800–2 400 slov",
+      "workingTitle": "Jak vytvořit AI agenta pro firmu a kdy stačí obyčejná automatizace",
+      "category": "Automatizace",
+      "targetPage": "/reseni-na-miru/automatizace-procesu",
+      "interest": "automatizace",
+      "outline": [
+        "Co je AI agent a čím se liší od chatbota?",
+        "Potřebuje AI agenta i malá firma?",
+        "Jak AI agenta vytvořit krok za krokem?",
+        "Kolik AI agent stojí?",
+        "Jaká jsou rizika (chybné odpovědi, osobní údaje, dohled)?",
+        "Kdy stačí obyčejná automatizace bez AI?"
+      ],
+      "faq": [
+        "Co je AI agent?",
+        "Jde AI agenta vytvořit zdarma?",
+        "Musím umět programovat?",
+        "Jak se AI agent liší od chatbota?",
+        "Může AI agent pracovat s osobními údaji zákazníků?"
+      ],
+      "internalLinks": [
+        "/reseni-na-miru/automatizace-procesu",
+        "/blog/automatizace-pro-male-firmy",
+        "/blog/n8n-cena",
+        "/blog/chatbot-na-web-cena",
+        "/reseni-na-miru"
+      ],
+      "facts": [
+        "Automatizace a propojení systémů: cena individuální, Analýza firmy zdarma (lib/data/pricing.ts); automatizace stavíme v n8n a Pythonu (CLAUDE.md, lib/data/solution-pages.ts automatizace-procesu)",
+        "AI uzly n8n jen z docs.n8n.io (@n8n/n8n-nodes-langchain), ceny modelů jen z oficiálních ceníků poskytovatelů v den psaní, s datem",
+        "AI model čte dokumenty podle významu (lib/data/automation-pages.ts); netvrdit hotové nasazení u klientů, _fakta.md žádné nemá",
+        "nekanibalizovat /automatizace/ai-agenti (komerční „AI agenti na míru“): hlavní slovo je návodové, varianta „ai agenti“ vynechána a stránka se neodkazuje (je mimo lištu)"
+      ],
+      "brief": "serp/jak-vytvorit-ai-agenta.md",
+      "publishAt": "2027-01-20T14:00:00+01:00",
+      "notes": "Vybráno 20. 12. 2026: číslo v Seznamu (13/9), 5 variant včetně cenových, top 10 plná strojově přeložených vendorů. Úhel „kdy agent a kdy pravidla“ vede na analýzu zdarma. Vyjde po automatizace-pro-male-firmy (6. 1.) a n8n-cena (25. 12.), na které odkazuje; targetPage naposledy 25. 12. Kandidát ai-automatizace-pro-firmy zatím odložen, je mu příliš blízko."
+    },
+    {
+      "slug": "smlouva-o-dilo-vzor",
+      "status": "schvaleno",
+      "keyword": "smlouva o dílo vzor",
+      "secondaryKeywords": [
+        "smlouva o dílo na web",
+        "smlouva o dílo vzor zdarma",
+        "smlouva o dílo vzor word",
+        "smlouva o dílo tvorba webových stránek"
+      ],
+      "volume": null,
+      "kd": null,
+      "source": "našeptávač Googlu (10 tvarů) a Seznamu (125/80) 20. 12. 2026 (seo-trend-scout), brief WebSearch + WebFetch 20. 12. 2026, bez DataForSEO: hledanost a obtížnost neznámé",
+      "intent": "návod",
+      "serpFormat": "vysvětlení náležitostí s úhlem web a aplikace (předání, přístupy, licence, změny rozsahu, předávací protokol), bez vlastního právního vzoru, odkaz na státní vzor a advokáta, 2 000–2 600 slov",
+      "workingTitle": "Smlouva o dílo na web nebo aplikaci: co v ní musí být, aby vás nic nepřekvapilo",
+      "category": "Weby",
+      "targetPage": "/sluzby/tvorba-webovych-stranek",
+      "interest": "web",
+      "outline": [
+        "Co je smlouva o dílo?",
+        "Kdy se smlouva o dílo hodí a kdy ne?",
+        "Co musí smlouva o dílo obsahovat?",
+        "Jak řešit předání díla a vady?",
+        "Na co myslet ve smlouvě o dílo na web nebo aplikaci?",
+        "Jaké chyby ve smlouvách o dílo jsou nejčastější?",
+        "Kde vzít vzor smlouvy o dílo?"
+      ],
+      "faq": [
+        "Musí být smlouva o dílo písemná?",
+        "Jaký je rozdíl mezi smlouvou o dílo a dohodou o provedení práce?",
+        "Komu patří autorská práva k webu?",
+        "Co když objednatel dílo nepřevezme?",
+        "Je vzor smlouvy o dílo z internetu bezpečný?"
+      ],
+      "internalLinks": [
+        "/sluzby/tvorba-webovych-stranek",
+        "/blog/webnode-nebo-web-na-miru",
+        "/blog/kolik-stoji-tvorba-webu-2026",
+        "/blog/cenova-nabidka-vzor",
+        "/reseni-na-miru/aplikace-na-miru"
+      ],
+      "facts": [
+        "YMYL: právní tvrzení jen ze zákona č. 89/2012 Sb. (smlouva o dílo § 2586 a násl., znění ověřit v den psaní) a businessinfo.cz; vlastní vzor nevymýšlet, odkázat na státní vzor businessinfo.cz a doporučit kontrolu advokátem; žádné právní poradenství",
+        "doména, hosting i všechny přístupy patří klientovi, web je celý jeho (lib/data/home-faq.ts)",
+        "ceny webu Micro Page od 6 990 Kč, Promo Page od 12 499 Kč, Pro Web od 17 999 Kč (lib/data/pricing.ts); netvrdit, jakou smlouvu VIZEON s klienty uzavírá, v datech to není",
+        "redaktor musí ověřit každé právní tvrzení (stejně jako u cookies-lista-povinnost a obchodni-podminky-eshop)"
+      ],
+      "brief": "serp/smlouva-o-dilo-vzor.md",
+      "publishAt": "2027-01-22T14:00:00+01:00",
+      "notes": "Vybráno 20. 12. 2026: nejsilnější signál běhu (Seznam 125/80, 10 tvarů v Googlu). Obecný vzor ovládají právní portály, proto jen úhel web a aplikace z pohledu objednatele, který nikdo nepokrývá (předání přístupů, licence, změny rozsahu). Právní téma s výhradou jako cookies a obchodní podmínky. Vyjde po článku o cenové nabídce, na který odkazuje; targetPage naposledy 6. 12."
+    },
+    {
+      "slug": "woocommerce-cena",
+      "status": "schvaleno",
+      "keyword": "woocommerce cena",
+      "secondaryKeywords": [
+        "woocommerce eshop cena",
+        "wordpress woocommerce cena",
+        "kolik stojí e-shop na woocommerce"
+      ],
+      "volume": null,
+      "kd": null,
+      "source": "našeptávač Googlu 23. 11. a 6. 12. 2026 (seo-trend-scout), brief WebSearch 20. 12. 2026, bez DataForSEO: hledanost a obtížnost neznámé",
+      "intent": "cenový",
+      "serpFormat": "cenový přehled položek v Kč (hosting, doména, šablona, české pluginy pro platby a dopravu, správa) a roční náklady malého e-shopu s datem ověření + kdy raději Shoptet, 1 700–2 200 slov",
+      "workingTitle": "Kolik stojí e-shop na WooCommerce: roční náklady v Kč, o kterých se nemluví",
+      "category": "E-shopy",
+      "targetPage": "/sluzby/tvorba-e-shopu",
+      "interest": "eshop",
+      "outline": [
+        "Je WooCommerce opravdu zdarma?",
+        "Z čeho se skládá cena e-shopu na WooCommerce?",
+        "Kolik stojí malý e-shop na WooCommerce za rok?",
+        "Jaké skryté náklady WooCommerce má?",
+        "Kdy se WooCommerce vyplatí a kdy raději Shoptet?"
+      ],
+      "faq": [
+        "Je WooCommerce zdarma?",
+        "Kolik stojí e-shop na WooCommerce?",
+        "Je WooCommerce lepší než Shoptet?",
+        "Kolik stojí správa e-shopu na WooCommerce?",
+        "Jaký hosting potřebuje WooCommerce?"
+      ],
+      "internalLinks": [
+        "/sluzby/tvorba-e-shopu",
+        "/blog/kolik-stoji-e-shop",
+        "/blog/shoptet-nebo-shopify",
+        "/blog/kolik-stoji-webhosting",
+        "/blog/obchodni-podminky-eshop"
+      ],
+      "facts": [
+        "e-shop od 29 990 Kč (lib/data/pricing.ts, /sluzby/tvorba-e-shopu); netvrdit, že VIZEON staví na WooCommerce, pokud to web neuvádí (ověřit v app/sluzby/tvorba-e-shopu)",
+        "ceny rozšíření jen z woocommerce.com a ceníků českých pluginů (Zásilkovna, platební brány) a hostingů v den psaní, s DPH a datem; čísla Shopify a IONOS (USD) necitovat jako fakt",
+        "nekanibalizovat kolik-stoji-e-shop (obecná cena) a shoptet-nebo-shopify: článek jen o celkových nákladech WooCommerce, srovnání se Shoptetem krátce s odkazem"
+      ],
+      "brief": "serp/woocommerce-cena.md",
+      "publishAt": "2027-01-24T14:00:00+01:00",
+      "notes": "Vybráno 20. 12. 2026: cenový dotaz těsně před výběrem platformy e-shopu, slovo v našeptávači opakovaně od 23. 11., konkurence je Shopify blog a USD přehledy bez českých položek. Signál slabší než u ostatních, proto neděle na konci okna. Výhrada briefu (kanibalizace) řešena úhlem roční náklady WooCommerce. targetPage naposledy 27. 12."
     }
   ]
 }
