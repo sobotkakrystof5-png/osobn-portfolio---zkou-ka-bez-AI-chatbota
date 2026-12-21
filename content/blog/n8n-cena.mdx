@@ -1,0 +1,142 @@
+---
+title: "Kolik stojí n8n: Cloud, vlastní server, nebo Zapier?"
+seoTitle: "n8n cena: Cloud, vlastní server, nebo Zapier?"
+description: "n8n cena v korunách: kolik stojí n8n Cloud, vlastní server a licence zdarma, co je spuštění a kolik jich firma spotřebuje. Srovnání se Zapierem a Make."
+excerpt: "Přepočítali jsme ceník n8n, Zapieru a Make na koruny a ukazujeme na příkladu malé firmy, kolik spuštění opravdu spotřebuje a kdy se vyplatí vlastní server."
+keyword: "n8n cena"
+secondaryKeywords: ["n8n cloud cena", "n8n pricing", "jak funguje n8n", "zapier cena", "automatizace n8n"]
+category: "Automatizace"
+date: "2026-12-25"
+publishAt: "2026-12-25T14:00:00+01:00"
+targetPage: "/reseni-na-miru/automatizace-procesu"
+interest: "automatizace"
+answer: "n8n na vlastním serveru je jako Community edice zdarma, platíte jen server a jeho správu. n8n Cloud stojí při roční platbě 20 € měsíčně (asi 490 Kč) za tarif Starter s 2 500 spuštěními a 50 € (asi 1 225 Kč) za Pro s 10 000 spuštěními. Spuštění je jeden běh celého workflow bez ohledu na počet kroků."
+takeaways:
+  - "Community edice n8n je zdarma bez licenčního klíče, smíte ji ale používat jen pro vlastní interní potřebu firmy."
+  - "n8n Cloud Starter stojí 20 € měsíčně při roční platbě (asi 490 Kč) a zahrnuje 2 500 spuštění, Pro 50 € (asi 1 225 Kč) a 10 000 spuštění."
+  - "n8n počítá jedno spuštění za celý běh workflow, Zapier počítá každý úspěšný krok zvlášť, Make každou akci modulu."
+  - "Server pro n8n se 2 až 4 GB paměti vyjde u Hetzneru na 9,99 až 16,99 € měsíčně bez DPH, k tomu čas na zálohy a aktualizace."
+  - "Workflow spouštěné každých 5 minut udělá za 30 dní 8 640 spuštění, víc než tři tarify Starter."
+faq:
+  - q: "Je n8n zdarma?"
+    a: "Ano, jako Community edice na vlastním serveru. Nemá licenční klíč a obsahuje skoro všechny funkce, chybí třeba sdílení workflow v týmu, SSO nebo verzování přes Git. Platíte ale server a čas na jeho správu a licence povoluje jen interní použití ve firmě."
+  - q: "Kolik stojí n8n Cloud?"
+    a: "Tarif Starter stojí 20 € měsíčně při roční platbě, asi 490 Kč, a zahrnuje 2 500 spuštění. Pro stojí 50 €, asi 1 225 Kč, s 10 000 spuštěními. Při měsíční platbě zaplatíte víc, roční platba podle n8n ušetří 17 %."
+  - q: "Je lepší n8n nebo Zapier?"
+    a: "Zapier je jednodušší na začátek a má víc hotových napojení. n8n vyjde levněji u workflow s mnoha kroky, protože počítá celý běh jako jedno spuštění, a dá se provozovat na vlastním serveru. Pro složitější firemní procesy proto bývá výhodnější n8n."
+  - q: "Kolik stojí server pro n8n?"
+    a: "Malý cloudový server se 2 GB paměti stojí u Hetzneru od 9,99 € měsíčně bez DPH, se 4 GB od 16,99 €. Větší náklad než server je ale čas na instalaci, zálohy, aktualizace a zabezpečení."
+---
+
+Cena n8n záleží hlavně na tom, kde poběží. Na vlastním serveru je n8n jako Community edice zdarma a platíte jen server, n8n Cloud stojí od 20 € měsíčně a za vás se stará výrobce. Rozdíl proti Zapieru a Make je ve způsobu počítání: n8n účtuje celé spuštění workflow, ne každý krok. Níže najdete ceny v korunách, skryté náklady vlastního serveru a příklad, kolik spuštění spotřebuje běžná malá firma.
+
+Ceníky jsme ověřili 21. 12. 2026 na stránkách výrobců. Eura a dolary přepočítáváme kurzem ČNB z 18. 12. 2026 (1 € = 24,500 Kč, 1 $ = 22,878 Kč) a ceny jsou bez DPH. Ceníky se mění, před nákupem si je otevřete znovu.
+
+## Je n8n zdarma?
+
+Ano, n8n na vlastním serveru je zdarma. Podle [dokumentace n8n](https://docs.n8n.io/hosting/community-edition-features/) běží Community edice bez licenčního klíče a má skoro všechny funkce placených verzí.
+
+Chybí v ní hlavně věci pro větší týmy: sdílení workflow a přihlašovacích údajů mezi kolegy, týmové projekty, přihlášení přes SSO, oddělená prostředí pro vývoj a provoz nebo verzování přes Git. Malé firmě, kde automatizace spravuje jeden člověk nebo dodavatel, to obvykle nevadí.
+
+Háček je v licenci. n8n není klasický open source, ale vychází pod [Sustainable Use License](https://github.com/n8n-io/n8n/blob/master/LICENSE.md). Ta dovoluje software používat a upravovat jen pro vlastní interní potřebu firmy, nekomerčně nebo osobně. Automatizovat si fakturaci nebo poptávky smíte bez omezení. Prodávat n8n jako službu dalším firmám už ne.
+
+„Zdarma“ navíc znamená jen licenci. Server, jeho zálohy a aktualizace platíte penězi nebo vlastním časem.
+
+## Kolik stojí n8n Cloud?
+
+n8n Cloud stojí při roční platbě 20 € měsíčně za tarif Starter a 50 € za tarif Pro. Výrobce za vás provozuje server, aktualizace i zálohy. Přehled podle [ceníku n8n](https://n8n.io/pricing/):
+
+| Tarif | Cena při roční platbě | V Kč měsíčně | Spuštění za měsíc | Souběžná spuštění | Kde běží |
+|---|---|---|---|---|---|
+| Community | zdarma | 0 Kč + server | bez limitu | podle serveru | vlastní server |
+| Starter | 20 € měsíčně | asi 490 Kč | 2 500 | 5 | cloud n8n |
+| Pro | 50 € měsíčně | asi 1 225 Kč | 10 000 | 20 až 50 | cloud n8n |
+| Business | 667 € měsíčně | asi 16 340 Kč | 40 000 | neuvedeno | jen vlastní server |
+| Enterprise | dohodou | dohodou | dohodou | 200 a víc | cloud i vlastní server |
+
+Všechny placené tarify mají neomezený počet uživatelů a aktivních workflow. Liší se počtem spuštění, sdílených projektů a tím, kolik workflow může běžet naráz.
+
+Ceník uvádí jen ceny při roční platbě. Měsíční platba je dražší, roční podle n8n ušetří 17 %, takže Starter vyjde měsíčně zhruba na 24 € (asi 590 Kč). Cloud si můžete vyzkoušet zdarma bez platební karty, zkušební verze má limit 1 000 spuštění.
+
+Co se stane, když limit překročíte? U tarifů Business a Enterprise podle FAQ v ceníku workflow běží dál, výrobce ale může naúčtovat poplatek za překročení, pokud nepřejdete na vyšší úroveň. U Starter a Pro počítejte s tím, že při trvalém překračování budete muset přejít na vyšší tarif.
+
+## Kolik stojí n8n na vlastním serveru?
+
+Licence nic, malý server zhruba 250 až 420 Kč měsíčně. Hlavní náklad je ale čas: instalace, zálohy, aktualizace a zabezpečení.
+
+Pro představu ceny cloudových serverů u [Hetzneru](https://www.hetzner.com/cloud/regular-performance/), který se pro n8n často používá. Platí pro datacentrum v Helsinkách, v Německu jsou o něco dražší:
+
+| Server | Paměť | Cena bez DPH | V Kč měsíčně |
+|---|---|---|---|
+| CPX02 | 1 GB | 5,49 € | asi 135 Kč |
+| CPX12 | 2 GB | 9,99 € | asi 245 Kč |
+| CPX22 | 4 GB | 16,99 € | asi 416 Kč |
+
+Server s 1 GB paměti je pro n8n s databází na hraně. Rozumné minimum jsou 2 GB, při práci s AI nebo většími soubory 4 GB.
+
+### Skryté náklady vlastního serveru
+
+Co ceník serveru neukáže:
+
+1. **Instalace.** n8n se dnes nasazuje hlavně přes Docker Compose ([návod n8n](https://docs.n8n.io/hosting/)). K tomu doména, HTTPS certifikát a databáze.
+2. **Zálohy.** Workflow, přihlašovací údaje k vašim programům a historie běhů. Když server spadne bez zálohy, stavíte vše znovu.
+3. **Aktualizace.** n8n vychází často a nové verze opravují i bezpečnostní chyby. Někdo je musí hlídat a otestovat, že po aktualizaci vše funguje.
+4. **Zabezpečení.** Na serveru leží přístupy k fakturaci, e-mailu i e-shopu. Neaktualizovaný server dostupný z internetu je riziko.
+5. **Hlídání.** Když server přestane běžet v pátek večer, faktury a upomínky do pondělí neodejdou.
+
+Když tohle dělá technik ve firmě, vlastní server se vyplatí. Bez něj počítejte s hodinami práce měsíčně, nebo s dodavatelem, který správu převezme.
+
+## Co se počítá jako spuštění a kolik jich malá firma spotřebuje?
+
+Spuštění je podle n8n jeden běh celého workflow. Počet kroků ani objem dat na tom nic nemění: workflow s deseti kroky stojí stejně jako workflow se dvěma.
+
+Jak funguje n8n v praxi? Workflow má spouštěč (nová objednávka, e-mail, formulář, čas v kalendáři) a za ním kroky: vytvoř fakturu, pošli e-mail, zapiš do tabulky. Každé spuštění spouštěče je jedno spuštění.
+
+Vlastní výpočet pro e-shop s 10 objednávkami denně, měsíc má 30 dní:
+
+| Automatizace | Jak často běží | Spuštění za měsíc |
+|---|---|---|
+| Objednávka → faktura, e-mail, tabulka | 10× denně | 300 |
+| Poptávka z formuláře → CRM a upozornění | 2× denně | 60 |
+| Kontrola faktur po splatnosti a upomínky | 1× denně | 30 |
+| Týdenní přehled tržeb e-mailem | 1× týdně | 4 až 5 |
+| **Celkem** | | **asi 395** |
+
+Takové firmě stačí tarif Starter s velkou rezervou. Pozor ale na workflow spouštěná časem. Kontrola každých 5 minut udělá 288 spuštění denně a 8 640 za měsíc, víc než tři tarify Starter. Když stejnou kontrolu pustíte jednou za hodinu, je to 720 spuštění. Interval proto nastavujte podle toho, jak rychle reakci opravdu potřebujete.
+
+## n8n, nebo Zapier a Make?
+
+Zapier je nejjednodušší na začátek, Make je levný a přehledný, n8n vyjde nejlépe u delších workflow a jako jediný z trojice poběží na vašem serveru. Hlavní rozdíl je v tom, co se počítá.
+
+| | n8n Cloud | Zapier | Make |
+|---|---|---|---|
+| Co se počítá | spuštění celého workflow | každý úspěšný krok (task) | každá akce modulu (kredit) |
+| Zdarma | Community na vlastním serveru | 100 tasků, jen spouštěč + 1 akce | 1 000 kreditů, 2 aktivní scénáře |
+| Nejnižší placený tarif | Starter 20 €, asi 490 Kč | Pro 19,99 $, asi 457 Kč | Core 12 $, asi 275 Kč |
+| V nejnižším tarifu | 2 500 spuštění | 750 tasků | 10 000 kreditů |
+| Vlastní server | ano | ne | ne |
+
+Ceny n8n a Zapieru jsou při roční platbě. Měsíčně stojí Zapier Pro 29,99 $ (asi 686 Kč) a tarif Team 69 $ při roční platbě (asi 1 579 Kč) s 2 000 tasky ([ceník Zapieru](https://zapier.com/pricing)). [Ceník Make](https://www.make.com/en/pricing) ukazuje Core za 12 $ a Pro za 21 $ měsíčně za 10 000 kreditů, s poznámkou o úspoře 25 % při roční platbě. Kreditů si můžete dokoupit víc.
+
+Na příkladu výše je rozdíl vidět. Workflow „objednávka → faktura, e-mail, tabulka“ má tři akce. V n8n je to 300 spuštění měsíčně, v Zapieru 900 tasků (spouštěč se nepočítá), což už přesahuje tarif Pro. V Make zhruba 1 200 kreditů, pokud se počítá i modul spouštěče. Čím víc kroků workflow má, tím víc se počítání podle spuštění vyplatí.
+
+Kdy zvolit co:
+
+- **Zapier**, když chcete propojit dvě běžné aplikace sami a rychle, s málo kroky.
+- **Make**, když chcete vizuální editor a nízkou cenu a workflow nejsou příliš dlouhá.
+- **n8n**, když automatizace má víc kroků, podmínek a práce s daty, potřebujete vlastní kód nebo chcete mít data na svém serveru.
+
+## Kdy automatizaci nechat postavit a spravovat?
+
+Když vás víc než licence stojí čas. Cena nástroje bývá nejmenší položka, dražší je navrhnout workflow tak, aby nepadalo, hlídalo chyby a přežilo změnu v napojeném programu.
+
+Typické signály, že se vyplatí odborník:
+
+- Automatizace má sahat do fakturace, e-shopu nebo účetnictví, kde chyba stojí peníze.
+- Potřebujete propojit programy bez hotového napojení, třeba přes API nebo exporty.
+- Nikdo ve firmě nemá čas server a workflow hlídat.
+- Už máte pár automatizací, ale nikdo neví, jak přesně fungují.
+
+Pod značkou VIZEON stavíme [automatizace procesů](/reseni-na-miru/automatizace-procesu) nejčastěji právě v n8n a v Pythonu. Začínáme analýzou zdarma: projdeme, kde vaše firma ztrácí čas, a seřadíme úkoly podle toho, kolik hodin ušetří. Cenu dostanete pevně v nabídce, včetně doporučení, jestli pro vás dává smysl n8n Cloud, nebo vlastní server. Každá automatizace hlídá sama sebe, a když narazí na chybu, dozvíte se to hned.
+
+Často jde o [propojení systémů](/reseni-na-miru/propojeni-systemu), aby si e-shop, fakturace a tabulky předávaly data samy. Když zvažujete i správu zákazníků, přečtěte si, [jaké CRM se hodí pro malou firmu](/blog/crm-pro-male-firmy). Na n8n se dá postavit i chatbot, jeho provoz rozebíráme v článku [kolik stojí chatbot na web](/blog/chatbot-na-web-cena).
