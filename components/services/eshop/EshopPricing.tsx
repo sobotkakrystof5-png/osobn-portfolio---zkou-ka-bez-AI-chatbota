@@ -75,6 +75,7 @@ export function EshopPricing() {
             <ShoppingBag size={28} strokeWidth={1.1} className="text-[#c9a84c]" />
           </span>
         </span>
+        {/* ne-eyebrow: typ balíčku na kartě ceníku */}
         <p className="mt-8 w-fit border border-[#c9a84c]/25 bg-[#c9a84c]/[0.07] px-3 py-1.5 font-body font-medium text-[11px] uppercase tracking-[0.16em] text-[#c9a84c]">
           Jeden balíček
         </p>
